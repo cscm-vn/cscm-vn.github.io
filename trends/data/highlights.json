@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-05T11:17+07:00",
+ "built": "2026-12-05T21:13+07:00",
  "today": "2026-12-05",
  "news_since": "2026-12-04",
  "thresholds": {
@@ -23,15 +23,30 @@
  },
  "top": [
   "mep",
-  "tt",
-  "xd"
+  "xd",
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": -3.08,
+     "date": "2026-12-04",
+     "prev_date": "2026-12-03",
+     "price": 1418.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Giá thép hôm nay 5/12: Quặng sắt ghi nhận tuần tăng mạnh nhất kể từ tháng 3",
@@ -55,9 +70,9 @@
      "source": "Báo Tuổi Trẻ"
     }
    ],
-   "n_news": 6,
-   "n_moves": 0,
-   "rank": 1.8,
+   "n_news": 7,
+   "n_moves": 1,
+   "rank": 3.64,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -138,10 +153,18 @@
    "name": "Mặt dựng & cửa nhôm kính",
    "icon": "🏢",
    "prices": [],
-   "news": [],
-   "n_news": 0,
+   "news": [
+    {
+     "title": "Nhà cửa nứt toác, mái đổ sập sau vụ cháy nổ kinh hoàng ở TPHCM",
+     "url": "https://cafef.vn/nha-cua-nut-toac-mai-do-sap-sau-vu-chay-no-kinh-hoang-o-tphcm-188261205141042856.chn",
+     "date": "2026-12-05",
+     "score": 7.0,
+     "source": "CafeF Bất động sản"
+    }
+   ],
+   "n_news": 1,
    "n_moves": 0,
-   "rank": 0.0,
+   "rank": 0.3,
    "link": "danh-muc.html?c=md"
   },
   {
@@ -186,11 +209,18 @@
      "date": "2026-12-04",
      "score": 6.7,
      "source": "Mekong ASEAN"
+    },
+    {
+     "title": "Nhận chứng chỉ công trình xanh quốc tế tại Nghệ An bùng nổ khí thế",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYlNNNjY3T3U5OE5zaFlnWTVGOWI2bzVuUEJCTkNlUEZFQ2h4cDRiVnB6dHQzZGRGYnYzVWhVR0o0cFlMdERSczBmQWR6MU0xZXlQM3pkLV83eEVKNWVDQnRJUjJIdFJScEo1UVBDdk52VDlaQUJtbDlGUnQ0SG4yWHV4S3N1RmllUmJDcXFyS0MxZ1pyZG9qQUk0OGN4dVZaSVhiWkY2cE5HQndSQmtpNnhoYWVsNzFDbWc?oc=5",
+     "date": "2026-12-05",
+     "score": 5.0,
+     "source": "VOV.VN"
     }
    ],
-   "n_news": 1,
+   "n_news": 2,
    "n_moves": 0,
-   "rank": 0.3,
+   "rank": 0.6,
    "link": "danh-muc.html?c=esg"
   },
   {
@@ -199,6 +229,13 @@
    "icon": "🌏",
    "prices": [],
    "news": [
+    {
+     "title": "Thiếu nhân lực, áp lực lãi vay: Nhà thầu xây dựng gặp khó",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmFuRW5abml5T2RINTFnWk9iRjUxaE5pVUxnaVQ3ZnpZLXo2NllrQy1vVEJFYXNlWk5fYWctdDVfbEFOSmRuNzVjc0hsOEVrWURYV2pyWl9xX0RZMWVaREZQYjZ3Wk5oMXNFQm9WZW8wcXpnUkt2OGplNUpXcUdvajN4VjZDbVp5MkE0NV9oV2ZURWlkUXZyZ1A5LW4yTHJ2c09B?oc=5",
+     "date": "2026-12-05",
+     "score": 10.0,
+     "source": "Báo và Phát thanh Truyền hình Hà Nội"
+    },
     {
      "title": "Doanh nghiệp Hà Tĩnh chủ động nguồn cung vật liệu xây dựng dịp cuối năm",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcldmMGJWYUpGNXZhZ0J6Mnd6TlVQRU9uVUJxRUI5U181dnhjZ0ljUFdmMGVPWGtKUGZlVl9iQjZtN0xyX254TDdEM0lNVmhQRWlwdFRLOFZXejBUd0hsRW9sbkdjclVjdGpVQmV2bHEzNG82WVd4R05ia0gySzlvcW1KYmhfMHBjdmtkcElRaFRveTJVSEpYNkVJcXM2a2NIa0FVX0V0NjZIT0t1?oc=5",
@@ -212,18 +249,11 @@
      "date": "2026-12-04",
      "score": 9.7,
      "source": "Tạp Chí Điện Tử Thiên Nhiên Và Môi Trường"
-    },
-    {
-     "title": "Mexico áp thuế chống bán phá giá tạm thời tới 2.100 USD/tấn với một sản phẩm thép Việt Nam",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU0l1RGxybkpDdlZ0REpIM3g2WXB5VGlvMjNBSzNRTXZxNWd6dnM5WjN1ZW8wN1BPUDQyZ3JOOTVxTWZtdDd2UXY3VjZLR0w1S1ZhT3VyTE1UeHN5UjhtMGR2a0FoUlpmTi14XzljYjZKVkF3cDMtMFVPQ25OTWp3RXJ0UXdoOEl4QjN2QWtEQ1V3WXMwWHQtU1p1U1lvdnF0M2JqbUlKOVlneGFGYUt6VDB5cV9MUVNlM2FZLTlwdkFxbUhP?oc=5",
-     "date": "2026-12-05",
-     "score": 9.0,
-     "source": "Người Quan Sát"
     }
    ],
-   "n_news": 7,
+   "n_news": 9,
    "n_moves": 0,
-   "rank": 2.1,
+   "rank": 2.7,
    "link": "danh-muc.html?c=tt"
   }
  ]
