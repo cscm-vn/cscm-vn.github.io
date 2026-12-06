@@ -1,6 +1,6 @@
 {
 "schema_version": 1,
-"updated": "2026-12-06T08:09+07:00",
+"updated": "2026-12-06T10:50+07:00",
 "window_days": 30,
 "topics": {
 "dat-dai": "Đất đai",
@@ -18,7 +18,7 @@
 "home": [
 {
 "id": "0e59773c1950",
-"same": 48
+"same": 50
 },
 {
 "id": "92467dfec67f",
@@ -26,7 +26,7 @@
 },
 {
 "id": "8ede7afe2ecc",
-"same": 31
+"same": 33
 },
 {
 "id": "da14939318f7",
@@ -34,7 +34,7 @@
 },
 {
 "id": "cc5b99b8ee06",
-"same": 44
+"same": 43
 },
 {
 "id": "a9a1892e8ab8",
@@ -44,7 +44,7 @@
 "clusters": {
 "law:luat-dat-dai": {
 "label": "Luật Đất đai",
-"n": 49
+"n": 51
 },
 "theme:dia-gioi:17": {
 "label": "Sáp nhập, sắp xếp & đổi tên đơn vị hành chính",
@@ -56,7 +56,7 @@
 },
 "law:luat-nha-o": {
 "label": "Luật Nhà ở",
-"n": 32
+"n": 34
 },
 "law:luat-dau-thau": {
 "label": "Luật Đấu thầu",
@@ -64,7 +64,7 @@
 },
 "theme:dat-dai:3": {
 "label": "Quyền sử dụng đất & giao đất",
-"n": 45
+"n": 44
 },
 "law:luat-dia-chat-khoang-san": {
 "label": "Luật Địa chất & Khoáng sản",
@@ -90,10 +90,6 @@
 "label": "Đấu thầu & lựa chọn nhà thầu/nhà đầu tư",
 "n": 2
 },
-"theme:dia-gioi:15": {
-"label": "Nâng tỉnh lên thành phố trực thuộc TW",
-"n": 2
-},
 "law:luat-thue": {
 "label": "Luật Thuế",
 "n": 2
@@ -101,6 +97,10 @@
 "theme:pccc:7": {
 "label": "Phòng cháy chữa cháy",
 "n": 6
+},
+"theme:dia-gioi:15": {
+"label": "Nâng tỉnh lên thành phố trực thuộc TW",
+"n": 2
 },
 "doc:ngh-nh-50-2026-n-cp": {
 "label": "Nghị định 50/2026/NĐ-CP",
@@ -134,13 +134,13 @@
 "label": "PPP & hợp đồng BOT/BT/BOO",
 "n": 10
 },
-"theme:xay-dung:6": {
-"label": "Cấp phép & thẩm định xây dựng",
-"n": 13
-},
 "theme:xay-dung:13": {
 "label": "Quy hoạch",
 "n": 8
+},
+"theme:xay-dung:6": {
+"label": "Cấp phép & thẩm định xây dựng",
+"n": 12
 },
 "law:luat-pccc": {
 "label": "Luật PCCC",
@@ -150,20 +150,16 @@
 "label": "Kinh doanh BĐS (mở bán, chuyển nhượng) · Đất đai",
 "n": 2
 },
-"doc:ngh-nh-347-2026-n-cp": {
-"label": "Nghị định 347/2026/NĐ-CP",
-"n": 1
-},
 "doc:ngh-nh-349-2026-n-cp": {
 "label": "Nghị định 349/2026/NĐ-CP",
 "n": 1
 },
-"doc:ngh-nh-70-2026-n-cp": {
-"label": "Nghị định 70/2026/NĐ-CP",
+"doc:ngh-nh-347-2026-n-cp": {
+"label": "Nghị định 347/2026/NĐ-CP",
 "n": 1
 },
-"doc:ngh-quy-t-32-2026-nq-hdnd": {
-"label": "Nghị quyết 32/2026/NQ-HDND",
+"doc:ngh-nh-70-2026-n-cp": {
+"label": "Nghị định 70/2026/NĐ-CP",
 "n": 1
 },
 "doc:th-ng-t-117-2026-tt-btc": {
@@ -172,11 +168,15 @@
 },
 "topic:xay-dung": {
 "label": "Xây dựng",
-"n": 7
+"n": 6
 },
 "topic:kd-bds": {
 "label": "Kinh doanh BĐS",
-"n": 5
+"n": 4
+},
+"doc:ngh-quy-t-32-2026-nq-hdnd": {
+"label": "Nghị quyết 32/2026/NQ-HDND",
+"n": 1
 },
 "doc:th-ng-t-81-2026-tt-bxd": {
 "label": "Thông tư 81/2026/TT-BXD",
@@ -190,13 +190,13 @@
 "label": "Thuế & phí BĐS",
 "n": 4
 },
-"doc:ngh-nh-429-2026-n-cp": {
-"label": "Nghị định 429/2026/NĐ-CP",
-"n": 1
-},
 "theme:xay-dung:14": {
 "label": "Chi phí & HĐ xây dựng",
 "n": 3
+},
+"doc:ngh-nh-429-2026-n-cp": {
+"label": "Nghị định 429/2026/NĐ-CP",
+"n": 1
 },
 "topic:dat-dai": {
 "label": "Đất đai",
@@ -249,41 +249,41 @@
 },
 "home_rule": "Trang chủ: tối đa 1 tin/cụm văn bản và 1 tin/chủ đề con, 2 tin/chủ đề chính, điểm ≥ 40 (thiếu thì bù tới 5).",
 "sources": {
-"Google News: nghị định Luật Đất đai when:14d": 14,
+"Google News: nghị định Luật Đất đai when:14d": 15,
 "Google News: bảng giá đất Hà Nội TP.HCM when:14d": 16,
-"Google News: thông tư Bộ Xây dựng mới when:14d": 11,
-"Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d": 6,
-"Google News: Luật Nhà ở chung cư nghị định when:14d": 15,
+"Google News: thông tư Bộ Xây dựng mới when:14d": 10,
+"Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d": 7,
+"Google News: Luật Nhà ở chung cư nghị định when:14d": 18,
 "Google News: thời hạn sở hữu chung cư when:30d": 22,
-"Google News: Luật Kinh doanh bất động sản nghị định when:14d": 16,
-"Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 8,
-"Google News: giấy phép xây dựng quy định mới when:14d": 15,
+"Google News: Luật Kinh doanh bất động sản nghị định when:14d": 18,
+"Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 9,
+"Google News: giấy phép xây dựng quy định mới when:14d": 17,
 "Google News: phòng cháy chữa cháy chung cư quy định when:14d": 11,
-"Google News: Luật Địa chất và Khoáng sản nghị định when:14d": 13,
+"Google News: Luật Địa chất và Khoáng sản nghị định when:14d": 12,
 "Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d": 5,
-"Google News: mỏ đá mỏ đất san lấp cấp phép when:14d": 4,
+"Google News: mỏ đá mỏ đất san lấp cấp phép when:14d": 3,
 "Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 9,
 "Google News: dự thảo nghị định bất động sản lấy ý kiến when:14d": 3,
 "Google News: Masterise Homes when:30d": 0,
 "Google News: thành lập thành phố trực thuộc trung ương nghị quyết Quốc hội when:30d": 1,
 "Google News: sáp nhập đổi tên tỉnh thành phố đơn vị hành chính when:30d": 0,
 "Google News: sắp xếp đơn vị hành chính cấp xã thành lập phường when:30d": 3,
-"Google News: đổi tên địa danh hành chính cập nhật giấy tờ địa chỉ when:30d": 2,
+"Google News: đổi tên địa danh hành chính cập nhật giấy tờ địa chỉ when:30d": 3,
 "Google News: Luật Đầu tư theo phương thức đối tác công tư nghị định hướng dẫn when:30d": 19,
 "Google News: hợp đồng BT thanh toán bằng quỹ đất nghị định when:30d": 6,
 "Google News: nghị định PPP sửa đổi hợp đồng BOT BT when:30d": 3,
-"Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d": 10,
+"Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d": 9,
 "Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 8,
 "Google News: giải ngân vốn đầu tư công Thủ tướng công điện nghị định when:30d": 1,
-"Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 23,
+"Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 20,
 "Google News: lựa chọn nhà đầu tư PPP đấu thầu qua mạng when:30d": 3,
 "Google News: dự án PPP cao tốc đường sắt cơ chế chính sách mới when:30d": 3,
 "Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d": 6,
 "Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 54,
-"Google News: site:moc.gov.vn when:30d": 12,
+"Google News: site:moc.gov.vn when:30d": 11,
 "Google News: site:xaydung.gov.vn when:30d": 0,
 "Google News: site:cafeland.vn chính sách when:14d": 8,
-"Google News: site:baochinhphu.vn nhà ở OR đất đai when:14d": 2,
+"Google News: site:baochinhphu.vn nhà ở OR đất đai when:14d": 3,
 "Chinhphu.vn – Chính sách mới": 0,
 "Báo Chính phủ – Chính sách mới": 3,
 "VnExpress – Pháp luật": 1,
@@ -358,13 +358,7 @@
 },
 "theme": "dat-dai:2",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVjFka3RVWjc4ZDhsM2xYTkNLaXFMSE04a3J4dEFQSWhXYTZOaG8zY0NHcGRZYW45SlRHTVdlUDFzWFpBYklTSkd1S3hKNmJ1Rm94cmNQalNrTWJUcHhxNDY2bGdfUi1SODJyN0NVTzJOWmwwUnN4WWtVTHh1MURvdDc2M3VvMXJKRWZiMzkyeFpWSG1OdG1DbmFua0Zkbndva2pFckZWajdJN1Q4Q21iRnJ4Mlh5VUxXZ0R1dThOcE9JdWNyS2xWZTh5Q0p0d2hfV1UwYUZlYnQ2Zw?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "92467dfec67f",
@@ -545,40 +539,6 @@
 "cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
-"id": "da14939318f7",
-"title": "Thông qua Luật Đấu thầu (sửa đổi)",
-"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEwwUDdYMFpwQmF5Umtzbmsyenp6encxQlJZdDlPdHpydlcwcFBTaXF1X29ENDlrWVdsUHFoZzhLR3lrTmxBZGRldlpjY19qNXFRNVVRMjYyWDRFUGpNdExmUV9UbnFzQkp0UVNMaVZQdW44MUk5cEN3OER5WlpILUpqd240c09MUDNFcnRpX0JDeGY4Y1E?oc=5",
-"source": "xaydungchinhsach.chinhphu.vn",
-"summary": "",
-"topics": [
-"ppp"
-],
-"published": "2026-11-23T15:30+07:00",
-"found": "2026-11-23T22:54+07:00",
-"score": 61,
-"why": "BT/PPP/đầu tư công/đấu thầu – ảnh hưởng điều kiện hợp đồng dự án, thanh toán & hồ sơ dự thầu · văn bản mới ban hành/thông qua, thay đổi quy định",
-"parts": {
-"rel": 24,
-"dyn": 25,
-"rec": 12
-},
-"theme": "ppp:20",
-"cluster": "law:luat-dau-thau",
-"cluster_label": "Luật Đấu thầu",
-"impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
-"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
-"also": [
-{
-"source": "xaydungchinhsach.chinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEJSUV9tNlBuLVZGZkN6ZEtaaWJEbVRENldXQmt1ZUpsSXhjYndpMkpOcG42X0xkdzRtSC1GWjh4bnNpV1BjWkM5NzFCZy1hTzJYTm5tQU1nN05pampWMFdNNGdsTTlhWUdLcjBvbFN0a2lnTmN2X0xSN19ab2F1TWRmcGxNNmMtRzU4OVVpOERScVpm?oc=5"
-},
-{
-"source": "xaydungchinhsach.chinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0M1SWJNTTJDUVdPV09vRy0zVndVX1BfVHdlRHV4TFdsQk1MaXh1d0c0dXFEZV91amZoVnBCaDBnQlU1Rk5hRjhuR2d3X29zMXNKTm5wWHg4U19MMmYtRkJYMnVjN0V5Y3pRUURuZE1FYjg1ZlhvSGFDNGRDUkg4UE0tbVVnMk9EZXlZMnVpcTlpZw?oc=5"
-}
-]
-},
-{
 "id": "87fb16e323bb",
 "title": "Chính thức thông qua Luật Nhà ở (sửa đổi) với nhiều điểm mới về nhà ở xã hội và chung cư",
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGFZZjE2WW5jd1JzWnBFSFhnVTc0UDlQSkc0QkhsRUxPNl80aW92b1ZIWWFlSS1VTl9BMlRTWm9sRmJJbnpxY2t1SWViXzFhTzZsdUdjci0tSG5sTFQzSDJ4LWc0RWlBbnlVbWYtY3diZ2I5MFV0T2xDUE5IdHBaT3gzQmZNTXdTNVRVc1dQNzN0c0otZ3JnNl9YaldHcEVrVXIwLWtTMENLUWVITy1lbXZTdXlSSnczYzR5TXln?oc=5",
@@ -603,6 +563,40 @@
 {
 "source": "Vietnam.vn",
 "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWY1U19veXBJTGpvc2RtVWNwdVEySHM4UVlUSXk5WUpoMF9FRGlVdDRwMWFsOVlfZ3Q2RTlNaElfS1FMT09wdGpoNjZlUVAzeG9DellVaXdhS2FTVWhJQV9QdUJ3OFl4UFpYQ21rdDEyUzFqVnZSc1JqclBLbDZMUFVwV0NPcm51OTZRY1JQcDVidWlzWnl3?oc=5"
+}
+]
+},
+{
+"id": "da14939318f7",
+"title": "Thông qua Luật Đấu thầu (sửa đổi)",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbEwwUDdYMFpwQmF5Umtzbmsyenp6encxQlJZdDlPdHpydlcwcFBTaXF1X29ENDlrWVdsUHFoZzhLR3lrTmxBZGRldlpjY19qNXFRNVVRMjYyWDRFUGpNdExmUV9UbnFzQkp0UVNMaVZQdW44MUk5cEN3OER5WlpILUpqd240c09MUDNFcnRpX0JDeGY4Y1E?oc=5",
+"source": "xaydungchinhsach.chinhphu.vn",
+"summary": "",
+"topics": [
+"ppp"
+],
+"published": "2026-11-23T15:30+07:00",
+"found": "2026-11-23T22:54+07:00",
+"score": 60,
+"why": "BT/PPP/đầu tư công/đấu thầu – ảnh hưởng điều kiện hợp đồng dự án, thanh toán & hồ sơ dự thầu · văn bản mới ban hành/thông qua, thay đổi quy định",
+"parts": {
+"rel": 24,
+"dyn": 25,
+"rec": 11
+},
+"theme": "ppp:20",
+"cluster": "law:luat-dau-thau",
+"cluster_label": "Luật Đấu thầu",
+"impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
+"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
+"also": [
+{
+"source": "xaydungchinhsach.chinhphu.vn",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEJSUV9tNlBuLVZGZkN6ZEtaaWJEbVRENldXQmt1ZUpsSXhjYndpMkpOcG42X0xkdzRtSC1GWjh4bnNpV1BjWkM5NzFCZy1hTzJYTm5tQU1nN05pampWMFdNNGdsTTlhWUdLcjBvbFN0a2lnTmN2X0xSN19ab2F1TWRmcGxNNmMtRzU4OVVpOERScVpm?oc=5"
+},
+{
+"source": "xaydungchinhsach.chinhphu.vn",
+"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0M1SWJNTTJDUVdPV09vRy0zVndVX1BfVHdlRHV4TFdsQk1MaXh1d0c0dXFEZV91amZoVnBCaDBnQlU1Rk5hRjhuR2d3X29zMXNKTm5wWHg4U19MMmYtRkJYMnVjN0V5Y3pRUURuZE1FYjg1ZlhvSGFDNGRDUkg4UE0tbVVnMk9EZXlZMnVpcTlpZw?oc=5"
 }
 ]
 },
@@ -849,28 +843,6 @@
 "cluster_label": "Luật Đất đai"
 },
 {
-"id": "d89e344f6e19",
-"title": "Đất có nguồn gốc lấn chiếm có được cấp giấy chứng nhận không theo Dự thảo Luật Đất đai được Quốc hội thông qua?",
-"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeExid3dDY3BsM3BoOFRYcEV3bTFOUlpHckg3bTJ6c3FfbjRwVTlFNG1GSlJEU1gtckJ2eldadFE1RDBpYk5oSUJkc3dSVVk3ZmdqUDZNeVEyMmJSclJTMHZyRGpvQ0pLMXlseDhNWWhSQmFmaXdKUTRmODNqTzU4RkpCV1hkcU00TVRjVGV2MnJkWVBuaElGNGNuamNkUE5qcG9PeE44bzFBbk9jUVFPaERjbzM2V0phWVBvRHIyQmxXVTRjS1RwZVFXRUZIYmpWUl9UbUNieE9RYUVibnowMWM5c19KSElyd0ZITkZrYWpSREhkdkgwWmZHcUk1UHBkTjlJUDBCMUFZSTJtcjN6cg?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-11-26T14:40+07:00",
-"found": "2026-11-26T21:59+07:00",
-"score": 55,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 16,
-"dyn": 25,
-"rec": 14
-},
-"theme": "dat-dai:3",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
-},
-{
 "id": "cc5b99b8ee06",
 "title": "Bị hại phản đối quan điểm 'sống sung sướng' ở chung cư không sổ đỏ của ông Thản",
 "url": "https://vnexpress.net/bi-hai-phan-doi-quan-diem-song-sung-suong-o-chung-cu-khong-so-do-cua-ong-than-5146867.html",
@@ -974,6 +946,28 @@
 "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDRE54bkRERFBXYmlnODRKVTN6QmlXNnRyUjk5aUtnb04zWXNJZ0ZEMHc2Z2dFRlBhUGJpWVlzb0w?oc=5"
 }
 ]
+},
+{
+"id": "d89e344f6e19",
+"title": "Đất có nguồn gốc lấn chiếm có được cấp giấy chứng nhận không theo Dự thảo Luật Đất đai được Quốc hội thông qua?",
+"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeExid3dDY3BsM3BoOFRYcEV3bTFOUlpHckg3bTJ6c3FfbjRwVTlFNG1GSlJEU1gtckJ2eldadFE1RDBpYk5oSUJkc3dSVVk3ZmdqUDZNeVEyMmJSclJTMHZyRGpvQ0pLMXlseDhNWWhSQmFmaXdKUTRmODNqTzU4RkpCV1hkcU00TVRjVGV2MnJkWVBuaElGNGNuamNkUE5qcG9PeE44bzFBbk9jUVFPaERjbzM2V0phWVBvRHIyQmxXVTRjS1RwZVFXRUZIYmpWUl9UbUNieE9RYUVibnowMWM5c19KSElyd0ZITkZrYWpSREhkdkgwWmZHcUk1UHBkTjlJUDBCMUFZSTJtcjN6cg?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-11-26T14:40+07:00",
+"found": "2026-11-26T21:59+07:00",
+"score": 54,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 16,
+"dyn": 25,
+"rec": 13
+},
+"theme": "dat-dai:3",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "5bde0fbcda69",
@@ -1132,38 +1126,6 @@
 "cluster_label": "Luật Kinh doanh BĐS"
 },
 {
-"id": "19606cd02a51",
-"title": "Quốc hội thông qua Luật Nhà ở 2026 sửa đổi: Cho phép sử dụng căn hộ chung cư cho thuê lưu trú",
-"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2l3UVpCZnlObkVDR0hTeHo0TW1HR3ZZZk8zVlAzT1BLekJteXpHMk8ySzRRVWloQUVmek5IOEF5NUQ3clFlWktHeUtVQlpfSHVqd1lLa3JEeE53NW1rbDJCQzNwbEhWZDVNb2pOR1JuVzVXSWFmNklTeHBXNGd1bjdlM245cnNIT1I0ODhzeTVta1U1MkN6NWtrVl9QSk5LYktjUGZIWXNFTEtfLV92ZE5ZeHZUbk9EeERCX3MzOEtpVjhiR29xT3F0RC1FdWhi?oc=5",
-"source": "Tạp chí Doanh nhân trẻ",
-"summary": "",
-"topics": [
-"nha-o"
-],
-"published": "2026-11-23T15:00+07:00",
-"found": "2026-12-05T21:12+07:00",
-"score": 52,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · văn bản mới ban hành/thông qua, thay đổi quy định",
-"parts": {
-"rel": 15,
-"dyn": 25,
-"rec": 12
-},
-"theme": "nha-o:4",
-"cluster": "law:luat-nha-o",
-"cluster_label": "Luật Nhà ở",
-"also": [
-{
-"source": "Báo Tuổi Trẻ",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGtNT1NTMUx5WV84aEdZb0xURG91Y3d0NTlJd2lYMk1WMjlubGQyRnAybEV3bVdlZmVSejg4bzNxcXFLYW9hS3M0Nm80WnhobzQ0S0RtRWZfMWhjMkliT3RXeFZOWVZyb0pxcTIzd09CdkkwTlBqR0ZmUlBmMFBQN1hrYWFCS0RLVXlfd3dPXzhNNXRYSWd4NTQ5RmJxZ2lONkY1U0loM0t1YkZROVFZRDFJVjNjX1llZHd3ZGxCYzU5QQ?oc=5"
-},
-{
-"source": "Trí Thức VN",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1h6SVlreFZGajNWYjhjUmNSR1dPMmQwZlFWU1AyQURkZnhGZjVkMkh2NEJBakxxc1dTLUdTWUVSSDdOSEYzUDJIcVFQVUZuYTlHYmt5SHpWQTBycDFwNTctdjlOMlVwaVVHOTZ4UmgzVGFGdnZhUU04TzFnS3BlUG5ibGF6TVhNMGNiSlgyMzR1Tm0yb0k5S1g0Ty10Ry1tbUF5b1hUNmUzeHfSAbABQVVfeXFMT2xha0xYSV81YUxubF9UTGxFM1BsSy13MXdPUHVIa2h1YUloNUxFTzFNal9rb0RzYjJKR2pTOVJZMFhoam9zVGpERE9OcW1jV1NYM0pfbjJ1R18xY1JRcmllSVRUV0NRd0JzZWFZd0lrVmdyYXEwaGRsTkNQV3VNOTdhVzRXQkZVNGZVaVcwTmFKbHFXOVFudUxXVjVQQi1mMGxjdG5IQURxeXZHTnJlZ04?oc=5"
-}
-]
-},
-{
 "id": "8ded5b659885",
 "title": "Luật Đất đai sửa đổi được thông qua: Mở rộng cơ hội cấp sổ đỏ, tăng lựa chọn bồi thường khi thu hồi đất",
 "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWNlbV9SWGplTVRjRTNWTkpPWW1HMnlpblpqVl9UT0VLZ1VEUHhtQ2FLM2x3NFBaeGJMZDZNTGRlMHNWemRrc2R1SlgzVzJJb0ZHYy1MTFNpTGZ3cVJuOVlzT2Q3UkxFOGkxaktCbEhjd2hVZFR6ZDBvbHVMS2RlbmJ2Qlp4dy1za1lBTlRSZnpOd3R6RTBHSFZqQnpwbnBKQUxSaDVkMUNtU3Bad3M4MjVPVnZ3OVItMDFDczJDdGlRbjNNalVOMU9jZ3F5QmV2UGFIZQ?oc=5",
@@ -1208,30 +1170,34 @@
 "cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
-"id": "68cae57a28e3",
-"title": "Dự thảo Luật Kinh doanh bất động sản sửa đổi 2026 thông qua ngày 21/11/2026? Tải về Dự thảo Luật Kinh doanh bất động sản sửa đổi lần 3?",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbktJWUNZWU5HVlE5cXZud2YzQmNoXzdVX3JhSW5CNlkwekNGMzFOZW14dHhmVlBGTHZnYktDU19jTV9haG1SN1ZTaEdhWTBTZHFLNElINjBBaGJTUU1NLWhKLU5PWFYyRkQ2MkUtbGh1cm9FM044WWZIdVFWZldzZHhlMkZtekxYX3pfUTVuTXQxQ1ZjYTVqUGVlYUVOTUpkYjVRT3ZpWUNaRjhENzdhUFkyYWp0V1d4S2Q2SkpvdlBRMmlkSUU5NEQ0bUt2TEpxTlVLbGtEcTEtRThsamE0UzdDbHo?oc=5",
-"source": "Thư Viện Pháp Luật",
+"id": "19606cd02a51",
+"title": "Quốc hội thông qua Luật Nhà ở 2026 sửa đổi: Cho phép sử dụng căn hộ chung cư cho thuê lưu trú",
+"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2l3UVpCZnlObkVDR0hTeHo0TW1HR3ZZZk8zVlAzT1BLekJteXpHMk8ySzRRVWloQUVmek5IOEF5NUQ3clFlWktHeUtVQlpfSHVqd1lLa3JEeE53NW1rbDJCQzNwbEhWZDVNb2pOR1JuVzVXSWFmNklTeHBXNGd1bjdlM245cnNIT1I0ODhzeTVta1U1MkN6NWtrVl9QSk5LYktjUGZIWXNFTEtfLV92ZE5ZeHZUbk9EeERCX3MzOEtpVjhiR29xT3F0RC1FdWhi?oc=5",
+"source": "Tạp chí Doanh nhân trẻ",
 "summary": "",
 "topics": [
-"kd-bds"
+"nha-o"
 ],
-"published": "2026-11-23T16:50+07:00",
-"found": "2026-11-23T22:54+07:00",
+"published": "2026-11-23T15:00+07:00",
+"found": "2026-12-05T21:12+07:00",
 "score": 51,
-"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · văn bản mới ban hành/thông qua, thay đổi quy định",
 "parts": {
-"rel": 14,
+"rel": 15,
 "dyn": 25,
-"rec": 12
+"rec": 11
 },
-"theme": "kd-bds:5",
-"cluster": "law:luat-kinh-doanh-bds",
-"cluster_label": "Luật Kinh doanh BĐS",
+"theme": "nha-o:4",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở",
 "also": [
 {
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUXNWTTBXYUFwUWNWMS15amJHN1ZxcURTTzc1RWtoV2ZRclgtbWZ4cGRaelpjSVlBQ0pGV3FWdEY5emN6ZENMYU5QR29BazVOTE5pQ1NmY3pxQU1PVHk2VTdxbmphd29zNjNfWi1ETVhuVHpFNDZ2N2NrdXEwM2I3b2Y5NnZfaWdzOWNqSHl3anFidDVEc2cyQ080VDdlVHRSRWZXZE00cHU5Rk9BRk1BaE1nMDZ0YXNlSFBObUpzWXZ4U0NTUG5UOGd4b0JTcXMxRl8xdmVua1d3bjZwVUZ1M2Itb01hQQ?oc=5"
+"source": "Báo Tuổi Trẻ",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGtNT1NTMUx5WV84aEdZb0xURG91Y3d0NTlJd2lYMk1WMjlubGQyRnAybEV3bVdlZmVSejg4bzNxcXFLYW9hS3M0Nm80WnhobzQ0S0RtRWZfMWhjMkliT3RXeFZOWVZyb0pxcTIzd09CdkkwTlBqR0ZmUlBmMFBQN1hrYWFCS0RLVXlfd3dPXzhNNXRYSWd4NTQ5RmJxZ2lONkY1U0loM0t1YkZROVFZRDFJVjNjX1llZHd3ZGxCYzU5QQ?oc=5"
+},
+{
+"source": "Trí Thức VN",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY1h6SVlreFZGajNWYjhjUmNSR1dPMmQwZlFWU1AyQURkZnhGZjVkMkh2NEJBakxxc1dTLUdTWUVSSDdOSEYzUDJIcVFQVUZuYTlHYmt5SHpWQTBycDFwNTctdjlOMlVwaVVHOTZ4UmgzVGFGdnZhUU04TzFnS3BlUG5ibGF6TVhNMGNiSlgyMzR1Tm0yb0k5S1g0Ty10Ry1tbUF5b1hUNmUzeHfSAbABQVVfeXFMT2xha0xYSV81YUxubF9UTGxFM1BsSy13MXdPUHVIa2h1YUloNUxFTzFNal9rb0RzYjJKR2pTOVJZMFhoam9zVGpERE9OcW1jV1NYM0pfbjJ1R18xY1JRcmllSVRUV0NRd0JzZWFZd0lrVmdyYXEwaGRsTkNQV3VNOTdhVzRXQkZVNGZVaVcwTmFKbHFXOVFudUxXVjVQQi1mMGxjdG5IQURxeXZHTnJlZ04?oc=5"
 }
 ]
 },
@@ -1276,6 +1242,34 @@
 "rec": 10
 },
 "theme": "dat-dai:3",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
+},
+{
+"id": "9047537070dd",
+"title": "Căn cứ tính tiền sử dụng đất tiền thuê đất theo Luật Đất đai 2026",
+"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRUpkb0dRYkdtR0Q3MlYwazdLTUdOQWZ3X2Zoa3cwVHJ6d1JjS3dXZ0FST0pJTGg2M2FNbWtMblNXcDZmZjdraW5VcDhQS3RpSTBpby1zcTN6Zkg4WkdQN0pHODdtZF9FTUFRaXpVWHRGUjZ0YTNWczJOUHJCOEtha2dSX25PNTZzT052OEwtZXJkdXRiRG1RNEVRQmlRY3Y4T3JSMFkwb1FIMmNZNm54NjZTTGpsM1pMS0JfeXFENTE3djY3RjRUV29PbldwUUJUXzVBR1ZaZXFRUE81ZlY4a2prc3hTWU1LVXZWTVdBTzg?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-12-06T09:10+07:00",
+"found": "2026-12-06T10:50+07:00",
+"score": 50,
+"why": "Giá đất / tiền sử dụng đất – tác động chi phí quỹ đất & giá bán",
+"parts": {
+"rel": 22,
+"dyn": 8,
+"rec": 20
+},
+"also": [
+{
+"source": "Thư Viện Pháp Luật",
+"url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOU9EUkVfYi0yRUVQMXVPcy04d0VaRlloeS1RN01rMjVSR3pibVl2Z2hfckF1MXJyeHlLRTBhMEVGeHhhcUZnUVZWd2x1T2xOaFltU3JBOXdDWW9VbllfdldJYkNZRklrd3NTRDRVSENJRnNlenVEUEtaQ2hjQUxmWTdmV1NiVHJSZ25yNkhvak1VeUNjNzZzRGVFRHhvc25tQUZ6NkVLbjk2VXJoaHJRSzIxdldUMlZDVGNuNDcxcTVRTVhja09xOXgwc2R6VWxQSUh6S1JXQk45SFNhWWFLUzFDekc0Z2lEdFQ4T3lfVW9KRktmRzc0elFvN0hadw?oc=5"
+}
+],
+"theme": "dat-dai:2",
 "cluster": "law:luat-dat-dai",
 "cluster_label": "Luật Đất đai"
 },
@@ -1328,6 +1322,34 @@
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
 "cluster_label": "Giá đất & tiền sử dụng đất"
+},
+{
+"id": "68cae57a28e3",
+"title": "Dự thảo Luật Kinh doanh bất động sản sửa đổi 2026 thông qua ngày 21/11/2026? Tải về Dự thảo Luật Kinh doanh bất động sản sửa đổi lần 3?",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbktJWUNZWU5HVlE5cXZud2YzQmNoXzdVX3JhSW5CNlkwekNGMzFOZW14dHhmVlBGTHZnYktDU19jTV9haG1SN1ZTaEdhWTBTZHFLNElINjBBaGJTUU1NLWhKLU5PWFYyRkQ2MkUtbGh1cm9FM044WWZIdVFWZldzZHhlMkZtekxYX3pfUTVuTXQxQ1ZjYTVqUGVlYUVOTUpkYjVRT3ZpWUNaRjhENzdhUFkyYWp0V1d4S2Q2SkpvdlBRMmlkSUU5NEQ0bUt2TEpxTlVLbGtEcTEtRThsamE0UzdDbHo?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"kd-bds"
+],
+"published": "2026-11-23T16:50+07:00",
+"found": "2026-11-23T22:54+07:00",
+"score": 50,
+"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 14,
+"dyn": 25,
+"rec": 11
+},
+"theme": "kd-bds:5",
+"cluster": "law:luat-kinh-doanh-bds",
+"cluster_label": "Luật Kinh doanh BĐS",
+"also": [
+{
+"source": "Thư Viện Pháp Luật",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUXNWTTBXYUFwUWNWMS15amJHN1ZxcURTTzc1RWtoV2ZRclgtbWZ4cGRaelpjSVlBQ0pGV3FWdEY5emN6ZENMYU5QR29BazVOTE5pQ1NmY3pxQU1PVHk2VTdxbmphd29zNjNfWi1ETVhuVHpFNDZ2N2NrdXEwM2I3b2Y5NnZfaWdzOWNqSHl3anFidDVEc2cyQ080VDdlVHRSRWZXZE00cHU5Rk9BRk1BaE1nMDZ0YXNlSFBObUpzWXZ4U0NTUG5UOGd4b0JTcXMxRl8xdmVua1d3bjZwVUZ1M2Itb01hQQ?oc=5"
+}
+]
 },
 {
 "id": "fb8f082ed56d",
@@ -1889,29 +1911,6 @@
 "cluster_label": "Luật Nhà ở"
 },
 {
-"id": "b392bfbfbf79",
-"title": "Mong chờ ngày công bố thành lập thành phố Ðồng Nai",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTA2T1hMRVJqY2dfOTR6Mi16azB6NEhkUDAtMWF5YUVUdHZ5RUJsUmJzY2xZVEpzVF9ZOXNGcjkzT2tiVVFfNlIwR3FlLWxiMnZDY1FnbWtUVFFhTFBIa0FjSEIyX181UHdtOGFabURLemN6eTFyQkVyWnJVb2R4RlRXMHMxc2QtY0VveThvSHg?oc=5",
-"source": "Báo Đồng Nai",
-"summary": "",
-"topics": [
-"dia-gioi"
-],
-"published": "2026-12-04T03:07+07:00",
-"found": "2026-12-06T06:48+07:00",
-"score": 47,
-"why": "Địa giới/tên đơn vị hành chính thay đổi – ảnh hưởng địa chỉ & địa điểm trong hợp đồng",
-"parts": {
-"rel": 28,
-"dyn": 0,
-"rec": 19
-},
-"theme": "dia-gioi:15",
-"cluster": "theme:dia-gioi:15",
-"cluster_label": "Nâng tỉnh lên thành phố trực thuộc TW",
-"impact": "ghi tên đơn vị hành chính mới (thành phố thay cho tỉnh) trong địa chỉ các bên, địa điểm dự án, nơi nhận thông báo/giải quyết tranh chấp từ ngày hiệu lực; xem điều khoản chuyển tiếp của nghị quyết về giấy tờ đã cấp trước đó."
-},
-{
 "id": "33171d4a999f",
 "title": "TP HCM khảo sát hơn 7.500 tuyến đường để điều chỉnh bảng giá đất 2027",
 "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVldzYVFtWlZUVXhMOXN4bEJ0cjkzb2htUTE5QWJrVmZfZDVzckctdllVNXRva1YxSjVvUUt0TzRSOUtiV3pSQXVQSVhTeFdUaUV0LTZVcFVpcnJaQl81NjZ0WV90R3RlS01QeUF2S2VoR3ZrQWp0a1NmOEhFbGhvX1F4bkVBdHdzM25CQXBqMV9TZ3llLVdTU2pUQzJlNkFQdGNmZzg0amtpdFJsaGl4OEU1dDZaZFlQVkJGVU40dHVJbXRnWm9rVg?oc=5",
@@ -2156,6 +2155,29 @@
 "cluster_label": "Phòng cháy chữa cháy"
 },
 {
+"id": "b392bfbfbf79",
+"title": "Mong chờ ngày công bố thành lập thành phố Ðồng Nai",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTA2T1hMRVJqY2dfOTR6Mi16azB6NEhkUDAtMWF5YUVUdHZ5RUJsUmJzY2xZVEpzVF9ZOXNGcjkzT2tiVVFfNlIwR3FlLWxiMnZDY1FnbWtUVFFhTFBIa0FjSEIyX181UHdtOGFabURLemN6eTFyQkVyWnJVb2R4RlRXMHMxc2QtY0VveThvSHg?oc=5",
+"source": "Báo Đồng Nai",
+"summary": "",
+"topics": [
+"dia-gioi"
+],
+"published": "2026-12-04T03:07+07:00",
+"found": "2026-12-06T06:48+07:00",
+"score": 46,
+"why": "Địa giới/tên đơn vị hành chính thay đổi – ảnh hưởng địa chỉ & địa điểm trong hợp đồng",
+"parts": {
+"rel": 28,
+"dyn": 0,
+"rec": 18
+},
+"theme": "dia-gioi:15",
+"cluster": "theme:dia-gioi:15",
+"cluster_label": "Nâng tỉnh lên thành phố trực thuộc TW",
+"impact": "ghi tên đơn vị hành chính mới (thành phố thay cho tỉnh) trong địa chỉ các bên, địa điểm dự án, nơi nhận thông báo/giải quyết tranh chấp từ ngày hiệu lực; xem điều khoản chuyển tiếp của nghị quyết về giấy tờ đã cấp trước đó."
+},
+{
 "id": "521d3fecad40",
 "title": "UBND xã Gia Lâm công khai chính sách giảm tiền sử dụng đất theo Nghị định số 50/2026/NĐ-CP",
 "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRDdLcTF6S0NSQXlOdmRqbC02cC03YUdZLWhjRDNFZnJNTWZ0RlYyOG9UdnhFVE1NMjdESHg4bTJNbWZFYy13eXNkZ0gtOHFxQ3RSWFFQdVNWRmhoMERiVi1UNlNvZUllSW1oTjZoNGdjZXpaR1pmQWVoajQyLVRiUERybkJ3WHhrT0E5UVplSTJhZk5ySHJLT2otSGcxQ2o1TTE5Ry1GRi04OGNlcGszY25lYmRRVGRZX2hobEZ6dmpLVmJBaVNPNXdweHFZWEZaWEJjYU4tYUJOdTBCcHFQdldpSVJNdjItZFpkR3hiUndvckJ2bFpwRA?oc=5",
@@ -2219,55 +2241,13 @@
 },
 "theme": "dat-dai:3",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
-},
+"cluster_label": "Luật Đất đai",
+"also": [
 {
-"id": "f472b291e1df",
-"title": "Từ ngày 01/7/2027, Luật Đất đai 2024, Luật Nhà ở 2023, Luật Kinh doanh bất động sản 2023 sẽ hết hiệu lực theo Dự thảo?",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcXZaOXI5Y0FzbXEwbXR0eTczYUJOa1lsLVlrZE5IbVhIUXlpSW1SNjBGQXlwWUtLeWdYRlJ5ZlBJZkxMYU5obXZBMzFyVzVsSndBOWhNSjRWM1dxNGNSSTg2akR5MUdhR2g2UDBIVWZPcEFTSTh2SV9wZHo1UlRnRy00X0tQUl9QWVFPaTd2TjkyN0ZuY082bzE4Yndkd3V3MHdfTEc4ZVUtRXFZd2VvVHllelVQNkRaRmlfNkZsLVpCMHF0M1NIa3o4MlZGejBYSy0xVThucUJEVXI4NHFKQ1pjWk43TDMtY3BBMm1YenFBOFhKLWFJ?oc=5",
 "source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"dat-dai",
-"nha-o",
-"kd-bds"
-],
-"published": "2026-11-26T15:20+07:00",
-"found": "2026-11-26T21:59+07:00",
-"score": 46,
-"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 14,
-"dyn": 18,
-"rec": 14
-},
-"theme": "dat-dai:5",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
-},
-{
-"id": "77befb023b3b",
-"title": "Lấy ý kiến góp ý dự thảo quy định về chỉ định thầu, lựa chọn nhà thầu đối với các dự án, công trình cần triển khai ngay",
-"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEQxSkhKMjBHanJMY3FKZXBPbm81aTgwY2ZUVDJuTlJudWJmTDdTZngtLUo0dFhJbGZ3UG1tRkhidV81dUlQOGQxSXhpYXd1MThlNXEzdE5kMmtBNE5YbjR4dThuUDdtcjMxWW0tdnJaeXdhLXlGdXAtaUhBWVQxeXVoOFp5eW8tbE9LR2o3QkpUc3ZXbFVwVXZUb3NjcDJYSURiYUxIVnJEaTJRNUNkU3FUTkk3NkJZR090WDV4ZGhlNDJOVFcwWmlfYm1sb2dVMWNMN3BxYw?oc=5",
-"source": "Vietnam.vn",
-"summary": "",
-"topics": [
-"ppp"
-],
-"published": "2026-11-23T15:00+07:00",
-"found": "2026-12-05T06:33+07:00",
-"score": 46,
-"why": "BT/PPP/đầu tư công/đấu thầu – ảnh hưởng điều kiện hợp đồng dự án, thanh toán & hồ sơ dự thầu · dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 24,
-"dyn": 10,
-"rec": 12
-},
-"theme": "ppp:20",
-"cluster": "theme:ppp:20",
-"cluster_label": "Đấu thầu & lựa chọn nhà thầu/nhà đầu tư",
-"impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
-"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
+"url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWG9DVG9uazNOYVp0eHZvSGducGJTRVBlMW9SV21WQzN0SVFZcHE4aUZWWjJSNXU2OFRTTmFXRVBqSkFoMzNDNlJSREwta3NrZkxGUmQwd0NJeGRlRWNTdDBJQUZqUllzcmk3MVlUcGxfZkJ1TWQyVHdFSUNWbVRmQ2k5T0JaVV9fdnRVTVRDX3Q3SkxtMXlqRlBjRFJUekVPdkFFM1lHaUNKREdJTV92UEJJdEVseW1mRlJUWkJEZzAtUVdoYkJ3dDJHOGtISXE1eU05bTA2MFZTSk90Yjg3dzM2WG5kX1U?oc=5"
+}
+]
 },
 {
 "id": "79f013bbe4ce",
@@ -2362,28 +2342,6 @@
 "cluster_label": "Luật Thuế"
 },
 {
-"id": "55e3444b4a78",
-"title": "Quốc hội thông qua Luật Nhà ở sửa đổi, siết quy định bán lại nhà ở xã hội",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUzFGeFJlU05DTmRMc0F6YnVCajBFR2R2ZW5IOF9lMGh5bWhGQ3I2ZTJjV1kxaC1SYkhxYnV5Tk45NGxlMW1mV3hDZzVVdnhiVUI3RTh6ajJFOFN4bTFFbV9nN25mM25ad2NNa0NSZFFRSjVkdDZSOHYxZmRjdXd6RFFxdUJPbThvTXNubnUtWnplM3I4MVBuWmlfNGxUekhzTDZjR0FBZGxodlJZUXV5dA?oc=5",
-"source": "Báo Điện tử An ninh Thủ đô",
-"summary": "",
-"topics": [
-"nha-o"
-],
-"published": "2026-11-20T15:00+07:00",
-"found": "2026-12-05T21:12+07:00",
-"score": 46,
-"why": "Nghĩa vụ nhà ở xã hội của chủ đầu tư · văn bản mới ban hành/thông qua, thay đổi quy định",
-"parts": {
-"rel": 11,
-"dyn": 25,
-"rec": 10
-},
-"theme": "nha-o:10",
-"cluster": "law:luat-nha-o",
-"cluster_label": "Luật Nhà ở"
-},
-{
 "id": "374b1f73bd60",
 "title": "Công văn 17504 hướng dẫn xác định lại tiền sử dụng đất khi chuyển mục đích sử dụng đất theo Nghị quyết 254/2025 ra sao?",
 "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZmNWSXdJQXl4b1BMcV9WMTRNR2E4amRwSzVBTXNpeWNOdHFpczRwU0JDWVM1TGhfVFctNllFTXlMQXYycG95SDJZSzZtT1pJeGR6RUVTMEN4TTRtb2pYTXFXRnNCaExLbWZKQThXNG4xSW1rWmd1ZzRCVGM5djBTVURnN0JWOWVUOThNYVMyek9wclV3UFA0dXZJVVlyZjItajk2T2N1blM2UjN3QnZTWlR0Y2FoSEtfS0JmMUo1cXlPT2tEdzRXNFN3eUw5QS1hUW13NWFYbWRSdlY1SUU4WUV6cEdxS1JPZ0pXMll5UzQtZlRwUVpIbHBLTVh2Y0M2bGwtUzVOeEozYnJjdFVQNnJXNHRGUDZQMWRhM3ZGMU1yaHRzQVB4MHlqTHZ3TnJ6bGxJcg?oc=5",
@@ -2429,6 +2387,54 @@
 "impact": "cập nhật tên tỉnh/xã sau sáp nhập – đổi tên trong địa chỉ các bên, địa điểm dự án, hồ sơ pháp lý; ghi tên cũ (nay là …) khi cần đối chiếu giấy tờ cũ."
 },
 {
+"id": "f472b291e1df",
+"title": "Từ ngày 01/7/2027, Luật Đất đai 2024, Luật Nhà ở 2023, Luật Kinh doanh bất động sản 2023 sẽ hết hiệu lực theo Dự thảo?",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcXZaOXI5Y0FzbXEwbXR0eTczYUJOa1lsLVlrZE5IbVhIUXlpSW1SNjBGQXlwWUtLeWdYRlJ5ZlBJZkxMYU5obXZBMzFyVzVsSndBOWhNSjRWM1dxNGNSSTg2akR5MUdhR2g2UDBIVWZPcEFTSTh2SV9wZHo1UlRnRy00X0tQUl9QWVFPaTd2TjkyN0ZuY082bzE4Yndkd3V3MHdfTEc4ZVUtRXFZd2VvVHllelVQNkRaRmlfNkZsLVpCMHF0M1NIa3o4MlZGejBYSy0xVThucUJEVXI4NHFKQ1pjWk43TDMtY3BBMm1YenFBOFhKLWFJ?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai",
+"nha-o",
+"kd-bds"
+],
+"published": "2026-11-26T15:20+07:00",
+"found": "2026-11-26T21:59+07:00",
+"score": 45,
+"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 14,
+"dyn": 18,
+"rec": 13
+},
+"theme": "dat-dai:5",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
+},
+{
+"id": "77befb023b3b",
+"title": "Lấy ý kiến góp ý dự thảo quy định về chỉ định thầu, lựa chọn nhà thầu đối với các dự án, công trình cần triển khai ngay",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEQxSkhKMjBHanJMY3FKZXBPbm81aTgwY2ZUVDJuTlJudWJmTDdTZngtLUo0dFhJbGZ3UG1tRkhidV81dUlQOGQxSXhpYXd1MThlNXEzdE5kMmtBNE5YbjR4dThuUDdtcjMxWW0tdnJaeXdhLXlGdXAtaUhBWVQxeXVoOFp5eW8tbE9LR2o3QkpUc3ZXbFVwVXZUb3NjcDJYSURiYUxIVnJEaTJRNUNkU3FUTkk3NkJZR090WDV4ZGhlNDJOVFcwWmlfYm1sb2dVMWNMN3BxYw?oc=5",
+"source": "Vietnam.vn",
+"summary": "",
+"topics": [
+"ppp"
+],
+"published": "2026-11-23T15:00+07:00",
+"found": "2026-12-05T06:33+07:00",
+"score": 45,
+"why": "BT/PPP/đầu tư công/đấu thầu – ảnh hưởng điều kiện hợp đồng dự án, thanh toán & hồ sơ dự thầu · dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 24,
+"dyn": 10,
+"rec": 11
+},
+"theme": "ppp:20",
+"cluster": "theme:ppp:20",
+"cluster_label": "Đấu thầu & lựa chọn nhà thầu/nhà đầu tư",
+"impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
+"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
+},
+{
 "id": "16e3457bdd98",
 "title": "Nhiều quy định mới về kinh doanh bất động sản sẽ có hiệu lực từ 1/7/2027",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2ZWR2Jkb2wtVGZHSmJqZXlTX0VfdFN2ZEZQb1p5em5NaVhUSmhTQ1B1cGtFcUhjQnNsOWtrbDI3WmhJQ3dNU2lYemxDRTJmVnlGRmNhcGRIRmxZRWoyUE1wRDJsOWtIWG5DZnlDOUVIQUlUdVYwREttSVQyX0h1LURwamFfRDZSRDlqSWtPNEpSamEwZzFuNXNTQ1hDY2xwUFVqZU5R?oc=5",
@@ -2455,6 +2461,28 @@
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVg4anVPSWRLbmR4Tmk2ejBvOUdLeDFaSEdlUWRXLVdZWDUxcUpoMV9fZFh3OW8yY1otbEdQZ0toUGNxUW9QVlBWX0JFOVRKTjFnd2Y1UW5DTzM2ZDM4NDFZb0dSQWk2V3h6VzVGZC1UaVhIbC1UaTluSndWbV9FamppSG5mcVpJUEY0RDVIQWxqSzZrTUFYVGwyelkxcUZxbmM0LU53ZHlmSjBELTZMVVg3MA?oc=5"
 }
 ]
+},
+{
+"id": "55e3444b4a78",
+"title": "Quốc hội thông qua Luật Nhà ở sửa đổi, siết quy định bán lại nhà ở xã hội",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUzFGeFJlU05DTmRMc0F6YnVCajBFR2R2ZW5IOF9lMGh5bWhGQ3I2ZTJjV1kxaC1SYkhxYnV5Tk45NGxlMW1mV3hDZzVVdnhiVUI3RTh6ajJFOFN4bTFFbV9nN25mM25ad2NNa0NSZFFRSjVkdDZSOHYxZmRjdXd6RFFxdUJPbThvTXNubnUtWnplM3I4MVBuWmlfNGxUekhzTDZjR0FBZGxodlJZUXV5dA?oc=5",
+"source": "Báo Điện tử An ninh Thủ đô",
+"summary": "",
+"topics": [
+"nha-o"
+],
+"published": "2026-11-20T15:00+07:00",
+"found": "2026-12-05T21:12+07:00",
+"score": 45,
+"why": "Nghĩa vụ nhà ở xã hội của chủ đầu tư · văn bản mới ban hành/thông qua, thay đổi quy định",
+"parts": {
+"rel": 11,
+"dyn": 25,
+"rec": 9
+},
+"theme": "nha-o:10",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở"
 },
 {
 "id": "cbd052f04bfd",
@@ -2521,6 +2549,28 @@
 "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVp5NG4tMkhOVXAwS3VkZkZtc3o4VkZQQmE4Rjk0Z2ttRG9jSE5rQ21sVW1Td2Y3NjVQVEVuRlVydWhkVUUzOGk1NW5UMy1abEZydlpUa1pSbGs4SnhUV21EZXVPRXJhQU1Dc3YtN3JlNkFyeG1TWXdjQzdtdHNkcnpBN3B3WE14c1plX2pKYjBqbEZSTDdrLVR6V0Z1cmVqM3ZRT0pYdUFnZ1hWYkNBVWRNekZ1NmxDSmNKSGR4Tjl2bngtM1VV?oc=5"
 }
 ]
+},
+{
+"id": "b6b8c67b156a",
+"title": "Nguyên tắc cấp sổ đỏ theo Điều 65 Luật Đất đai 2026",
+"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenNGTVVldk1UV0FmTkZjVnV2RElTOXhQUlFEcVBlMUlPa2FDdGNWT2lHcEZmTVFXWVhsT0RtdzJDb0hMNm1adFY5bnlxMnVsajNEUHZiYzRpMEZEN1B0NU1Dc2RPT2I5eTRPY3hSTURUVlM3Wno3WmdJOHM5ZkgyYVRVZmtoMlZLRkZTZkFiRl9saUNSdTAxUDN5U2lDMl8tMGJhV0xlbXV0YUl2eGJSTnJXWVlFY2lvaXREWU90X0hvTjB5V3c?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-12-06T09:39+07:00",
+"found": "2026-12-06T10:50+07:00",
+"score": 44,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"parts": {
+"rel": 16,
+"dyn": 8,
+"rec": 20
+},
+"theme": "dat-dai:3",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "1a996d335bc3",
@@ -2750,28 +2800,6 @@
 "rel": 22,
 "dyn": 7,
 "rec": 14
-},
-"theme": "nha-o:4",
-"cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
-},
-{
-"id": "cbff2606fe21",
-"title": "Hiểu đúng về \"chung cư 50-70 năm\" trước khi thông qua luật mới",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUkhiWmpobzVKSF9XMVRIV3Y5OFFuWXhud1JjeGw1MXNLaGU1azFCUGRlenNMellveGwtOEU1VGFqMGF3SnFiYlpORnhXZFpoUGlFejliZWtMQmtHNnhwSGctOE1xTFZ6M0hRY1NVQzJkTkFFcVZmbGJzbW80WEI0d2xLR1g5Q0pQREl0NGNwUjhscjc1QVRLWTlSUENaZw?oc=5",
-"source": "baodautu",
-"summary": "",
-"topics": [
-"nha-o"
-],
-"published": "2026-11-17T15:29+07:00",
-"found": "2026-11-17T21:18+07:00",
-"score": 43,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · văn bản mới ban hành/thông qua",
-"parts": {
-"rel": 15,
-"dyn": 20,
-"rec": 8
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
@@ -3056,28 +3084,6 @@
 "cluster_label": "Luật Nhà ở"
 },
 {
-"id": "c4c15d482113",
-"title": "Luật Nhà ở (sửa đổi): Chủ căn hộ được bảo vệ thế nào và người nước ngoài mua nhà ra sao?",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHEwcDhlQXJsS0RiQ25BOUQ5WVJ0QnNWRHhVbW0zdmVjanVhMTFJZFBXY3liZmNTdXJtUWtKdjBJdzlHNVdlZEhWbVF1Qi1tSW5JWGdXREtRLThIYmtBQXFUb0dGZndHZkJibDBkOU16b0JEOFN5SVVOUmZsRTNSdXZ2bURtQVd6cllFNEhJaHhNc3pwS3ExZW5xNGtLbmNkbjJZbFFFcGlVQ1dUeEtPRnY0ZmhVODA1SEs2eWZ0ZHkxdw?oc=5",
-"source": "Báo Đại biểu Nhân dân",
-"summary": "",
-"topics": [
-"nha-o"
-],
-"published": "2026-11-23T16:04+07:00",
-"found": "2026-11-23T22:54+07:00",
-"score": 42,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · thay đổi quy định",
-"parts": {
-"rel": 15,
-"dyn": 15,
-"rec": 12
-},
-"theme": "nha-o:4",
-"cluster": "law:luat-nha-o",
-"cluster_label": "Luật Nhà ở"
-},
-{
 "id": "09d0631fb7e0",
 "title": "Quy định về quyết toán vốn đầu tư dự án BT hoàn thành từ 1/10/2026 cụ thể ra sao theo Nghị định 312?",
 "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclhjTnlKOWt4dzZUM2wtNzV3M3ZFRU1heGwxaWVVai1qNVZmc1pPeXdTbVJiUnhvV2Rtc3o2M1dEam9kem9XdU1ybXJLTXhmWGdWTDdUY29qNUI4VGVrUFM4OHZZTTNKLXFWelZ5RElQazR5eV9MdUNibVFicV9iakpiaUhGNEFjRVBPWmoyLTBrRWxGejlaM1UzVEdrYkNNOWUxOXoxOEpEanU5SUxQRURaUzhKUkJSMEd4VjdIaWUtOVNYa3UyWnBzQWxYUUpxeTNGMnc0RDJMQ1BOM2dr?oc=5",
@@ -3126,27 +3132,26 @@
 "impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
-"id": "56c7812a11aa",
-"title": "Thống nhất trình Quốc hội thông qua Luật Đất đai, Luật Kinh doanh bất động sản",
-"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3I5YTJCeE02X1JQUlJlS0ExSV95RUh2c2c1NFJJNmp6MF9peV9FSmFIWjdyMG9iRmlTRkhHM1RrVnNoa2RDUTk4a18tTHNTZUlFWXRjcXdHV1VjYWQtZVNzS28zVVpsRU9sdHVhSG16emZqQk1zZm5JdmJ0VjIyUUJEVkRDM3RSQjRhaWN3bFlfR0poSHk3MVcyVDFleEw3SkNXa3lfNm9mZTNNdlBiT3lNVnR5emtTTnBScDRyUjBvN2dw?oc=5",
-"source": "Báo Sức khỏe & Đời sống",
+"id": "cbff2606fe21",
+"title": "Hiểu đúng về \"chung cư 50-70 năm\" trước khi thông qua luật mới",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUkhiWmpobzVKSF9XMVRIV3Y5OFFuWXhud1JjeGw1MXNLaGU1azFCUGRlenNMellveGwtOEU1VGFqMGF3SnFiYlpORnhXZFpoUGlFejliZWtMQmtHNnhwSGctOE1xTFZ6M0hRY1NVQzJkTkFFcVZmbGJzbW80WEI0d2xLR1g5Q0pQREl0NGNwUjhscjc1QVRLWTlSUENaZw?oc=5",
+"source": "baodautu",
 "summary": "",
 "topics": [
-"dat-dai",
-"kd-bds"
+"nha-o"
 ],
-"published": "2026-11-17T14:36+07:00",
-"found": "2026-11-23T10:43+07:00",
+"published": "2026-11-17T15:29+07:00",
+"found": "2026-11-17T21:18+07:00",
 "score": 42,
-"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · văn bản mới ban hành/thông qua",
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · văn bản mới ban hành/thông qua",
 "parts": {
-"rel": 14,
+"rel": 15,
 "dyn": 20,
-"rec": 8
+"rec": 7
 },
-"theme": "dat-dai:5",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
+"theme": "nha-o:4",
+"cluster": "theme:nha-o:4",
+"cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
 "id": "21a0c4a18564",
@@ -3259,26 +3264,26 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "35c62d01f142",
-"title": "Quy định mới về các công trình được miễn giấy phép xây dựng tại TP HCM",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3hHSU9HUmM4LWlXbHo1X2xnc1pqQmdKWlFBWk9nNXo2SEh4M0F6LXNkRFgtbU9pVGhrLU1JbjNYdlJLb096LUdOZFJUM25kc0x5emwzT3Ewc255bHVSZVUzR0E0OExyU0FQTWNPSnFQVlJhUTVfVTM0T0R4N2puMWtxbHRJdXZuZVFRbGFLMktnenJjWXBWNEVRSGRXZw?oc=5",
-"source": "Tạp chí Người xây dựng",
+"id": "c4c15d482113",
+"title": "Luật Nhà ở (sửa đổi): Chủ căn hộ được bảo vệ thế nào và người nước ngoài mua nhà ra sao?",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUHEwcDhlQXJsS0RiQ25BOUQ5WVJ0QnNWRHhVbW0zdmVjanVhMTFJZFBXY3liZmNTdXJtUWtKdjBJdzlHNVdlZEhWbVF1Qi1tSW5JWGdXREtRLThIYmtBQXFUb0dGZndHZkJibDBkOU16b0JEOFN5SVVOUmZsRTNSdXZ2bURtQVd6cllFNEhJaHhNc3pwS3ExZW5xNGtLbmNkbjJZbFFFcGlVQ1dUeEtPRnY0ZmhVODA1SEs2eWZ0ZHkxdw?oc=5",
+"source": "Báo Đại biểu Nhân dân",
 "summary": "",
 "topics": [
-"xay-dung"
+"nha-o"
 ],
-"published": "2026-11-26T14:49+07:00",
-"found": "2026-11-26T21:59+07:00",
+"published": "2026-11-23T16:04+07:00",
+"found": "2026-11-23T22:54+07:00",
 "score": 41,
-"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án; Áp dụng tại TP.HCM (thị trường dự án) · thay đổi quy định",
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · thay đổi quy định",
 "parts": {
-"rel": 20,
-"dyn": 7,
-"rec": 14
+"rel": 15,
+"dyn": 15,
+"rec": 11
 },
-"theme": "xay-dung:6",
-"cluster": "theme:xay-dung:6",
-"cluster_label": "Cấp phép & thẩm định xây dựng"
+"theme": "nha-o:4",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở"
 },
 {
 "id": "854378b8a571",
@@ -3304,26 +3309,27 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "bcb0c8dcd861",
-"title": "Dự thảo Luật Nhà ở mới: Người mua chung cư được lợi gì?",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc0dkMnZVd09iU0sxRGJONnE1N3pqUS03ZWdrSThydjI3SlU5TDVBNUl4cFVTZGMxLTU0bVk3OEhOVU5lcVlOY24tbThMaTRIc2tBQUN6cWk5Vjg2dGNWQXJIX0JhUjl4YmxFOTJVdlZYTTQ1amxfdHZTZFN5eUtiSHpJdDVVb28tOUdlLUNmNnBkaGVq?oc=5",
-"source": "Báo Tiền Phong",
+"id": "56c7812a11aa",
+"title": "Thống nhất trình Quốc hội thông qua Luật Đất đai, Luật Kinh doanh bất động sản",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3I5YTJCeE02X1JQUlJlS0ExSV95RUh2c2c1NFJJNmp6MF9peV9FSmFIWjdyMG9iRmlTRkhHM1RrVnNoa2RDUTk4a18tTHNTZUlFWXRjcXdHV1VjYWQtZVNzS28zVVpsRU9sdHVhSG16emZqQk1zZm5JdmJ0VjIyUUJEVkRDM3RSQjRhaWN3bFlfR0poSHk3MVcyVDFleEw3SkNXa3lfNm9mZTNNdlBiT3lNVnR5emtTTnBScDRyUjBvN2dw?oc=5",
+"source": "Báo Sức khỏe & Đời sống",
 "summary": "",
 "topics": [
-"nha-o"
+"dat-dai",
+"kd-bds"
 ],
-"published": "2026-11-17T16:04+07:00",
-"found": "2026-11-17T21:18+07:00",
+"published": "2026-11-17T14:36+07:00",
+"found": "2026-11-23T10:43+07:00",
 "score": 41,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · dự thảo đang lấy ý kiến",
+"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · văn bản mới ban hành/thông qua",
 "parts": {
-"rel": 15,
-"dyn": 18,
-"rec": 8
+"rel": 14,
+"dyn": 20,
+"rec": 7
 },
-"theme": "nha-o:4",
-"cluster": "law:luat-nha-o",
-"cluster_label": "Luật Nhà ở"
+"theme": "dat-dai:5",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "5599005ff219",
@@ -3412,6 +3418,28 @@
 "theme": "dat-dai:3",
 "cluster": "law:luat-dat-dai",
 "cluster_label": "Luật Đất đai"
+},
+{
+"id": "35c62d01f142",
+"title": "Quy định mới về các công trình được miễn giấy phép xây dựng tại TP HCM",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3hHSU9HUmM4LWlXbHo1X2xnc1pqQmdKWlFBWk9nNXo2SEh4M0F6LXNkRFgtbU9pVGhrLU1JbjNYdlJLb096LUdOZFJUM25kc0x5emwzT3Ewc255bHVSZVUzR0E0OExyU0FQTWNPSnFQVlJhUTVfVTM0T0R4N2puMWtxbHRJdXZuZVFRbGFLMktnenJjWXBWNEVRSGRXZw?oc=5",
+"source": "Tạp chí Người xây dựng",
+"summary": "",
+"topics": [
+"xay-dung"
+],
+"published": "2026-11-26T14:49+07:00",
+"found": "2026-11-26T21:59+07:00",
+"score": 40,
+"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án; Áp dụng tại TP.HCM (thị trường dự án) · thay đổi quy định",
+"parts": {
+"rel": 20,
+"dyn": 7,
+"rec": 13
+},
+"theme": "xay-dung:6",
+"cluster": "theme:xay-dung:6",
+"cluster_label": "Cấp phép & thẩm định xây dựng"
 },
 {
 "id": "0e62ab72e3eb",
@@ -3574,28 +3602,6 @@
 "cluster_label": "Luật Đất đai"
 },
 {
-"id": "90e3abc6ec19",
-"title": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
-"url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSmpmWUVPMkU3YWVsUTluZDE5Vjl4Mkl2aFVvTUM0TFZfTi0zVm8zWnRYMjhoWDVMQzdieHh4WGd2UF9wdWdiNXBXR0s1SDZqeEYxN2RqN1gxZXZ3T0lBNERXYU1ZQ2RkXzNldDJBaERldmJZbzF2Rk9HbGtLUldhUDNlb3QwekNzdkZRNnRwNmJfRllueWJIN2l3WjJ6NTRORlVJYWJTYjlkQlFkbVRIdG9rN3IwZjhEazhqZkhzQjYzTm5wUUt3cHpKdXc0Z3NmMXo1aDl1eWNkSnRhakM4a0NRYU5IaWh5OWRpVXlnSE1zWWt6SVV1WEZfbWZmeW9yZ21GOGh4VmNlQ3JzcTRRdGNlMzFJMGNqeHJfYkMxNmZ6TTFPVElIdw?oc=5",
-"source": "Cổng Thông tin điện tử Bộ Công an",
-"summary": "",
-"topics": [
-"pccc"
-],
-"published": "2026-11-20T15:00+07:00",
-"found": "2026-11-23T22:54+07:00",
-"score": 40,
-"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư · văn bản mới ban hành/thông qua, thay đổi quy định · (chỉ là phần phụ của dự luật gộp – giảm điểm)",
-"parts": {
-"rel": 5,
-"dyn": 25,
-"rec": 10
-},
-"theme": "pccc:7",
-"cluster": "law:luat-pccc",
-"cluster_label": "Luật PCCC"
-},
-{
 "id": "aaa964882d55",
 "title": "Nghị quyết 55/NQ-HĐND Cao Bằng 2026 kế hoạch đầu tư công trung hạn vốn ngân sách địa phương",
 "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWTNXOGJ2YlRnRi1jZlpZVU1lbmlwTjdTcWU3azRLUE9UYlh6cjZrVXdqUWx2YWhVS2hEU2tNb3hnVkVKV0RGaDJIVU43YlZIVk9DaTd5TUJoeEFOYVBYMFd3YTdqc201YUJJcXcyaVJUSjBoLWhmeXBDcHFVUEdKWEZ0dU1BNGphdzdmakpoeXlYYlBYRXItcVlSbDRXaWFCdkUtczBhV01jRWFjeG1tX3MzaE9SQ3Rqb3ZiMnRkV25QbnV4Z0RoNl9MdDY4cnJtcVE?oc=5",
@@ -3667,27 +3673,26 @@
 "impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
-"id": "c841c61a473b",
-"title": "Tiếp tục rà soát, chỉnh lý các dự thảo luật về đất đai, kinh doanh bất động sản",
-"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0tERE95OXA1d3RjZXB3QksxTUdPSHYtbkt2R25MbWs1SGt1dnhGVFVLUEV4Z1V3N1BBRGszajNWbWRabmtQLVNlMzc3QWV6b1NhNHpvbUkzUVFDTTBBRm1GaUdxdlNqOWd3Z3RYRHBCazVwc2NCZ3l4d18tSFZpQmg3TWxjNHF5Q0VJSTk3QTk4aWpRenh2RWloVjlfN1J3N24yZnNnMG8tTFQ3dUF2RVJOMkhIbU1ZQWMxczB6OXo?oc=5",
-"source": "baochinhphu.vn",
+"id": "bcb0c8dcd861",
+"title": "Dự thảo Luật Nhà ở mới: Người mua chung cư được lợi gì?",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc0dkMnZVd09iU0sxRGJONnE1N3pqUS03ZWdrSThydjI3SlU5TDVBNUl4cFVTZGMxLTU0bVk3OEhOVU5lcVlOY24tbThMaTRIc2tBQUN6cWk5Vjg2dGNWQXJIX0JhUjl4YmxFOTJVdlZYTTQ1amxfdHZTZFN5eUtiSHpJdDVVb28tOUdlLUNmNnBkaGVq?oc=5",
+"source": "Báo Tiền Phong",
 "summary": "",
 "topics": [
-"dat-dai",
-"kd-bds"
+"nha-o"
 ],
-"published": "2026-11-17T16:10+07:00",
+"published": "2026-11-17T16:04+07:00",
 "found": "2026-11-17T21:18+07:00",
 "score": 40,
-"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · dự thảo đang lấy ý kiến",
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · dự thảo đang lấy ý kiến",
 "parts": {
-"rel": 14,
+"rel": 15,
 "dyn": 18,
-"rec": 8
+"rec": 7
 },
-"theme": "dat-dai:5",
-"cluster": "theme:dat-dai:5",
-"cluster_label": "Kinh doanh BĐS (mở bán, chuyển nhượng) · Đất đai"
+"theme": "nha-o:4",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở"
 },
 {
 "id": "8c3e3dcb831d",
@@ -3778,34 +3783,6 @@
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
 "cluster_label": "Chung cư & nhà ở thương mại"
-},
-{
-"id": "d75aa147d99e",
-"title": "Nộp báo cáo PCCC cuối năm 2026 online hay trực tiếp theo Nghị định 105?",
-"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPR2tORW5qWjhISTRzRW52dHZVT1g3X0NuLWlVdWpBZERUbUhrejhJRFBUT2ZCQ2hxa3lycDQySW1Uc0wxTEo2YzRnVnBxRW1BZy1HTXZYTlppV3FzOWtHU2lDOURSaEU0RWQzbThvOWw4YjRmN1Y5R25HdWNyNHZ1b1lib0dDR3hSTHJDRFV3cHVwNUN3Uk4zSERfd3hteFl6QUpqZFZPQlkzVU5FenRmaHN5Y0pmaGRWUGdyd0FOeFg2NE9na3R5eVFBeTN0VFZNczg4eElhSVBOZWs3Vlp5V2g1SGVOMFU1bE16R0hZV1FtRWhHelMzNkZB?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"pccc"
-],
-"published": "2026-12-02T15:10+07:00",
-"found": "2026-12-06T08:09+07:00",
-"score": 39,
-"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư",
-"parts": {
-"rel": 13,
-"dyn": 8,
-"rec": 18
-},
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYUhUR2N4dVkwaGFuV25ndnFBZE9IbnpRWTdJUkVxVEdiT0dXS1dJMm9kckNRUGVuN251X3RGR24tSGZmMDdtbFotVlc4QmZJTUhjZFg0QjhnSG85ZDNYNmc5T0toaS1sU0tVVFJrV2ZyYWk3aVR0ZndTY0N6LW02cllpTFdIUk05SHVYMjNnY1EtWlNHV1NnZFhuSTkyUG9ZTExGMFRVbDlVOWZZNzlKTGRjSHcxSmFBUFlUUk1XQXk2UmM1SDFLSGNRRzBoMVlwcWRYN2dwLXpnYUViSkFTUHRpNkc3SUpTUlU4NU82Mkd6WlQxRVVGV2k3bjllZw?oc=5"
-}
-],
-"theme": "pccc:7",
-"cluster": "theme:pccc:7",
-"cluster_label": "Phòng cháy chữa cháy"
 },
 {
 "id": "312df37d7a81",
@@ -3991,6 +3968,51 @@
 "cluster_label": "Luật Kinh doanh BĐS"
 },
 {
+"id": "90e3abc6ec19",
+"title": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+"url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSmpmWUVPMkU3YWVsUTluZDE5Vjl4Mkl2aFVvTUM0TFZfTi0zVm8zWnRYMjhoWDVMQzdieHh4WGd2UF9wdWdiNXBXR0s1SDZqeEYxN2RqN1gxZXZ3T0lBNERXYU1ZQ2RkXzNldDJBaERldmJZbzF2Rk9HbGtLUldhUDNlb3QwekNzdkZRNnRwNmJfRllueWJIN2l3WjJ6NTRORlVJYWJTYjlkQlFkbVRIdG9rN3IwZjhEazhqZkhzQjYzTm5wUUt3cHpKdXc0Z3NmMXo1aDl1eWNkSnRhakM4a0NRYU5IaWh5OWRpVXlnSE1zWWt6SVV1WEZfbWZmeW9yZ21GOGh4VmNlQ3JzcTRRdGNlMzFJMGNqeHJfYkMxNmZ6TTFPVElIdw?oc=5",
+"source": "Cổng Thông tin điện tử Bộ Công an",
+"summary": "",
+"topics": [
+"pccc"
+],
+"published": "2026-11-20T15:00+07:00",
+"found": "2026-11-23T22:54+07:00",
+"score": 39,
+"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư · văn bản mới ban hành/thông qua, thay đổi quy định · (chỉ là phần phụ của dự luật gộp – giảm điểm)",
+"parts": {
+"rel": 5,
+"dyn": 25,
+"rec": 9
+},
+"theme": "pccc:7",
+"cluster": "law:luat-pccc",
+"cluster_label": "Luật PCCC"
+},
+{
+"id": "c841c61a473b",
+"title": "Tiếp tục rà soát, chỉnh lý các dự thảo luật về đất đai, kinh doanh bất động sản",
+"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0tERE95OXA1d3RjZXB3QksxTUdPSHYtbkt2R25MbWs1SGt1dnhGVFVLUEV4Z1V3N1BBRGszajNWbWRabmtQLVNlMzc3QWV6b1NhNHpvbUkzUVFDTTBBRm1GaUdxdlNqOWd3Z3RYRHBCazVwc2NCZ3l4d18tSFZpQmg3TWxjNHF5Q0VJSTk3QTk4aWpRenh2RWloVjlfN1J3N24yZnNnMG8tTFQ3dUF2RVJOMkhIbU1ZQWMxczB6OXo?oc=5",
+"source": "baochinhphu.vn",
+"summary": "",
+"topics": [
+"dat-dai",
+"kd-bds"
+],
+"published": "2026-11-17T16:10+07:00",
+"found": "2026-11-17T21:18+07:00",
+"score": 39,
+"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng · dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 14,
+"dyn": 18,
+"rec": 7
+},
+"theme": "dat-dai:5",
+"cluster": "theme:dat-dai:5",
+"cluster_label": "Kinh doanh BĐS (mở bán, chuyển nhượng) · Đất đai"
+},
+{
 "id": "a15ac2a4d0ec",
 "title": "Hoàn thiện hai dự thảo luật về kinh doanh bất động sản và nhà ở",
 "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1prN0Ywb2todVZ0TkFUU0NyLVlrMVJHYzNhV2F3TEtTYmt4V1E3UjZuQlZnX2ZOcU93aElyLVJia2ZnVVd0MHB5Wk5Pemt0Z0Z1NkFta3lpSHFiQktrTHZ2aTd0aW5pajJ4TTBEM3RIU3lKa3QxX2FSOGxhVnA0RUtYWnRWZFFiOUwzcldxVlRfMjEtR1ZWWS1GZjlIV1k3Mlkw?oc=5",
@@ -4011,50 +4033,6 @@
 "theme": "kd-bds:5",
 "cluster": "theme:kd-bds:5",
 "cluster_label": "Kinh doanh BĐS (mở bán, chuyển nhượng)"
-},
-{
-"id": "8fa12e9030c1",
-"title": "Dự thảo Nghị quyết Hỗ trợ bồi thường đất lấn, chiếm và tự chuyển mục đích sử dụng đất tại TPHCM chi tiết ra sao?",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVnNnVE5TTVlidFFfcHVXWmRGdmlkZXhYSXY3a0lIOWIwbk5fV3dCdlozajJBZW5sekxBNmV0V3VlbVplcXhsRTJRejJxYjFORjRtS2JRS2w4SUV2b1d1UWRIS2RoRmhuRm5FYWlSNlJNQkhTOXFzUUxwLW5CUjNfYS1vcGFqeGEwY3g4RnZzR2ZhZk5UQmJURDVEa3RKZ1RWbV9OaDlhWHM0R1BwS1RKcnl3VTFFdFRmTGd5X3djSnR2eXZ5d1hrNDUwNTdvMFpoblVhazBZUm01NUloeUxIN3R4Nzg?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-11-14T16:20+07:00",
-"found": "2026-11-14T19:05+07:00",
-"score": 39,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án · dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 16,
-"dyn": 17,
-"rec": 6
-},
-"theme": "dat-dai:3",
-"cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
-},
-{
-"id": "916c32c8dad9",
-"title": "Các cơ quan, tổ chức và người đứng đầu cơ sở cần nắm rõ những thay đổi về công tác PCCC và CNCH theo Nghị định 347/2026/NĐ-CP, ban hành ngày 08/9/2026 của Chính phủ.",
-"url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaXcyd3FPVUsyVlN4LTZhZVN2TnFBYm5tQmR0UHladTR1S3plWWFyQ2I3WkxtcGNMWHNtQ0Fjamtra0IwM1hwanVmaTBDNkhsT0lCUURqR2FkM0otNXFhLXQ4dmluZFp1bDlTYnFmazhTUmdKR2lrNG1FLWZYMEtkWFBVSC1vbUV0eXpQeFFpbGlFNm0tOVdnQnNvMnFnUFoyV3FYN0hoNVl2U0tLZWNmTHR4TEp2TkNOc1ZORzhMaXZGMFlJZU5oZjBPUGlrSGRwZGZwQnhRaWsyX1d3M1ZwN2pyM0g1bWd5ZGhMajdIWWtOaXpMMnRtc3I3X1pOOHZBRDVTOUtPT1VVX1JwdXZpcWNPNVRPdGJJMmlJUEViX2ZMWjdrSXRWVQ?oc=5",
-"source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-"summary": "",
-"topics": [
-"pccc"
-],
-"published": "2026-11-14T15:00+07:00",
-"found": "2026-11-21T07:05+07:00",
-"score": 39,
-"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư · văn bản mới ban hành/thông qua",
-"parts": {
-"rel": 13,
-"dyn": 20,
-"rec": 6
-},
-"theme": "pccc:7",
-"cluster": "doc:ngh-nh-347-2026-n-cp",
-"cluster_label": "Nghị định 347/2026/NĐ-CP"
 },
 {
 "id": "02ce8f040dad",
@@ -4285,26 +4263,26 @@
 "cluster_label": "Khoáng sản & VLXD (cát, đá, đất)"
 },
 {
-"id": "97613e1f89b5",
-"title": "Công văn 6169 hướng dẫn trường hợp không được bồi thường về đất khi thu hồi đất ra sao?",
-"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHpuNVVkWmJjLUVZNFMxcjQ4T3d4VkxVWnYzQ00xcUZDdG1uQXJYZTZBMW1mRnFsNEdWeTFiVEV6RDlLcHNDR3dHWkZFekh2dVp1Sk9MMG8xUjItVjlrMTNhNExtb3Z4QzNDbk43cHdwem95S2VETjZQeE9aaXpJTmc3S2tfdlcxMG9QZlJDTzRoTWlwdXBBZHVCbW1sdy1VYU9TdDFoMUdwLV95ZEZKOFVraG1xT0lqTmFJRlpHdkxodW5EOUVoTFJNLU1idGppMUVYTmlVRm1MUFNYU0x6VlBkb01DZG16OE1aZThPV1pab05xV29yQ1RfZzRCcFV1NWwtZF9VMGhnQQ?oc=5",
+"id": "d75aa147d99e",
+"title": "Nộp báo cáo PCCC cuối năm 2026 online hay trực tiếp theo Nghị định 105?",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPR2tORW5qWjhISTRzRW52dHZVT1g3X0NuLWlVdWpBZERUbUhrejhJRFBUT2ZCQ2hxa3lycDQySW1Uc0wxTEo2YzRnVnBxRW1BZy1HTXZYTlppV3FzOWtHU2lDOURSaEU0RWQzbThvOWw4YjRmN1Y5R25HdWNyNHZ1b1lib0dDR3hSTHJDRFV3cHVwNUN3Uk4zSERfd3hteFl6QUpqZFZPQlkzVU5FenRmaHN5Y0pmaGRWUGdyd0FOeFg2NE9na3R5eVFBeTN0VFZNczg4eElhSVBOZWs3Vlp5V2g1SGVOMFU1bE16R0hZV1FtRWhHelMzNkZB?oc=5",
 "source": "Thư Viện Pháp Luật",
 "summary": "",
 "topics": [
-"dat-dai"
+"pccc"
 ],
-"published": "2026-12-02T15:44+07:00",
-"found": "2026-12-03T14:32+07:00",
+"published": "2026-12-02T15:10+07:00",
+"found": "2026-12-06T08:09+07:00",
 "score": 38,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư",
 "parts": {
-"rel": 16,
-"dyn": 4,
-"rec": 18
+"rel": 13,
+"dyn": 8,
+"rec": 17
 },
-"theme": "dat-dai:3",
-"cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
+"theme": "pccc:7",
+"cluster": "theme:pccc:7",
+"cluster_label": "Phòng cháy chữa cháy"
 },
 {
 "id": "0fb88ef665e1",
@@ -4370,13 +4348,7 @@
 },
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất",
-"also": [
-{
-"source": "Gia đình & Xã hội",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1ZMTFZoeGZTUUpPTVRCcnFQSUM5dS0ydUFPUUtKaVhRVWU5Ui1uR19oR0Y2aDlrMEVFQ19pb2ppdGNsS2lBQ3pxRFVZX0Q5VzhscHhXU2RGaUVCSnpmZ1ZwY2hsTWlxb293SUo4Q2VvT2dhSjBrbXRpem9qMWw2NkhpaXJ4MENaUHRVaFNjd0o2VTNjTHcybUcwSWtuNGRCRUZWQTRuTmU3RVpDdkJ3TmhNbw?oc=5"
-}
-]
+"cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
 "id": "002c48013ca8",
@@ -4445,28 +4417,6 @@
 "cluster_label": "Luật Nhà ở"
 },
 {
-"id": "2e79cc12c727",
-"title": "Bổ sung 3 nhóm công trình được miễn giấy phép xây dựng tại TPHCM theo Quyết định 102/2026/QĐ-UBND",
-"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQemlLMlRsb19ZMjdtanBXOVpiWnJaMm84dHY0T0IweTU5NlhHVDYyc2lNbWU1T2ZUaHY0RkJ4U0pfdU4yUDg3N3R4Y2N4dGhoVWJUdGZ1YTRSWklabFBUWVBZOUhlQkRFY1NvbFdoYmRhZ2ZyVW9LOW1zWGk0bmFNbEY1cGFlUWRTLUF0SzFJbjVuS3VlVng2a21UZndqRjBLY3RFLU5XdjczNDFYUEZWcnNPdzRNOUxpUS1HMFQ3T0xKb3Q3R0I2S01uaXc0Z2N3cW1qaTRiQ2UzdWtfVUdzN3JGQ3NNYlF5TEVIa0VYc0EySzlyaXFtTw?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"xay-dung"
-],
-"published": "2026-11-26T16:15+07:00",
-"found": "2026-11-26T21:59+07:00",
-"score": 38,
-"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án · thay đổi quy định",
-"parts": {
-"rel": 13,
-"dyn": 11,
-"rec": 14
-},
-"theme": "xay-dung:6",
-"cluster": "theme:xay-dung:6",
-"cluster_label": "Cấp phép & thẩm định xây dựng"
-},
-{
 "id": "ebb353ef13ce",
 "title": "Dự thảo Nghị định hướng dẫn Luật Đất đai 2026 (bản mới nhất ngày 18/10/2026) chi tiết thế nào?",
 "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOHNrbHVZUmcyYU1rZ1R1N3JaNVB1N2N1OFkzZlR3UHhrMENQeE4zNHdLb3JocGo1S25aa3QyaS1kUmJ3SXoyZlpSM0hKRERwWVBrUUFjdmJhSEVlR0RwaVlIRnc3MExXVUtiTGxTNTEyODVfd2tTYXRQaHdkQ2Q4a1E4NGZXS3Z3ZThTZDA4ajYtS3JYR2I5LU9pQ0JOV0o4cnFGbmlMdXI0QzdPOENYNUJ0dm1fSVFjcG9hak5fRUc3amtYZmZjVFptU1cwQXJRV1NpWHFDcGc?oc=5",
@@ -4531,6 +4481,50 @@
 ]
 },
 {
+"id": "8fa12e9030c1",
+"title": "Dự thảo Nghị quyết Hỗ trợ bồi thường đất lấn, chiếm và tự chuyển mục đích sử dụng đất tại TPHCM chi tiết ra sao?",
+"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVnNnVE5TTVlidFFfcHVXWmRGdmlkZXhYSXY3a0lIOWIwbk5fV3dCdlozajJBZW5sekxBNmV0V3VlbVplcXhsRTJRejJxYjFORjRtS2JRS2w4SUV2b1d1UWRIS2RoRmhuRm5FYWlSNlJNQkhTOXFzUUxwLW5CUjNfYS1vcGFqeGEwY3g4RnZzR2ZhZk5UQmJURDVEa3RKZ1RWbV9OaDlhWHM0R1BwS1RKcnl3VTFFdFRmTGd5X3djSnR2eXZ5d1hrNDUwNTdvMFpoblVhazBZUm01NUloeUxIN3R4Nzg?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-11-14T16:20+07:00",
+"found": "2026-11-14T19:05+07:00",
+"score": 38,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án · dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 16,
+"dyn": 17,
+"rec": 5
+},
+"theme": "dat-dai:3",
+"cluster": "theme:dat-dai:3",
+"cluster_label": "Quyền sử dụng đất & giao đất"
+},
+{
+"id": "916c32c8dad9",
+"title": "Các cơ quan, tổ chức và người đứng đầu cơ sở cần nắm rõ những thay đổi về công tác PCCC và CNCH theo Nghị định 347/2026/NĐ-CP, ban hành ngày 08/9/2026 của Chính phủ.",
+"url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNaXcyd3FPVUsyVlN4LTZhZVN2TnFBYm5tQmR0UHladTR1S3plWWFyQ2I3WkxtcGNMWHNtQ0Fjamtra0IwM1hwanVmaTBDNkhsT0lCUURqR2FkM0otNXFhLXQ4dmluZFp1bDlTYnFmazhTUmdKR2lrNG1FLWZYMEtkWFBVSC1vbUV0eXpQeFFpbGlFNm0tOVdnQnNvMnFnUFoyV3FYN0hoNVl2U0tLZWNmTHR4TEp2TkNOc1ZORzhMaXZGMFlJZU5oZjBPUGlrSGRwZGZwQnhRaWsyX1d3M1ZwN2pyM0g1bWd5ZGhMajdIWWtOaXpMMnRtc3I3X1pOOHZBRDVTOUtPT1VVX1JwdXZpcWNPNVRPdGJJMmlJUEViX2ZMWjdrSXRWVQ?oc=5",
+"source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+"summary": "",
+"topics": [
+"pccc"
+],
+"published": "2026-11-14T15:00+07:00",
+"found": "2026-11-21T07:05+07:00",
+"score": 38,
+"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư · văn bản mới ban hành/thông qua",
+"parts": {
+"rel": 13,
+"dyn": 20,
+"rec": 5
+},
+"theme": "pccc:7",
+"cluster": "doc:ngh-nh-347-2026-n-cp",
+"cluster_label": "Nghị định 347/2026/NĐ-CP"
+},
+{
 "id": "82b7bab92e65",
 "title": "Sáp nhập thành công Vĩnh Phúc, Hòa Bình, đây là quy định mới nhất ở Phú Thọ về khai thác, kinh doanh vật liệu xây dựng-loại hàng hóa đang hot hiện nay",
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUWRSMmIyUy01eFZpY2xLUHktNGJXU1EzU0FuMHRnRGNHSlRlSFdUSXI3a01aeFVuVThJN19XbUhwWHNESmZYMEFtNmNEVU5HZC1lQlByU21KaVBDcWpybVlGd1gya0luZVoweGRHci00bU1mUzEwSUM3T2FONkJGamoxbThKak9KQ2pfTGRNc0dnN0xFdVZUeUt2R1lHeTkxWVFWbHBlLXVhLVBYTVJ1U0hNVmlLVThRTTJpQk1RdzFyczktZkp2ZTNCbC12UDFjT0VLUWRNMjJRM01uT0RrZUVB?oc=5",
@@ -4551,6 +4545,28 @@
 "theme": "khoang-san:8",
 "cluster": "theme:khoang-san:8",
 "cluster_label": "Khoáng sản & VLXD (cát, đá, đất)"
+},
+{
+"id": "97613e1f89b5",
+"title": "Công văn 6169 hướng dẫn trường hợp không được bồi thường về đất khi thu hồi đất ra sao?",
+"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOHpuNVVkWmJjLUVZNFMxcjQ4T3d4VkxVWnYzQ00xcUZDdG1uQXJYZTZBMW1mRnFsNEdWeTFiVEV6RDlLcHNDR3dHWkZFekh2dVp1Sk9MMG8xUjItVjlrMTNhNExtb3Z4QzNDbk43cHdwem95S2VETjZQeE9aaXpJTmc3S2tfdlcxMG9QZlJDTzRoTWlwdXBBZHVCbW1sdy1VYU9TdDFoMUdwLV95ZEZKOFVraG1xT0lqTmFJRlpHdkxodW5EOUVoTFJNLU1idGppMUVYTmlVRm1MUFNYU0x6VlBkb01DZG16OE1aZThPV1pab05xV29yQ1RfZzRCcFV1NWwtZF9VMGhnQQ?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-12-02T15:44+07:00",
+"found": "2026-12-03T14:32+07:00",
+"score": 37,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"parts": {
+"rel": 16,
+"dyn": 4,
+"rec": 17
+},
+"theme": "dat-dai:3",
+"cluster": "theme:dat-dai:3",
+"cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
 "id": "94cd03e9b4b5",
@@ -4620,58 +4636,26 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "08e9cba3e528",
-"title": "Tải về file dự thảo Luật Đất đai 2026 bản trình Quốc hội thông qua ngày 21/11/2026 ở đâu? Dự thảo Luật Đất đai mới có nội dung gì?",
-"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPazlPQVR6TTZuZkRiMjJMSkFXVklSOTdjME1GM0Q1OEgxbzNXMGJjekpqTWNvVm5QazNUT3FweXZBalVFMDFsU0RJRXJQbHRWY2dfdTByeFl3RUVPRFc4SmVTTi1kQ2JZaTJPSnFSa1dqVV9iRl80dDBtNlBMUF9aMVFFRWFrdzZ3WERWcTNUQzdwRWlYMFFlTHNvdnVPTUlXTWFLSVB0MWRSUmtuVjI5SkZHa1VMdDhyWWpsR0xUa1RoR0F6dFllWUMwb1B6SUdLQ2lwaURmMXpiOXB6STM0VlVrZkd2VlZfU3gxZ05jUGVYSnBYTHZTNw?oc=5",
+"id": "2e79cc12c727",
+"title": "Bổ sung 3 nhóm công trình được miễn giấy phép xây dựng tại TPHCM theo Quyết định 102/2026/QĐ-UBND",
+"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQemlLMlRsb19ZMjdtanBXOVpiWnJaMm84dHY0T0IweTU5NlhHVDYyc2lNbWU1T2ZUaHY0RkJ4U0pfdU4yUDg3N3R4Y2N4dGhoVWJUdGZ1YTRSWklabFBUWVBZOUhlQkRFY1NvbFdoYmRhZ2ZyVW9LOW1zWGk0bmFNbEY1cGFlUWRTLUF0SzFJbjVuS3VlVng2a21UZndqRjBLY3RFLU5XdjczNDFYUEZWcnNPdzRNOUxpUS1HMFQ3T0xKb3Q3R0I2S01uaXc0Z2N3cW1qaTRiQ2UzdWtfVUdzN3JGQ3NNYlF5TEVIa0VYc0EySzlyaXFtTw?oc=5",
 "source": "Thư Viện Pháp Luật",
 "summary": "",
 "topics": [
-"dat-dai"
+"xay-dung"
 ],
-"published": "2026-11-23T16:19+07:00",
-"found": "2026-11-23T22:54+07:00",
+"published": "2026-11-26T16:15+07:00",
+"found": "2026-11-26T21:59+07:00",
 "score": 37,
-"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
+"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án · thay đổi quy định",
 "parts": {
-"rel": 0,
-"dyn": 25,
-"rec": 12
+"rel": 13,
+"dyn": 11,
+"rec": 13
 },
-"theme": "dat-dai:None",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeGhNVVdiNGJsVzA5MkxXS3FaQm9mcHN6MXFMckNuYXVqcHdvTGNYN2NWZ1ZfVWQ2aE9STWZQNXVQbTZ4UlJKSkxNTXBSWE1hdE9MLVM5Ykl5M21oYTQ3YzlIZ3lvczM4U3lMckRxUFAxZVlKcUthSUg2QUxwWU93bi1EYXF1YTM3MU5neWIwS2c5T21KeGo4MTBBcFMwWDN4NEZyLThtMVdEMUhDMzkxTHVvRkd5bWlndXRsenVLc2FXVFZlMC1KTlhkdFkzaVlpRnYxT3M4bkthdlRDdVNDdnI4Yw?oc=5"
-},
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcXRSNlB6SkNCcG1BQmw1UDJhUmc1UWRSR3FfNE9GLTFudjhlSGV2ZlZzX0lXZUI5MmVpbHZIdHA1OEwyV0FEMTg3NGJWeFplQ1VncG5uTHNyNTc5QldTR2pLQUNOZGhjS3l5N0RDU3FmaUcwWVlLNnh6d1ZnYWZmOWtrREd1bjBhNUpTVG83SmlLdG9LX1Z1WDM1QmZiaEh4ekpnVlpWaGRDdWZodjJUTjY4ZzlZQjJja1JYTlp6RndkVlVPMlhYbEhkS0F6clpKS1A5SER4NmVEN281alFtbThNMU1VR0Q0djdnVlpKOVB5Z0R0SFVv?oc=5"
-}
-]
-},
-{
-"id": "bc952c653dd6",
-"title": "Dự thảo Luật Đất đai sửa đổi 2026 thông qua ngày 21/11/2026 là bản nào? File Dự thảo Luật Đất đai 2026 sửa đổi pdf?",
-"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWDZUU1J6NnNjdzFVQW9CTTZpcWoxaHNOVDBkU01NM0JkZHBWZW91VllpN0xGODVPX2xqY2JFenpYcjBkRE55TkVCV3VhUXYzM3pkUVQtdTdRVlBfMDZsRDAxdzNKa0dNeXN4V0R0OGRmYThmeUlHTEpWcXNwamwwSGh0bnluTTVVWDNPQzJYTVJWMkFkMHVXTjhFWXc4T0ZlLW1RYmlKQ3Rlc2Zady0tSzhzWnJpVExBc3lZWEdCaGVERWNqU2lNZUZQTlRBRlRkU2JBRzIwOEljbXdsZG9OWWUyWXMzZw?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-11-23T15:48+07:00",
-"found": "2026-11-26T01:39+07:00",
-"score": 37,
-"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 0,
-"dyn": 25,
-"rec": 12
-},
-"theme": "dat-dai:None",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
+"theme": "xay-dung:6",
+"cluster": "theme:xay-dung:6",
+"cluster_label": "Cấp phép & thẩm định xây dựng"
 },
 {
 "id": "4deea4463571",
@@ -4761,28 +4745,6 @@
 "theme": "nha-o:5",
 "cluster": "law:luat-kinh-doanh-bds",
 "cluster_label": "Luật Kinh doanh BĐS"
-},
-{
-"id": "c37385c6a549",
-"title": "Hệ số điều chỉnh mức biến động thị trường về giá đất tại Đồng Nai theo Nghị quyết 32/2026/NQ-HĐND",
-"url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOM1lkZUJzcklvT194VEhjakpCcmhuWWZ0bXRTYk5Ub0VhYVV5SzlnaGhhUGhZdlNKZUJfMXJyRFlQTUdXUi1DX3E0N2lBeTF4U2tqTFBQdkZ5UElfbmFPbjM1ODRzRHFvMXhxeWJxZXlLbFdudjdfMTZva1B5d0tjMDdiVGNfTk5PaFMtRmxQc3pCVDFOZU9BYW1tUGtQaFNKM1lfMmo0MXhKY05rRzZVTUxJVVdJbmlCTGJtRmxobUU3VHFZdnZaM19kSXRLcUs3ZldQR1VWbGl6UHJJLVg3ZmJWWllkSmNaajhVbXk3MGwwenFsYnNCQTV1bEJySUdKajBHYUxfcUYzT1pnbUtlZnZZNWdUMTh1?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-11-17T15:20+07:00",
-"found": "2026-11-17T21:18+07:00",
-"score": 37,
-"why": "Giá đất / tiền sử dụng đất – tác động chi phí quỹ đất & giá bán",
-"parts": {
-"rel": 22,
-"dyn": 7,
-"rec": 8
-},
-"theme": "dat-dai:2",
-"cluster": "doc:ngh-quy-t-32-2026-nq-hdnd",
-"cluster_label": "Nghị quyết 32/2026/NQ-HDND"
 },
 {
 "id": "e482e5184c2d",
@@ -4911,29 +4873,6 @@
 "parts": {
 "rel": 28,
 "dyn": 7,
-"rec": 2
-},
-"theme": "dia-gioi:17",
-"cluster": "theme:dia-gioi:17",
-"cluster_label": "Sáp nhập, sắp xếp & đổi tên đơn vị hành chính",
-"impact": "rà soát địa danh/đơn vị hành chính trong địa chỉ các bên và địa điểm dự án; ghi theo tên và ngày hiệu lực của văn bản gốc."
-},
-{
-"id": "02a86c407bea",
-"title": "Hà Nội - Phú Thọ điều chỉnh địa giới: Người dân có phải đổi giấy tờ?",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDY2MGVEQWlHLXVOa3E2bjU3Mm9wTDFrLTBCX3o2d1VXN0RsOExsUllQY3ItZ2ttSVNmWDdQSTBnZ1QzVzB1N0tMLThjN0RScDdXNm1NVlFJbFc3cl9rSE9DWUJJbjFmaFVYNEF5dnVWRllsdmlpTEUyZkxOZlRMNnRFOVZvcWRub0U1SzJLYi1QMmhH?oc=5",
-"source": "Báo Văn Hóa",
-"summary": "",
-"topics": [
-"dia-gioi"
-],
-"published": "2026-11-08T16:14+07:00",
-"found": "2026-11-13T06:26+07:00",
-"score": 37,
-"why": "Áp dụng tại Hà Nội (thị trường dự án); Địa giới/tên đơn vị hành chính thay đổi – ảnh hưởng địa chỉ & địa điểm trong hợp đồng",
-"parts": {
-"rel": 35,
-"dyn": 0,
 "rec": 2
 },
 "theme": "dia-gioi:17",
@@ -5120,24 +5059,52 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "71c7358c6f97",
-"title": "Luật Đất đai 2026: Đất nào được cấp sổ đỏ, quyền lợi người bị thu hồi đất gồm những gì?",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSE5DaWVyY2hKdUQxQkJGRDNNQkFhbFkyT3NFdlFCaDJJNWdVRHdLQ2JhYkxwZkZqZXJoQUJ0Q0puWXMtVEtFUWNQdU1heHJaV3I1MkJNSjdBZGZac2dnak9Bc21CZFZhclp1M1BjX01VSUpKcmpWV0tDazYtX1Z4N0g0bWg3QzFKRFNkMVNYM3NfYmhiaVR2LVpZRGxvY19vdFFyV3ZrYTc3bV80QnNWcmxfQnYwX2lnYmNZbnl6TGJfT3A1ckFYeA?oc=5",
-"source": "Báo Xây dựng",
+"id": "08e9cba3e528",
+"title": "Tải về file dự thảo Luật Đất đai 2026 bản trình Quốc hội thông qua ngày 21/11/2026 ở đâu? Dự thảo Luật Đất đai mới có nội dung gì?",
+"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPazlPQVR6TTZuZkRiMjJMSkFXVklSOTdjME1GM0Q1OEgxbzNXMGJjekpqTWNvVm5QazNUT3FweXZBalVFMDFsU0RJRXJQbHRWY2dfdTByeFl3RUVPRFc4SmVTTi1kQ2JZaTJPSnFSa1dqVV9iRl80dDBtNlBMUF9aMVFFRWFrdzZ3WERWcTNUQzdwRWlYMFFlTHNvdnVPTUlXTWFLSVB0MWRSUmtuVjI5SkZHa1VMdDhyWWpsR0xUa1RoR0F6dFllWUMwb1B6SUdLQ2lwaURmMXpiOXB6STM0VlVrZkd2VlZfU3gxZ05jUGVYSnBYTHZTNw?oc=5",
+"source": "Thư Viện Pháp Luật",
 "summary": "",
 "topics": [
 "dat-dai"
 ],
 "published": "2026-11-23T16:19+07:00",
-"found": "2026-11-26T14:30+07:00",
+"found": "2026-11-23T22:54+07:00",
 "score": 36,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
 "parts": {
-"rel": 16,
-"dyn": 8,
-"rec": 12
+"rel": 0,
+"dyn": 25,
+"rec": 11
 },
-"theme": "dat-dai:3",
+"theme": "dat-dai:None",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai",
+"also": [
+{
+"source": "Thư Viện Pháp Luật",
+"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcXRSNlB6SkNCcG1BQmw1UDJhUmc1UWRSR3FfNE9GLTFudjhlSGV2ZlZzX0lXZUI5MmVpbHZIdHA1OEwyV0FEMTg3NGJWeFplQ1VncG5uTHNyNTc5QldTR2pLQUNOZGhjS3l5N0RDU3FmaUcwWVlLNnh6d1ZnYWZmOWtrREd1bjBhNUpTVG83SmlLdG9LX1Z1WDM1QmZiaEh4ekpnVlpWaGRDdWZodjJUTjY4ZzlZQjJja1JYTlp6RndkVlVPMlhYbEhkS0F6clpKS1A5SER4NmVEN281alFtbThNMU1VR0Q0djdnVlpKOVB5Z0R0SFVv?oc=5"
+}
+]
+},
+{
+"id": "bc952c653dd6",
+"title": "Dự thảo Luật Đất đai sửa đổi 2026 thông qua ngày 21/11/2026 là bản nào? File Dự thảo Luật Đất đai 2026 sửa đổi pdf?",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWDZUU1J6NnNjdzFVQW9CTTZpcWoxaHNOVDBkU01NM0JkZHBWZW91VllpN0xGODVPX2xqY2JFenpYcjBkRE55TkVCV3VhUXYzM3pkUVQtdTdRVlBfMDZsRDAxdzNKa0dNeXN4V0R0OGRmYThmeUlHTEpWcXNwamwwSGh0bnluTTVVWDNPQzJYTVJWMkFkMHVXTjhFWXc4T0ZlLW1RYmlKQ3Rlc2Zady0tSzhzWnJpVExBc3lZWEdCaGVERWNqU2lNZUZQTlRBRlRkU2JBRzIwOEljbXdsZG9OWWUyWXMzZw?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-11-23T15:48+07:00",
+"found": "2026-11-26T01:39+07:00",
+"score": 36,
+"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 0,
+"dyn": 25,
+"rec": 11
+},
+"theme": "dat-dai:None",
 "cluster": "law:luat-dat-dai",
 "cluster_label": "Luật Đất đai"
 },
@@ -5276,6 +5243,28 @@
 "impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
+"id": "c37385c6a549",
+"title": "Hệ số điều chỉnh mức biến động thị trường về giá đất tại Đồng Nai theo Nghị quyết 32/2026/NQ-HĐND",
+"url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOM1lkZUJzcklvT194VEhjakpCcmhuWWZ0bXRTYk5Ub0VhYVV5SzlnaGhhUGhZdlNKZUJfMXJyRFlQTUdXUi1DX3E0N2lBeTF4U2tqTFBQdkZ5UElfbmFPbjM1ODRzRHFvMXhxeWJxZXlLbFdudjdfMTZva1B5d0tjMDdiVGNfTk5PaFMtRmxQc3pCVDFOZU9BYW1tUGtQaFNKM1lfMmo0MXhKY05rRzZVTUxJVVdJbmlCTGJtRmxobUU3VHFZdnZaM19kSXRLcUs3ZldQR1VWbGl6UHJJLVg3ZmJWWllkSmNaajhVbXk3MGwwenFsYnNCQTV1bEJySUdKajBHYUxfcUYzT1pnbUtlZnZZNWdUMTh1?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-11-17T15:20+07:00",
+"found": "2026-11-17T21:18+07:00",
+"score": 36,
+"why": "Giá đất / tiền sử dụng đất – tác động chi phí quỹ đất & giá bán",
+"parts": {
+"rel": 22,
+"dyn": 7,
+"rec": 7
+},
+"theme": "dat-dai:2",
+"cluster": "doc:ngh-quy-t-32-2026-nq-hdnd",
+"cluster_label": "Nghị quyết 32/2026/NQ-HDND"
+},
+{
 "id": "0510015e8a50",
 "title": "Tổng hợp Nghị quyết bảng giá đất Đồng Nai 2026",
 "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSmFvcWkwQ0s3WUF2c1hhUlJWTXBTcVptZloweU9vQTNIdDc4TzJUY3RwMFJIRnhLa1hVVVptTS1zeXVURXNqdTlUNlhjN2ttbWxidHBXWW54OGdJTHYxclZpVVZKTDhQUjBsWlpsaGIwNFJacnRtN1RUOVRmYkRpTjdsSkIwNXlmWHdvTVpaWEFZaEROSVQwYXAyRzJ1Z3ZNcmZFVTMwS0ozZmVvTHRZbm8tZFVwdWdmQUVnd2JXMkVBbEJhR2NEd2xxU1JTMC1wbTlYOA?oc=5",
@@ -5321,26 +5310,49 @@
 "cluster_label": "Luật Nhà ở"
 },
 {
-"id": "a0522f04a5e3",
-"title": "Giỏ hàng The Bloom căn hộ 43m2, giá thỏa thuận, chính sách linh hoạt| Vị trí bản đồ & khu vực xung quanh",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uNzN5UFhQbjYtSWwwUk1ja21tM1AzYlFMMGNId21jQ09OZ2I4RzZUTjV6ZTFlLWxUSDZfZWtfaUR6RnZCWW5TX2FuNEtTZVdCcTJoZENpZEV5UjlaNVdnNnJhdGJSRjIydUxXd1kwQXY4WkdkTUxvZExXUQ?oc=5",
-"source": "cafeland.vn",
+"id": "02a86c407bea",
+"title": "Hà Nội - Phú Thọ điều chỉnh địa giới: Người dân có phải đổi giấy tờ?",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDY2MGVEQWlHLXVOa3E2bjU3Mm9wTDFrLTBCX3o2d1VXN0RsOExsUllQY3ItZ2ttSVNmWDdQSTBnZ1QzVzB1N0tMLThjN0RScDdXNm1NVlFJbFc3cl9rSE9DWUJJbjFmaFVYNEF5dnVWRllsdmlpTEUyZkxOZlRMNnRFOVZvcWRub0U1SzJLYi1QMmhH?oc=5",
+"source": "Báo Văn Hóa",
+"summary": "",
+"topics": [
+"dia-gioi"
+],
+"published": "2026-11-08T16:14+07:00",
+"found": "2026-11-13T06:26+07:00",
+"score": 36,
+"why": "Áp dụng tại Hà Nội (thị trường dự án); Địa giới/tên đơn vị hành chính thay đổi – ảnh hưởng địa chỉ & địa điểm trong hợp đồng",
+"parts": {
+"rel": 35,
+"dyn": 0,
+"rec": 1
+},
+"theme": "dia-gioi:17",
+"cluster": "theme:dia-gioi:17",
+"cluster_label": "Sáp nhập, sắp xếp & đổi tên đơn vị hành chính",
+"impact": "rà soát địa danh/đơn vị hành chính trong địa chỉ các bên và địa điểm dự án; ghi theo tên và ngày hiệu lực của văn bản gốc."
+},
+{
+"id": "050093d7fb1f",
+"title": "Luật Nhà ở sửa đổi tăng quyền quyết định của cư dân, siết giám sát ban quản trị",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWFES1B3VjBCUnlHRDhSWXpvbUZyOXg2ZHh6Y2Rqa0pkaURlZWtlOW1FeE5RYmJFbEJzMGhQa1VpQVR2M2FVYVZpZDJ1NEphQjB0QTd0RFlyTnFOR09KU0haemNpUGMxYVkyYjhPU1R4bl9JSEpjVmtuYlpwNDNUbHBNSFpzYnRKQ19ObFJNMDdBY2Jwa2pmM1ZsUS1sajBjdjdpNlV3UGxEVG9EQnh4U2hPTzhldWF6?oc=5",
+"source": "Tạp chí Người xây dựng",
 "summary": "",
 "topics": [
 "nha-o"
 ],
-"published": "2026-12-05T14:37+07:00",
-"found": "2026-12-05T21:12+07:00",
+"published": "2026-12-06T08:06+07:00",
+"found": "2026-12-06T10:50+07:00",
 "score": 35,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
+"why": "Chính sách ngành BĐS/xây dựng · thay đổi quy định",
 "parts": {
-"rel": 15,
-"dyn": 0,
+"rel": 0,
+"dyn": 15,
 "rec": 20
 },
-"theme": "nha-o:4",
-"cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
+"theme": "nha-o:None",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở"
 },
 {
 "id": "939a889bbaad",
@@ -5541,26 +5553,26 @@
 "cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
-"id": "d2b79b1a11ae",
-"title": "Quỹ bảo trì, ban quản trị, đơn vị vận hành: những quy định giúp chung cư bền lâu trong luật mới",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1pEZWZ3U1dKd2swQzJtdFRkbktHR2tocVhJeG8xbFI2bVc5YS1xbzZRMTZWV2lFeDZ1ejY2b2ZUWktNNnFJZWxEeXY2UkJLcGJ6dHNIeExSTEZBNUNWS1I1MWp3OGdJMGJob1ZTZmRIa3FZTmJPUXVjeWJ4bW9wZGdocWtXSkJnTV84Yjc4UjR0Xzl3Vkd0cUdzZkxRMXdsMjQ0Tm1iWXBpa2VvNUNPTkVtMVNNcG5pSHl5bkJiYUdVN2oxRGd2OHdn?oc=5",
-"source": "VTV.vn",
+"id": "71c7358c6f97",
+"title": "Luật Đất đai 2026: Đất nào được cấp sổ đỏ, quyền lợi người bị thu hồi đất gồm những gì?",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSE5DaWVyY2hKdUQxQkJGRDNNQkFhbFkyT3NFdlFCaDJJNWdVRHdLQ2JhYkxwZkZqZXJoQUJ0Q0puWXMtVEtFUWNQdU1heHJaV3I1MkJNSjdBZGZac2dnak9Bc21CZFZhclp1M1BjX01VSUpKcmpWV0tDazYtX1Z4N0g0bWg3QzFKRFNkMVNYM3NfYmhiaVR2LVpZRGxvY19vdFFyV3ZrYTc3bV80QnNWcmxfQnYwX2lnYmNZbnl6TGJfT3A1ckFYeA?oc=5",
+"source": "Báo Xây dựng",
 "summary": "",
 "topics": [
-"nha-o"
+"dat-dai"
 ],
-"published": "2026-11-23T14:44+07:00",
-"found": "2026-11-23T22:54+07:00",
+"published": "2026-11-23T16:19+07:00",
+"found": "2026-11-26T14:30+07:00",
 "score": 35,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
 "parts": {
-"rel": 15,
+"rel": 16,
 "dyn": 8,
-"rec": 12
+"rec": 11
 },
-"theme": "nha-o:4",
-"cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
+"theme": "dat-dai:3",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "3869c9184d16",
@@ -5605,28 +5617,6 @@
 "theme": "dat-dai:None",
 "cluster": "law:luat-dat-dai",
 "cluster_label": "Luật Đất đai"
-},
-{
-"id": "96034c60ea44",
-"title": "Lấy ý kiến góp ý đối với dự thảo dự thảo Tờ trình và dự thảo Thông tư bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Xây dựng ban hành, liên tịch ban hành",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByYTJRY0dhYkFPaUFNbERtQXdvNXJCMmFJMjNFSVpMZnVuS2g4ajFtdEpKVmVmelZFeFlyVTVuR25UQW1nc0dHVFozekVpQkZEVXE2V2NXbGNQN3RTWkMzZERWT0dzVHZjVTJZ?oc=5",
-"source": "Cổng thông tin điện tử Bộ Xây dựng",
-"summary": "",
-"topics": [
-"xay-dung"
-],
-"published": "2026-11-20T15:00+07:00",
-"found": "2026-11-29T21:07+07:00",
-"score": 35,
-"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 0,
-"dyn": 25,
-"rec": 10
-},
-"theme": "xay-dung:None",
-"cluster": "topic:xay-dung",
-"cluster_label": "Xây dựng"
 },
 {
 "id": "06413e1c54fb",
@@ -5768,6 +5758,28 @@
 "impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
+"id": "a0522f04a5e3",
+"title": "Giỏ hàng The Bloom căn hộ 43m2, giá thỏa thuận, chính sách linh hoạt| Vị trí bản đồ & khu vực xung quanh",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uNzN5UFhQbjYtSWwwUk1ja21tM1AzYlFMMGNId21jQ09OZ2I4RzZUTjV6ZTFlLWxUSDZfZWtfaUR6RnZCWW5TX2FuNEtTZVdCcTJoZENpZEV5UjlaNVdnNnJhdGJSRjIydUxXd1kwQXY4WkdkTUxvZExXUQ?oc=5",
+"source": "cafeland.vn",
+"summary": "",
+"topics": [
+"nha-o"
+],
+"published": "2026-12-05T14:37+07:00",
+"found": "2026-12-05T21:12+07:00",
+"score": 34,
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
+"parts": {
+"rel": 15,
+"dyn": 0,
+"rec": 19
+},
+"theme": "nha-o:4",
+"cluster": "theme:nha-o:4",
+"cluster_label": "Chung cư & nhà ở thương mại"
+},
+{
 "id": "19c68efbffaa",
 "title": "Công bố dự án căn hộ Thăng Long Home - Hưng Phú. Chính sách bán hàng đặc biệt| Vị trí bản đồ & khu vực xung quanh",
 "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVnl0aTdWQWhuOGo1eU1XMVJYRzB4c0xobElNR3ZHWGlsWUtYNEExSTRVcFdtS2dFZElYdXAyZlJyc0FQSmkwUER4MHFyMkhuMzZ6ZVl2UVBvM0hQbjRtQjVjQU51Ym10SGdNY2xob3lZZWVsMlNJRTFZeERRbTVLN3U4Nk4tVUJmeXNRdTU3UThyTGZGZzU2alVHMW0zSGFHU1l6c0o3T1d0SkFrMTRLcWNNb09lUGNDTDVRUXVLRThhNWtW?oc=5",
@@ -5878,28 +5890,6 @@
 "cluster_label": "Cấp phép & thẩm định xây dựng"
 },
 {
-"id": "734718c8f54e",
-"title": "QUY ĐỊNH MỚI: Công trình được MIỄN GIẤY PHÉP XÂY DỰNG trên địa bàn TPHCM từ 30/11/2026",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnFTZ1lHcS02X3dyQmlQVk1KaGFxU3JNYlhPLXJvRjZUeWJIdWxHYnBFYWRQWnJHaXItR1lUSDlyamo0MmlGdDd4ODU0LTU0Y1VMbkRSN0VSak5LcUY2czhhTXFWTTlMQ1FTUlh4RWdmTHJGaFZJdTQwMjRrNC1rNjdoYWE5d25xOWwwWTZDVDJmVXQ2V1lYc1l2Z2MyVXdBRVhzd2pIRUkyLXd3SDh6NGhLdDZuLXFacExmWVVuSmRCelRMRDZlY2NIeDR2M1ZLMXZOLUEyamw0UVVS?oc=5",
-"source": "xaydungchinhsach.chinhphu.vn",
-"summary": "",
-"topics": [
-"xay-dung"
-],
-"published": "2026-11-26T14:18+07:00",
-"found": "2026-11-26T14:30+07:00",
-"score": 34,
-"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án · thay đổi quy định",
-"parts": {
-"rel": 13,
-"dyn": 7,
-"rec": 14
-},
-"theme": "xay-dung:6",
-"cluster": "theme:xay-dung:6",
-"cluster_label": "Cấp phép & thẩm định xây dựng"
-},
-{
 "id": "b41e72c84d7b",
 "title": "Luật Kinh doanh bất động sản 2026 Cấm thu tiền giữ chỗ nhà chưa đủ điều kiện",
 "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQmpkV3gtSDZZWEt0RXhOMDVJaThtR2tKZ2xYMXQ4OFA1ZGNBb2U1RUo0SDF2c2FsQlJDZXhlNGh2YUNvQjBIano5X3Q1SDVYZVEtU2wyaUlJeHdNWGZvVTV0YW4tU2VkM0o1WGhaTmJEd3JVQkhwOG0yMjBXTmdEeHNudFUwdDBUMG5tb2E1cEFMcHJoY1RmSUFiX2g2SU9zNnlsVXhCUzVLOEphZkxIczRvSW84cVFNbmJrRUc0LWhjVGRkaHJuRmhkeVI3VExva0FUeU9JOHE4Z2pRLV9Lc0ltV0M0cFJhMnNUcHo0a0N3elpXZmZwbG1wSEdFN0tlZWVteA?oc=5",
@@ -5932,48 +5922,26 @@
 ]
 },
 {
-"id": "2ce0a818a866",
-"title": "Quy định mới về quyền lợi chủ căn hộ khi chung cư hết niên hạn sử dụng",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWThVVmktdHRSaXRPbUp0N1FMY0t5dXFTWFFfU3U0ZXZaVko0U3IzZDhXY3BuUnJwcHczS1JxdEl2X0d3RkplTFVUVmlRVlBzR0U2X3dSblplWXAxZUFKRHpMaVprT1VCRFhmdFB4cVVZSm42VDdCbXJ4SExGRS1kckdpaGR4SVdZdGR3U1lRaDlBU05fYUttd0xpREJKT1EwM3EwN0wwS3pOT0U?oc=5",
-"source": "Báo Tiền Phong",
+"id": "d2b79b1a11ae",
+"title": "Quỹ bảo trì, ban quản trị, đơn vị vận hành: những quy định giúp chung cư bền lâu trong luật mới",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1pEZWZ3U1dKd2swQzJtdFRkbktHR2tocVhJeG8xbFI2bVc5YS1xbzZRMTZWV2lFeDZ1ejY2b2ZUWktNNnFJZWxEeXY2UkJLcGJ6dHNIeExSTEZBNUNWS1I1MWp3OGdJMGJob1ZTZmRIa3FZTmJPUXVjeWJ4bW9wZGdocWtXSkJnTV84Yjc4UjR0Xzl3Vkd0cUdzZkxRMXdsMjQ0Tm1iWXBpa2VvNUNPTkVtMVNNcG5pSHl5bkJiYUdVN2oxRGd2OHdn?oc=5",
+"source": "VTV.vn",
 "summary": "",
 "topics": [
 "nha-o"
 ],
-"published": "2026-11-23T15:00+07:00",
-"found": "2026-12-03T01:10+07:00",
+"published": "2026-11-23T14:44+07:00",
+"found": "2026-11-23T22:54+07:00",
 "score": 34,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · thay đổi quy định",
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
 "parts": {
 "rel": 15,
-"dyn": 7,
-"rec": 12
+"dyn": 8,
+"rec": 11
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
 "cluster_label": "Chung cư & nhà ở thương mại"
-},
-{
-"id": "46757d86616e",
-"title": "M&A bất động sản: Hoàn thiện pháp luật về chuyển nhượng dự án trong bối cảnh mới",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM2N3eGZpZ25yZEJhdTM1U3UxSHZ0YTRQSElCb3Fmd2J2Yk9Ubl9ybXo3eVFVWERWaFhka0VrVGZwYlZMZzRKTHNZRk93MUNFSGl5UkNmR3Z0TVgzaEJQZE9ZTjhuWVRXV01QdWwxTmJXQVg0N01RQThOMWM3aDhyQ1ZFR0Q1ckU1UVZIaDA1V1lsZzJLRlZSblhMR3o5a1U4MHkyWA?oc=5",
-"source": "Vietnam.vn",
-"summary": "",
-"topics": [
-"kd-bds"
-],
-"published": "2026-11-23T15:00+07:00",
-"found": "2026-12-04T18:34+07:00",
-"score": 34,
-"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng",
-"parts": {
-"rel": 14,
-"dyn": 8,
-"rec": 12
-},
-"theme": "kd-bds:5",
-"cluster": "theme:kd-bds:5",
-"cluster_label": "Kinh doanh BĐS (mở bán, chuyển nhượng)"
 },
 {
 "id": "775e029297be",
@@ -6019,6 +5987,28 @@
 "theme": "dat-dai:3",
 "cluster": "law:luat-dat-dai",
 "cluster_label": "Luật Đất đai"
+},
+{
+"id": "96034c60ea44",
+"title": "Lấy ý kiến góp ý đối với dự thảo dự thảo Tờ trình và dự thảo Thông tư bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Xây dựng ban hành, liên tịch ban hành",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByYTJRY0dhYkFPaUFNbERtQXdvNXJCMmFJMjNFSVpMZnVuS2g4ajFtdEpKVmVmelZFeFlyVTVuR25UQW1nc0dHVFozekVpQkZEVXE2V2NXbGNQN3RTWkMzZERWT0dzVHZjVTJZ?oc=5",
+"source": "Cổng thông tin điện tử Bộ Xây dựng",
+"summary": "",
+"topics": [
+"xay-dung"
+],
+"published": "2026-11-20T15:00+07:00",
+"found": "2026-11-29T21:07+07:00",
+"score": 34,
+"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua, dự thảo đang lấy ý kiến",
+"parts": {
+"rel": 0,
+"dyn": 25,
+"rec": 9
+},
+"theme": "xay-dung:None",
+"cluster": "topic:xay-dung",
+"cluster_label": "Xây dựng"
 },
 {
 "id": "0c2169eb1825",
@@ -6225,72 +6215,6 @@
 ]
 },
 {
-"id": "630cb2d008c8",
-"title": "429/2026/NĐ-CP - Nghị định số 429/2026/NĐ-CP của Chính phủ: Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, đượ",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNl9wM1M4dnpsbk8xYUE3dG9yZmswUVhwMndpbVhydE5WSjN1SW1kSE1VZjhRcDJfNUpKbnF2NVZ0U2dRQjQ1VlpOdm9MOEhBb3dYczVHaTJqSlV4SjlmenZlLVMzMGROMG5wS0UwaVo?oc=5",
-"source": "Bộ Xây dựng",
-"summary": "",
-"topics": [
-"xay-dung"
-],
-"published": "2026-12-02T16:43+07:00",
-"found": "2026-12-03T01:10+07:00",
-"score": 33,
-"why": "Chính sách ngành BĐS/xây dựng · thay đổi quy định",
-"parts": {
-"rel": 0,
-"dyn": 15,
-"rec": 18
-},
-"theme": "xay-dung:None",
-"cluster": "doc:ngh-nh-429-2026-n-cp",
-"cluster_label": "Nghị định 429/2026/NĐ-CP"
-},
-{
-"id": "a9c87c0faa30",
-"title": "Bán căn hộ chung cư: BÁN NHANH 2PN 2WC full chính sách giá tốt nhất thị trường| Vị trí bản đồ & khu vực xung quanh",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdGZtZmdXWWJfelpzRGtPTkppZ0llRU1vWEg1VWROZ3FTODItRG5wVC1nNUo3MXM1a1dnSWtCODlvWGIzTXdOeHdkTW45ZHdYUXJ0ZXJSMFhHUF9jWTAtcjFRQ0l2Q2pKSVdFWXMxR3lqODRuNjVfRlA2QVJzbUM0YnJ3R0ZyZFJ2bFFBTlA5aTA2RUNDSXAza1BqaVNDTDdqTWd3Nm53bGw2MUQ0X0dsN1M0ZzhUMXE3RWF2RDFaVVVNTTc2b1ZrNQ?oc=5",
-"source": "cafeland.vn",
-"summary": "",
-"topics": [
-"nha-o"
-],
-"published": "2026-12-02T14:58+07:00",
-"found": "2026-12-03T06:38+07:00",
-"score": 33,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
-"parts": {
-"rel": 15,
-"dyn": 0,
-"rec": 18
-},
-"theme": "nha-o:4",
-"cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
-},
-{
-"id": "bbdf51000658",
-"title": "Căn hộ hướng sông từ 1,3 tỷ đồng tại Hải Phòng",
-"url": "https://vnexpress.net/can-ho-huong-song-tu-1-3-ty-dong-tai-hai-phong-5151354.html",
-"source": "VnExpress – Bất động sản",
-"summary": "Căn hộ The Harbor Skyline trên đảo Vũ Yên được giới thiệu từ 1,3 tỷ đồng, áp dụng chính sách chiết khấu và hỗ trợ lãi suất 0% trong 24 tháng.",
-"topics": [
-"nha-o"
-],
-"published": "2026-12-02T14:30+07:00",
-"found": "2026-12-03T01:10+07:00",
-"score": 33,
-"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
-"parts": {
-"rel": 15,
-"dyn": 0,
-"rec": 18
-},
-"theme": "nha-o:4",
-"cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
-},
-{
 "id": "e4198a81c6e9",
 "title": "TP. HCM sắp thêm chính sách có lợi cho người dân khi Nhà nước thu hồi đất: Có trường hợp đề xuất thưởng đến 100 triệu đồng",
 "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUhoOGYxU1RsVWpFUUJ1WjA4a0ZNZHZWRGlqTDYyckpXdHFtQVozd3hMOVN3eXVnREpXRkVIdEJDQUctcF9wLW1iSVlUOFNEVVctNHZ5M0RYTkYydU5TM2FuS1pxZGFJRkVuR3piX0NZSHU0SkpLek9NVFNUZi1NMnVuQnhpWlZ2T3hEOUQyOHBMZnNLd194R1N5ZE94UDlCRHNkekhMZ0xtWnFiblhSc1BYSmpwU21nd1o4bEEtYXNMT1ZJWlNrTEY5dGNrQ0o2Ry1QaUw3LW5oUHllNjBNcDJmeHh1NEhEZlJycg?oc=5",
@@ -6379,6 +6303,28 @@
 "cluster_label": "Khoáng sản & VLXD (cát, đá, đất)"
 },
 {
+"id": "734718c8f54e",
+"title": "QUY ĐỊNH MỚI: Công trình được MIỄN GIẤY PHÉP XÂY DỰNG trên địa bàn TPHCM từ 30/11/2026",
+"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnFTZ1lHcS02X3dyQmlQVk1KaGFxU3JNYlhPLXJvRjZUeWJIdWxHYnBFYWRQWnJHaXItR1lUSDlyamo0MmlGdDd4ODU0LTU0Y1VMbkRSN0VSak5LcUY2czhhTXFWTTlMQ1FTUlh4RWdmTHJGaFZJdTQwMjRrNC1rNjdoYWE5d25xOWwwWTZDVDJmVXQ2V1lYc1l2Z2MyVXdBRVhzd2pIRUkyLXd3SDh6NGhLdDZuLXFacExmWVVuSmRCelRMRDZlY2NIeDR2M1ZLMXZOLUEyamw0UVVS?oc=5",
+"source": "xaydungchinhsach.chinhphu.vn",
+"summary": "",
+"topics": [
+"xay-dung"
+],
+"published": "2026-11-26T14:18+07:00",
+"found": "2026-11-26T14:30+07:00",
+"score": 33,
+"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án · thay đổi quy định",
+"parts": {
+"rel": 13,
+"dyn": 7,
+"rec": 13
+},
+"theme": "xay-dung:6",
+"cluster": "theme:xay-dung:6",
+"cluster_label": "Cấp phép & thẩm định xây dựng"
+},
+{
 "id": "5d75726d16ba",
 "title": "Đất từng có quyết định thu hồi nhưng chưa nhận bồi thường có được cấp sổ đỏ không?",
 "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQzNKUDVRVmtIQjdWQmQ4MXF3cFZ5ZmcxdDZoRkdUNmo2SjFaSjJ0ZFpzOGpUU3NXX1ZvTlp5alJVLVhMWVpYUWVYR2VnQlBGSmJMR2x4d0ZkeVlTVnNnZU91UWZTTjVTLW4wTWhBREpMN2paNTRhM0tBWm9WZHVfUmk2MTZuOGY1MDlaWWg1Q3RJR092Nkk5S0VSNTZuS2tqUXZMQ1d5VFV1Tk13TXZUd2sxWUhEanFp?oc=5",
@@ -6421,6 +6367,50 @@
 "theme": "xay-dung:6",
 "cluster": "theme:xay-dung:6",
 "cluster_label": "Cấp phép & thẩm định xây dựng"
+},
+{
+"id": "2ce0a818a866",
+"title": "Quy định mới về quyền lợi chủ căn hộ khi chung cư hết niên hạn sử dụng",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWThVVmktdHRSaXRPbUp0N1FMY0t5dXFTWFFfU3U0ZXZaVko0U3IzZDhXY3BuUnJwcHczS1JxdEl2X0d3RkplTFVUVmlRVlBzR0U2X3dSblplWXAxZUFKRHpMaVprT1VCRFhmdFB4cVVZSm42VDdCbXJ4SExGRS1kckdpaGR4SVdZdGR3U1lRaDlBU05fYUttd0xpREJKT1EwM3EwN0wwS3pOT0U?oc=5",
+"source": "Báo Tiền Phong",
+"summary": "",
+"topics": [
+"nha-o"
+],
+"published": "2026-11-23T15:00+07:00",
+"found": "2026-12-03T01:10+07:00",
+"score": 33,
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính · thay đổi quy định",
+"parts": {
+"rel": 15,
+"dyn": 7,
+"rec": 11
+},
+"theme": "nha-o:4",
+"cluster": "theme:nha-o:4",
+"cluster_label": "Chung cư & nhà ở thương mại"
+},
+{
+"id": "46757d86616e",
+"title": "M&A bất động sản: Hoàn thiện pháp luật về chuyển nhượng dự án trong bối cảnh mới",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM2N3eGZpZ25yZEJhdTM1U3UxSHZ0YTRQSElCb3Fmd2J2Yk9Ubl9ybXo3eVFVWERWaFhka0VrVGZwYlZMZzRKTHNZRk93MUNFSGl5UkNmR3Z0TVgzaEJQZE9ZTjhuWVRXV01QdWwxTmJXQVg0N01RQThOMWM3aDhyQ1ZFR0Q1ckU1UVZIaDA1V1lsZzJLRlZSblhMR3o5a1U4MHkyWA?oc=5",
+"source": "Vietnam.vn",
+"summary": "",
+"topics": [
+"kd-bds"
+],
+"published": "2026-11-23T15:00+07:00",
+"found": "2026-12-04T18:34+07:00",
+"score": 33,
+"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng",
+"parts": {
+"rel": 14,
+"dyn": 8,
+"rec": 11
+},
+"theme": "kd-bds:5",
+"cluster": "theme:kd-bds:5",
+"cluster_label": "Kinh doanh BĐS (mở bán, chuyển nhượng)"
 },
 {
 "id": "4da6f21524fe",
@@ -6622,6 +6612,72 @@
 "cluster_label": "Cấp phép & thẩm định xây dựng"
 },
 {
+"id": "630cb2d008c8",
+"title": "429/2026/NĐ-CP - Nghị định số 429/2026/NĐ-CP của Chính phủ: Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng, đượ",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yNl9wM1M4dnpsbk8xYUE3dG9yZmswUVhwMndpbVhydE5WSjN1SW1kSE1VZjhRcDJfNUpKbnF2NVZ0U2dRQjQ1VlpOdm9MOEhBb3dYczVHaTJqSlV4SjlmenZlLVMzMGROMG5wS0UwaVo?oc=5",
+"source": "Bộ Xây dựng",
+"summary": "",
+"topics": [
+"xay-dung"
+],
+"published": "2026-12-02T16:43+07:00",
+"found": "2026-12-03T01:10+07:00",
+"score": 32,
+"why": "Chính sách ngành BĐS/xây dựng · thay đổi quy định",
+"parts": {
+"rel": 0,
+"dyn": 15,
+"rec": 17
+},
+"theme": "xay-dung:None",
+"cluster": "doc:ngh-nh-429-2026-n-cp",
+"cluster_label": "Nghị định 429/2026/NĐ-CP"
+},
+{
+"id": "a9c87c0faa30",
+"title": "Bán căn hộ chung cư: BÁN NHANH 2PN 2WC full chính sách giá tốt nhất thị trường| Vị trí bản đồ & khu vực xung quanh",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdGZtZmdXWWJfelpzRGtPTkppZ0llRU1vWEg1VWROZ3FTODItRG5wVC1nNUo3MXM1a1dnSWtCODlvWGIzTXdOeHdkTW45ZHdYUXJ0ZXJSMFhHUF9jWTAtcjFRQ0l2Q2pKSVdFWXMxR3lqODRuNjVfRlA2QVJzbUM0YnJ3R0ZyZFJ2bFFBTlA5aTA2RUNDSXAza1BqaVNDTDdqTWd3Nm53bGw2MUQ0X0dsN1M0ZzhUMXE3RWF2RDFaVVVNTTc2b1ZrNQ?oc=5",
+"source": "cafeland.vn",
+"summary": "",
+"topics": [
+"nha-o"
+],
+"published": "2026-12-02T14:58+07:00",
+"found": "2026-12-03T06:38+07:00",
+"score": 32,
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
+"parts": {
+"rel": 15,
+"dyn": 0,
+"rec": 17
+},
+"theme": "nha-o:4",
+"cluster": "theme:nha-o:4",
+"cluster_label": "Chung cư & nhà ở thương mại"
+},
+{
+"id": "bbdf51000658",
+"title": "Căn hộ hướng sông từ 1,3 tỷ đồng tại Hải Phòng",
+"url": "https://vnexpress.net/can-ho-huong-song-tu-1-3-ty-dong-tai-hai-phong-5151354.html",
+"source": "VnExpress – Bất động sản",
+"summary": "Căn hộ The Harbor Skyline trên đảo Vũ Yên được giới thiệu từ 1,3 tỷ đồng, áp dụng chính sách chiết khấu và hỗ trợ lãi suất 0% trong 24 tháng.",
+"topics": [
+"nha-o"
+],
+"published": "2026-12-02T14:30+07:00",
+"found": "2026-12-03T01:10+07:00",
+"score": 32,
+"why": "Liên quan chung cư / nhà ở thương mại – sản phẩm chính",
+"parts": {
+"rel": 15,
+"dyn": 0,
+"rec": 17
+},
+"theme": "nha-o:4",
+"cluster": "theme:nha-o:4",
+"cluster_label": "Chung cư & nhà ở thương mại"
+},
+{
 "id": "454af38e3138",
 "title": "Sạc xe điện hầm chung cư phải vào khoang riêng: Hướng dẫn càng cụ thể, triển khai càng tiết kiệm",
 "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUmxCRkt4TFNJeHBDUWl2N3h4Qy1YczZvUk9sRGl6amNEcVJTWVAtanJ4VXVBSm9lNHlXSGRMZVVBRHNoQloxbFFPQUNsSF9GMWwydk1qYl9wVDE1S1NIeEhCMk9LYm1YLTRkX2N1dC14cHM3OTh6c1JlTEE5QjhOcDVRclFVbHYwTzdZU0xqUUNOWUhsYVBvR0g1LWMtZ3dldi1ZZ3NyaF8tSUt2TUdYVzdYQm1TU2hEdGFOdTlMeURpU1NMcWFlVFVObGNVSmM?oc=5",
@@ -6710,50 +6766,6 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "c3f9b8408a9c",
-"title": "Cảnh giác tội phạm lừa đảo chiếm đoạt tài sản trên không gian mạng; cảnh giác thủ đoạn giả danh cán bộ hướng dẫn “Tích hợp sổ đỏ trên VNeID”",
-"url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeE9vNkhoQ2l0R09EZ0RSdHUzUVlvNnZPZmtBOU55OWJPTjRPb21fdEZySG82M2RnVXZjNUU5M1o5M3pUSnVsdzVWMFNwMVdIbTlXem5CTnFMbS11U3ZHcGpxcXVJSE4tWW5YTnF2ZmllRnZuMHN4OHhaWFM3d1RMUnZSbW5uR2Fqekg0Q3Axb2Zud2x6MmpvS1YwZHlEbzhuX2sxWXpBeW9rSkFxZGhBN09TVjRFSzg5RGNuRFROaDItYVZFcFhIeHJkc3VoV0JfclB1WHRMRnV3cUNZOXMydG9aTllMSVBxcWU4aVZtTEYyaUZjTGs1eHhLWlI?oc=5",
-"source": "Công An Tỉnh Ninh Bình",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-11-29T15:00+07:00",
-"found": "2026-12-04T05:08+07:00",
-"score": 32,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
-"parts": {
-"rel": 16,
-"dyn": 0,
-"rec": 16
-},
-"theme": "dat-dai:3",
-"cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
-},
-{
-"id": "a21ae95da07f",
-"title": "Quyết định phê duyệt Kế hoạch đấu giá quyền khai thác khoáng sản làm vật liệu xây dựng thông thường trên địa bàn tỉnh năm 2025",
-"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbVZFSU5xMFdmYmd0RlZQckNtUUdLSk56WGJaV1VHWC1aZU0wQ2pzSkZaX1ltUmRwR2RJTTdJaW5SMHBHb3NIaXByRVU3dXl5T1I0aHhIXzdscnNudDB2bXBSUjRaZWpablc1UFN1N0NBZHozNlhvRVhjR2hLOUZCOFpLQzBUSjdYSzJSUDlFYmRINktnNlA3U20wWU1qczVaam94NmRWUEZpcWNtSGRyNl82T1FkVjdlQU1odG0xWmk3VjFyVzhEN2ZZRTdqbGNSeU1NY1ZwSE54TGNQWUVyaVVLbXZuVjVlRjBXaUJxdU9VQQ?oc=5",
-"source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
-"summary": "",
-"topics": [
-"khoang-san"
-],
-"published": "2026-11-29T15:00+07:00",
-"found": "2026-12-05T06:33+07:00",
-"score": 32,
-"why": "Nguồn cung khoáng sản/VLXD (cát, đá, đất) – giá & tiến độ thi công",
-"parts": {
-"rel": 12,
-"dyn": 4,
-"rec": 16
-},
-"theme": "khoang-san:8",
-"cluster": "theme:khoang-san:8",
-"cluster_label": "Khoáng sản & VLXD (cát, đá, đất)"
-},
-{
 "id": "7a94b34e2ca2",
 "title": "Ưu tiên góp ý nghị định thi hành luật về đất đai, bất động sản",
 "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdlBsRzJQWHFXS2tOdkxMZlh4ZUN1TERNT1JDZklvc0Vtalh4eFdRaE5VbkVMbHFiR1d5eWFoY01tLTlfLXVxdEgycWJncHFlbU9TVHJkQ3VmVW40cjRFTmxpbm1lX2xFVl9RdDRvdEZGT2tkLTZzQzR1VlF3WEJMR01MdDkwX1R5ZTBnU3hPTzZjR25vSG84V014aUczczVUSjhuWDRMOWFObFk?oc=5",
@@ -6831,28 +6843,6 @@
 ],
 "published": "2026-11-24T12:31+07:00",
 "found": "2026-11-24T13:57+07:00",
-"score": 32,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
-"parts": {
-"rel": 16,
-"dyn": 4,
-"rec": 12
-},
-"theme": "dat-dai:3",
-"cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
-},
-{
-"id": "6da720a80fe6",
-"title": "Công văn 3921: Đất lấn, chiếm quỹ đất công ích trước 01/7/2014 được xem xét cấp Sổ đỏ",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRG5oQkZKeEhnQmRzbjlKemFtNmczU0xxdzJMM3I2VWkxSWpVRVhEOXlhdzZRWGdVa3dxeHdfWHlzMWxoWVlPQ3JldU5CQ29kbGZPeVBtb3gxX0dyZkVhOF8tN2Q1V2lCLXNuWnlGRHptUE5ybGR0MjVCS3FjRDNFNTNTbVFSWlpPbjBJZDI0cC0xb1dxcE9tdXNMYWxtODBOTUwtbmdQeUNTS09ObGxiM2hHQTVOUFdvXzNKbVE0ZzZLb0NIaWtDQXZqelpYUXNVcFNQY2w5QlhQT2xRMENR?oc=5",
-"source": "LuatVietnam",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-11-23T15:51+07:00",
-"found": "2026-11-23T22:54+07:00",
 "score": 32,
 "why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
 "parts": {
@@ -7246,6 +7236,50 @@
 "cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
+"id": "c3f9b8408a9c",
+"title": "Cảnh giác tội phạm lừa đảo chiếm đoạt tài sản trên không gian mạng; cảnh giác thủ đoạn giả danh cán bộ hướng dẫn “Tích hợp sổ đỏ trên VNeID”",
+"url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeE9vNkhoQ2l0R09EZ0RSdHUzUVlvNnZPZmtBOU55OWJPTjRPb21fdEZySG82M2RnVXZjNUU5M1o5M3pUSnVsdzVWMFNwMVdIbTlXem5CTnFMbS11U3ZHcGpxcXVJSE4tWW5YTnF2ZmllRnZuMHN4OHhaWFM3d1RMUnZSbW5uR2Fqekg0Q3Axb2Zud2x6MmpvS1YwZHlEbzhuX2sxWXpBeW9rSkFxZGhBN09TVjRFSzg5RGNuRFROaDItYVZFcFhIeHJkc3VoV0JfclB1WHRMRnV3cUNZOXMydG9aTllMSVBxcWU4aVZtTEYyaUZjTGs1eHhLWlI?oc=5",
+"source": "Công An Tỉnh Ninh Bình",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-11-29T15:00+07:00",
+"found": "2026-12-04T05:08+07:00",
+"score": 31,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"parts": {
+"rel": 16,
+"dyn": 0,
+"rec": 15
+},
+"theme": "dat-dai:3",
+"cluster": "theme:dat-dai:3",
+"cluster_label": "Quyền sử dụng đất & giao đất"
+},
+{
+"id": "a21ae95da07f",
+"title": "Quyết định phê duyệt Kế hoạch đấu giá quyền khai thác khoáng sản làm vật liệu xây dựng thông thường trên địa bàn tỉnh năm 2025",
+"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbVZFSU5xMFdmYmd0RlZQckNtUUdLSk56WGJaV1VHWC1aZU0wQ2pzSkZaX1ltUmRwR2RJTTdJaW5SMHBHb3NIaXByRVU3dXl5T1I0aHhIXzdscnNudDB2bXBSUjRaZWpablc1UFN1N0NBZHozNlhvRVhjR2hLOUZCOFpLQzBUSjdYSzJSUDlFYmRINktnNlA3U20wWU1qczVaam94NmRWUEZpcWNtSGRyNl82T1FkVjdlQU1odG0xWmk3VjFyVzhEN2ZZRTdqbGNSeU1NY1ZwSE54TGNQWUVyaVVLbXZuVjVlRjBXaUJxdU9VQQ?oc=5",
+"source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+"summary": "",
+"topics": [
+"khoang-san"
+],
+"published": "2026-11-29T15:00+07:00",
+"found": "2026-12-05T06:33+07:00",
+"score": 31,
+"why": "Nguồn cung khoáng sản/VLXD (cát, đá, đất) – giá & tiến độ thi công",
+"parts": {
+"rel": 12,
+"dyn": 4,
+"rec": 15
+},
+"theme": "khoang-san:8",
+"cluster": "theme:khoang-san:8",
+"cluster_label": "Khoáng sản & VLXD (cát, đá, đất)"
+},
+{
 "id": "edfe22b29692",
 "title": "Quy định về bồi thường khi thu hồi đất nông nghiệp có nhà ở",
 "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanVxUjFlcTZURlFIYnlqd1NteTRvV1lMYU9oYkM5N1BBSVB3V0ZGODRmV3l3Rl82V1BPUnVmV3cyUFUzVnB6X0ZzUi0wOVF2Tmhxcy1oTDgwUFZCd2paQVk1UUtEVG9LRnR6VXNPbEpweV82eTMwVk9rQ3QyV1o5TzByUFVUOWM3VVpLUkFGS25DTG5EOG90LUF0Nkthbm5kcGU1VUNR?oc=5",
@@ -7332,6 +7366,28 @@
 "theme": "nha-o:10",
 "cluster": "theme:nha-o:10",
 "cluster_label": "Nhà ở xã hội"
+},
+{
+"id": "6da720a80fe6",
+"title": "Công văn 3921: Đất lấn, chiếm quỹ đất công ích trước 01/7/2014 được xem xét cấp Sổ đỏ",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRG5oQkZKeEhnQmRzbjlKemFtNmczU0xxdzJMM3I2VWkxSWpVRVhEOXlhdzZRWGdVa3dxeHdfWHlzMWxoWVlPQ3JldU5CQ29kbGZPeVBtb3gxX0dyZkVhOF8tN2Q1V2lCLXNuWnlGRHptUE5ybGR0MjVCS3FjRDNFNTNTbVFSWlpPbjBJZDI0cC0xb1dxcE9tdXNMYWxtODBOTUwtbmdQeUNTS09ObGxiM2hHQTVOUFdvXzNKbVE0ZzZLb0NIaWtDQXZqelpYUXNVcFNQY2w5QlhQT2xRMENR?oc=5",
+"source": "LuatVietnam",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-11-23T15:51+07:00",
+"found": "2026-11-23T22:54+07:00",
+"score": 31,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"parts": {
+"rel": 16,
+"dyn": 4,
+"rec": 11
+},
+"theme": "dat-dai:3",
+"cluster": "theme:dat-dai:3",
+"cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
 "id": "1f3ca9dd7f50",
@@ -7442,28 +7498,6 @@
 "theme": "xay-dung:13",
 "cluster": "theme:xay-dung:13",
 "cluster_label": "Quy hoạch"
-},
-{
-"id": "6f9e274088de",
-"title": "Gia Lai: Đẩy mạnh tuyên truyền, phổ biến pháp luật về PCCC, CNCH và trang bị, lắp đặt thiết bị truyền tin báo cháy",
-"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOU1pybGhqU29aU3AyVGpldGFSUmtXVkhKdkYzeDU0cGZxMUpXSzQwbENKWDQ4ampzZTlxWUJOdkpvVHM5WWpkbU5ETnJ4elMxVmYtSGhab291bE0tZ3NDX2ZPa3RqalgwSGlRWHlvVnB6d2pLeWlTUnFsTmU3b0Z3ZEo3REd0dURoNnZIMTZ0WWRBYzVoWkxaVkJhNzdUN1N2VnhscUZ0b0tvNzBnOVNRR3QtVDBlZEhvVlZfSzM4ZmpzdF9OY1RGcWZqTVVtSE9ieng2YmxxYmR2QnAtVVAzWEdWMDgwdXItSEZOT183dWRRTmhsVnd6M3pHUkt2bkJQQ3huTXN4cVFuUQ?oc=5",
-"source": "gialai.gov.vn",
-"summary": "",
-"topics": [
-"pccc"
-],
-"published": "2026-11-20T14:51+07:00",
-"found": "2026-11-21T06:44+07:00",
-"score": 31,
-"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư",
-"parts": {
-"rel": 13,
-"dyn": 8,
-"rec": 10
-},
-"theme": "pccc:7",
-"cluster": "theme:pccc:7",
-"cluster_label": "Phòng cháy chữa cháy"
 },
 {
 "id": "aa45a62d464b",
@@ -8075,6 +8109,28 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
+"id": "6f9e274088de",
+"title": "Gia Lai: Đẩy mạnh tuyên truyền, phổ biến pháp luật về PCCC, CNCH và trang bị, lắp đặt thiết bị truyền tin báo cháy",
+"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOU1pybGhqU29aU3AyVGpldGFSUmtXVkhKdkYzeDU0cGZxMUpXSzQwbENKWDQ4ampzZTlxWUJOdkpvVHM5WWpkbU5ETnJ4elMxVmYtSGhab291bE0tZ3NDX2ZPa3RqalgwSGlRWHlvVnB6d2pLeWlTUnFsTmU3b0Z3ZEo3REd0dURoNnZIMTZ0WWRBYzVoWkxaVkJhNzdUN1N2VnhscUZ0b0tvNzBnOVNRR3QtVDBlZEhvVlZfSzM4ZmpzdF9OY1RGcWZqTVVtSE9ieng2YmxxYmR2QnAtVVAzWEdWMDgwdXItSEZOT183dWRRTmhsVnd6M3pHUkt2bkJQQ3huTXN4cVFuUQ?oc=5",
+"source": "gialai.gov.vn",
+"summary": "",
+"topics": [
+"pccc"
+],
+"published": "2026-11-20T14:51+07:00",
+"found": "2026-11-21T06:44+07:00",
+"score": 30,
+"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư",
+"parts": {
+"rel": 13,
+"dyn": 8,
+"rec": 9
+},
+"theme": "pccc:7",
+"cluster": "theme:pccc:7",
+"cluster_label": "Phòng cháy chữa cháy"
+},
+{
 "id": "273dbaf66832",
 "title": "Bảng giá đất Tây Ninh: Biến động đến mức nào thì phải sửa?",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLVlXWnU1NllvWjV1cjViR3BlT3JUOWRUcmtjSlAyOXpKWVpZa0pucDNrUEZPck41aHljdXBJaWZIU2pzTVpHZmxPcEt4RU1HM0VrZEdtQlo2ekxXSTM5aEo2QkRfNlk5d25SSGFvQzBEQW95VlNEdUJHQUJVM2U2TDYtZ1YxMXJIRkh1QUVoZkhQb2loS3hHd0prZEg?oc=5",
@@ -8117,29 +8173,6 @@
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
 "cluster_label": "Giá đất & tiền sử dụng đất"
-},
-{
-"id": "b28a64a03ef2",
-"title": "Sửa Luật Đất đai, kinh doanh bất động sản: Không làm phát sinh thủ tục và chi phí tuân thủ",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdTZpNm8zNDJCcUtySEZ3VHhJaTNVZmdkWmZDNFllZlVPOV9rakFWU2sxNnRKNjJGYVZxNVNuejZyQTV5UnA0bzliNjUxc215Mi04bUNjVFBNcW5hVHh4Y2NhenRNaG5ieHRpc1c2ODBNWmt0Q1RUNjZidXlNTVhvZWZsOUtOS3p6OG5Wc0pGNlBlanB3ZEFjMEFwT1pYS2dHSVFIZXB4RklDZGdmUEJCYTkwbVlpSFl6Z0thSmRqUUZBUTFseUpOYTNFbENHV0ZuaVZRMEhhMnRfcmZBNkE?oc=5",
-"source": "Báo Thanh tra",
-"summary": "",
-"topics": [
-"dat-dai",
-"kd-bds"
-],
-"published": "2026-11-17T14:56+07:00",
-"found": "2026-11-17T21:18+07:00",
-"score": 30,
-"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng",
-"parts": {
-"rel": 14,
-"dyn": 8,
-"rec": 8
-},
-"theme": "dat-dai:5",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
 },
 {
 "id": "6846901ee74c",
@@ -8442,28 +8475,6 @@
 "cluster_label": "Quy hoạch"
 },
 {
-"id": "b17095ff7b20",
-"title": "Quyết định 117/2026/QĐ-UBND đường giao thông để phương tiện thực hiện nhiệm vụ chữa cháy Lâm Đồng",
-"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOXloY3F3aklzdFNabi1tNW5ITXdweU5Vd1ZzdEozanV4XzgySl8zWTVfWHRKS01KbzI5d3hqRlhsbGlaa3NMRmxucUZ6SGVBbHV3SWtKUVJBSkF0SGl5U1dTMkJlNE1kaURkZzg4dVRhekk5Q3NTT3VGWkgwdWl4RVFUOXpiV3NuVXpIWXgxdEw0eFpNX2l1X0gzcktxaS1xQXFlQ0lONGtrMTRXRmhOVTNIM2RxWTUzU2FlYXlEaDhRRVozYXpGWUFjNDAzRVZYRlJsa0RHUGpkSWZQYXo1LVhNUmhyUUFTcUExMVF0dFAzUnBvZWRIbFV3?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"pccc"
-],
-"published": "2026-11-23T15:00+07:00",
-"found": "2026-11-26T01:39+07:00",
-"score": 29,
-"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư",
-"parts": {
-"rel": 13,
-"dyn": 4,
-"rec": 12
-},
-"theme": "pccc:7",
-"cluster": "theme:pccc:7",
-"cluster_label": "Phòng cháy chữa cháy"
-},
-{
 "id": "ad8c97c8212f",
 "title": "Quy định mới về bán nhà ở xã hội, người mua cần lưu ý",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSkF4WENEN1pzUkQwQXVYd0JXb2FTS1VZLXJPZVIxOWlFQ2daUzc5d0NZYzc2amVCZlVYdUktWmZNN3dMeGtfaGtySklXMTlZUnh4TXFNNm5lR0E2QlpSVEtmOERhZ2hpVFQxUDFWMTR4MnNha0xzOGtZa0xfM1R5cDdsNnFJTEZkcVY4aXU0TmVNbjhsRl94R0lIcDQ?oc=5",
@@ -8509,26 +8520,27 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "0fdda7cc0247",
-"title": "Hỏi - Đáp pháp luật: Trường hợp được miễn giấy phép xây dựng khi khởi công xây dựng công trình",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVTJLS01UXzB4TlFVbVgtU1Fpc3FiN3NEbTA0dUlhTzR1aXprcHJTc0FlZHFta0JvMXhjUTFQZV9sWFpiYnRUeUItUVMzbS1PTWp3dFpHalVxalQxMk5zRjdWQU1xRmV0aXlhQk9ENUhUbzRqUFJXQndLUGVGOXJIUVNSdnFlV3FnLUxrRml2Qi16UkdVd3c3VWt1ekJiMEtadzFpSGFoOGRfTTFFbXVsTzY1a3ZMMWJ2NmJzOWxieVdzdENhcXBJRU9FaW5HSkpLSW1fZldB?oc=5",
-"source": "Báo Quân đội nhân dân",
+"id": "b28a64a03ef2",
+"title": "Sửa Luật Đất đai, kinh doanh bất động sản: Không làm phát sinh thủ tục và chi phí tuân thủ",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdTZpNm8zNDJCcUtySEZ3VHhJaTNVZmdkWmZDNFllZlVPOV9rakFWU2sxNnRKNjJGYVZxNVNuejZyQTV5UnA0bzliNjUxc215Mi04bUNjVFBNcW5hVHh4Y2NhenRNaG5ieHRpc1c2ODBNWmt0Q1RUNjZidXlNTVhvZWZsOUtOS3p6OG5Wc0pGNlBlanB3ZEFjMEFwT1pYS2dHSVFIZXB4RklDZGdmUEJCYTkwbVlpSFl6Z0thSmRqUUZBUTFseUpOYTNFbENHV0ZuaVZRMEhhMnRfcmZBNkE?oc=5",
+"source": "Báo Thanh tra",
 "summary": "",
 "topics": [
-"xay-dung"
+"dat-dai",
+"kd-bds"
 ],
-"published": "2026-11-17T16:22+07:00",
+"published": "2026-11-17T14:56+07:00",
 "found": "2026-11-17T21:18+07:00",
 "score": 29,
-"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án",
+"why": "Luật Kinh doanh BĐS – điều kiện mở bán, chuyển nhượng",
 "parts": {
-"rel": 13,
+"rel": 14,
 "dyn": 8,
-"rec": 8
+"rec": 7
 },
-"theme": "xay-dung:6",
-"cluster": "theme:xay-dung:6",
-"cluster_label": "Cấp phép & thẩm định xây dựng"
+"theme": "dat-dai:5",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "a67db8d33a4f",
@@ -8619,6 +8631,28 @@
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
 "cluster_label": "Giá đất & tiền sử dụng đất"
+},
+{
+"id": "9fd41015356f",
+"title": "Luật nhà ở năm 2026: Ưu tiên phát triển nhà ở cho thuê tại các đô thị lớn",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQlpraDVRdk1BeXR6RDctXzNfV0ZNY2NfNDY5clBoTHg5WlFqUmxBbEpQc0dPNzlvSUVrWklHemFEdF9HQ2pPRkdYeTVvTnIwTy1jREtBeWZPOWUzTUxMUE1uR0hTbkdfQ01wZHJwUncwY21MUW8zNHJiV1RWU05DOU9LSU1CSEpLczRGT0FzQWNKUjlCUUdQUXBGZzJtbXd4SXU5VGh4WFluNVFKdEIxUQ?oc=5",
+"source": "kinhtemoitruong.vn",
+"summary": "",
+"topics": [
+"nha-o"
+],
+"published": "2026-12-06T09:00+07:00",
+"found": "2026-12-06T10:50+07:00",
+"score": 28,
+"why": "Chính sách ngành BĐS/xây dựng",
+"parts": {
+"rel": 0,
+"dyn": 8,
+"rec": 20
+},
+"theme": "nha-o:None",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở"
 },
 {
 "id": "d6efa736fd4c",
@@ -8869,26 +8903,26 @@
 "cluster_label": "Khoáng sản & VLXD (cát, đá, đất)"
 },
 {
-"id": "9ab2300d328a",
-"title": "Những quy định người dân cần biết khi đề nghị cấp giấy chứng nhận quyền sử dụng đất lần đầu",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVBhUVFQTUYxM2FQZFkxdnE1elNBUTBTSlkwTzN4R2lUM0djcTAtMDY0UVNXclZ3ODRHNHBzaGtwQ0ZPNDB4Q20xZW1MS3dPY1BSTnA3a0ZfVUl3YUd6cjZiVkxyX2l0UURZZUFGdDJZbmk0RGVyMjFLU2hpOUVGWVliMG1ISUVWSXhtMDZYVzRQLW5rLWVhQjdENm1JcVZSVTNuckhNWGlPT1FoQTlLRTdXVC1tYTZJRjdIWERPdTd5Zkk?oc=5",
-"source": "Báo Thanh Hóa",
+"id": "b17095ff7b20",
+"title": "Quyết định 117/2026/QĐ-UBND đường giao thông để phương tiện thực hiện nhiệm vụ chữa cháy Lâm Đồng",
+"url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOXloY3F3aklzdFNabi1tNW5ITXdweU5Vd1ZzdEozanV4XzgySl8zWTVfWHRKS01KbzI5d3hqRlhsbGlaa3NMRmxucUZ6SGVBbHV3SWtKUVJBSkF0SGl5U1dTMkJlNE1kaURkZzg4dVRhekk5Q3NTT3VGWkgwdWl4RVFUOXpiV3NuVXpIWXgxdEw0eFpNX2l1X0gzcktxaS1xQXFlQ0lONGtrMTRXRmhOVTNIM2RxWTUzU2FlYXlEaDhRRVozYXpGWUFjNDAzRVZYRlJsa0RHUGpkSWZQYXo1LVhNUmhyUUFTcUExMVF0dFAzUnBvZWRIbFV3?oc=5",
+"source": "Thư Viện Pháp Luật",
 "summary": "",
 "topics": [
-"dat-dai"
+"pccc"
 ],
-"published": "2026-11-23T16:06+07:00",
-"found": "2026-11-23T22:54+07:00",
+"published": "2026-11-23T15:00+07:00",
+"found": "2026-11-26T01:39+07:00",
 "score": 28,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"why": "PCCC – điều kiện nghiệm thu, vận hành chung cư",
 "parts": {
-"rel": 16,
-"dyn": 0,
-"rec": 12
+"rel": 13,
+"dyn": 4,
+"rec": 11
 },
-"theme": "dat-dai:3",
-"cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
+"theme": "pccc:7",
+"cluster": "theme:pccc:7",
+"cluster_label": "Phòng cháy chữa cháy"
 },
 {
 "id": "80dc3403a378",
@@ -8977,6 +9011,28 @@
 "theme": "dat-dai:3",
 "cluster": "theme:dat-dai:3",
 "cluster_label": "Quyền sử dụng đất & giao đất"
+},
+{
+"id": "0fdda7cc0247",
+"title": "Hỏi - Đáp pháp luật: Trường hợp được miễn giấy phép xây dựng khi khởi công xây dựng công trình",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVTJLS01UXzB4TlFVbVgtU1Fpc3FiN3NEbTA0dUlhTzR1aXprcHJTc0FlZHFta0JvMXhjUTFQZV9sWFpiYnRUeUItUVMzbS1PTWp3dFpHalVxalQxMk5zRjdWQU1xRmV0aXlhQk9ENUhUbzRqUFJXQndLUGVGOXJIUVNSdnFlV3FnLUxrRml2Qi16UkdVd3c3VWt1ekJiMEtadzFpSGFoOGRfTTFFbXVsTzY1a3ZMMWJ2NmJzOWxieVdzdENhcXBJRU9FaW5HSkpLSW1fZldB?oc=5",
+"source": "Báo Quân đội nhân dân",
+"summary": "",
+"topics": [
+"xay-dung"
+],
+"published": "2026-11-17T16:22+07:00",
+"found": "2026-11-17T21:18+07:00",
+"score": 28,
+"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án",
+"parts": {
+"rel": 13,
+"dyn": 8,
+"rec": 7
+},
+"theme": "xay-dung:6",
+"cluster": "theme:xay-dung:6",
+"cluster_label": "Cấp phép & thẩm định xây dựng"
 },
 {
 "id": "2b5eeb76956c",
@@ -9453,88 +9509,22 @@
 "cluster_label": "Luật Đất đai"
 },
 {
-"id": "e1602d47015b",
-"title": "Quyết định 166/2026/QĐ-UBND giấy phép xây dựng có thời hạn đối với công trình xây dựng mới Quảng Ngãi",
-"url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOLWF2NmFMR1loSE16ek0wVkp5TElRMENLMk1BTGdudTNReWYwTk43VmI1RWxhdkUxbkRwc2lRUVlYTXh1eUtYNWZKNU5DdmJoa3EtZS1vT2xnUm9BV0xHd3RZRW1HalUtU1NRTl80VUZoaW5raWFTY1pVbU8zTEhwN3UxQ05GTmlhQXJ4MW5Ga25nOUpBMm1tTDBsc1BzTXhBU2o3aWpzWlUzVXlCTDQxQXd2RnNJNkZkTms4TE9Za1hRUmpwcjVGQWppdXFfeExkNUEtXzFRTFlQUlp1Njh4M0Z1WXNCdHJ6aXFpcW9SN3NGZXJZak1UbFh4ZUZFXzQ?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"xay-dung"
-],
-"published": "2026-11-20T15:00+07:00",
-"found": "2026-11-23T22:54+07:00",
-"score": 27,
-"why": "Cấp phép / thẩm định xây dựng – tiến độ dự án",
-"parts": {
-"rel": 13,
-"dyn": 4,
-"rec": 10
-},
-"theme": "xay-dung:6",
-"cluster": "theme:xay-dung:6",
-"cluster_label": "Cấp phép & thẩm định xây dựng"
-},
-{
-"id": "37496e84eeef",
-"title": "Chính phủ lưu ý các nội dung cần tiếp thu, giải trình tại 2 dự thảo luật về bất động sản và nhà ở",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmlxbmhhYW0zZkRGNExJXzZiOGFWZmxkYVp0VHhMZ0Q2c1JWb2JvRVRUaFMyNkpxbmNNMzBfT0xkbEdYV3d5d1dTV2tZVGxSU2VCT2dQeVhhRkhtQnM0bDYtbmVhV2pBdUhNT0cxdDd4ekJmMGIycXB4WWQxRmhPMGNENHg1NkZkYmlEaDl6SmU5V1FmRF82VGtmSlB6WWpRVlJlWE5vLUFFRW9oVExoWXFJenlqUHVPQk43VzNBeVVia1E?oc=5",
-"source": "Tạp chí Điện tử Luật sư Việt Nam",
-"summary": "",
-"topics": [
-"kd-bds"
-],
-"published": "2026-11-19T18:24+07:00",
-"found": "2026-11-19T21:18+07:00",
-"score": 27,
-"why": "Chính sách ngành BĐS/xây dựng · dự thảo đang lấy ý kiến",
-"parts": {
-"rel": 0,
-"dyn": 18,
-"rec": 9
-},
-"theme": "kd-bds:None",
-"cluster": "topic:kd-bds",
-"cluster_label": "Kinh doanh BĐS"
-},
-{
-"id": "d05104769dcc",
-"title": "Bộ Xây dựng ban hành Kế hoạch thực hiện Nghị quyết số 336/NQ-CP về thu hút và trọng dụng nhân tài trong các ngành, lĩnh vực mũi nhọn",
-"url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQXF3Q1JGMmhuQlFaOWtLZVRUa3doNF9PTDFBT2JEdzA3dWtGSnZJYktMenJmTnc0ajhXVWNfRkthWlE1cmJMQ1I4bWV3OEplRlM5WGdOMk13MVdseVp1UC1ib3ZIcDkyby1mM3NUM1hNQ0Y5N3N2YVREeldHZktfZ1lZVDVSVTdGVUR1dm9hUnhOSHQ1cmozcjFDNlFpWGwzT3dDWkJNM1YxS2p3bXRVZkgxbFdaUmVlQVUxX2pMSUw2UF9pajBpdHBYY3VfVklmRkRCWmcycXhkWmh4bEZzUEFnVGladjVfNHBEcnh1UkdwTlhaYmRHelExMG52b1lVc3pnSG9ubkI?oc=5",
-"source": "Bộ Xây dựng",
-"summary": "",
-"topics": [
-"xay-dung"
-],
-"published": "2026-11-17T15:00+07:00",
-"found": "2026-12-05T06:33+07:00",
-"score": 27,
-"why": "Chính sách ngành BĐS/xây dựng · văn bản mới ban hành/thông qua",
-"parts": {
-"rel": 0,
-"dyn": 19,
-"rec": 8
-},
-"theme": "xay-dung:None",
-"cluster": "topic:xay-dung",
-"cluster_label": "Xây dựng"
-},
-{
-"id": "5d026fe6eeaa",
-"title": "Quyết định về việc quyết định đấu giá quyền sử dụng đất Dự án đầu tư xây dựng công trình hỗn hợp và trung tâm tổ chức sự kiện tại lô đất I.14/CTHH-01 trong khu đô thị mới Bắc sông Cấm tại phường Thủy Nguyên",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON0xLbEg3d3RPME54NzBjSENUaDNWbjd6OU1Nc1FGNkFMLW5jQWZmQ3JET1lXS2hzUEdLZ0Z1UjFidVhkS1VKX3hTMFlhMWc0VnlzN1BpQnI1Q0pjaVhKMjB4RG1COFNzOVp6YWRDWE52NkZYRzk1SktULTVDUjR4eWdUUThZbzFKU2V6WFEtUzd2blExME81d09DbmxkcXUxSVlTR0wwQ254WmlFTjhYTzlBbTlPUkt4dkRXaUQ3SmNKQmw4NXJ5NkxIQ01VVE5reGoySmRqM3J2LUJk?oc=5",
-"source": "UBND thành phố Hải Phòng",
+"id": "9ab2300d328a",
+"title": "Những quy định người dân cần biết khi đề nghị cấp giấy chứng nhận quyền sử dụng đất lần đầu",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVBhUVFQTUYxM2FQZFkxdnE1elNBUTBTSlkwTzN4R2lUM0djcTAtMDY0UVNXclZ3ODRHNHBzaGtwQ0ZPNDB4Q20xZW1MS3dPY1BSTnA3a0ZfVUl3YUd6cjZiVkxyX2l0UURZZUFGdDJZbmk0RGVyMjFLU2hpOUVGWVliMG1ISUVWSXhtMDZYVzRQLW5rLWVhQjdENm1JcVZSVTNuckhNWGlPT1FoQTlLRTdXVC1tYTZJRjdIWERPdTd5Zkk?oc=5",
+"source": "Báo Thanh Hóa",
 "summary": "",
 "topics": [
 "dat-dai"
 ],
-"published": "2026-11-17T07:54+07:00",
-"found": "2026-11-20T06:50+07:00",
+"published": "2026-11-23T16:06+07:00",
+"found": "2026-11-23T22:54+07:00",
 "score": 27,
 "why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
 "parts": {
 "rel": 16,
-"dyn": 4,
-"rec": 7
+"dyn": 0,
+"rec": 11
 },
 "theme": "dat-dai:3",
 "cluster": "theme:dat-dai:3",
