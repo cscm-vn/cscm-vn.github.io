@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-07T11:13+07:00",
+ "built": "2026-12-07T23:52+07:00",
  "today": "2026-12-07",
  "news_since": "2026-12-06",
  "thresholds": {
@@ -31,7 +31,22 @@
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "te_ironore_cny",
+     "name": "Quặng sắt (DCE, CNY)",
+     "region": "",
+     "d1": -3.99,
+     "date": "2026-12-07",
+     "prev_date": "2026-12-04",
+     "price": 649.0,
+     "unit": "CNY/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=te_ironore_cny"
+    }
+   ],
    "news": [
     {
      "title": "Quặng sắt tuần 01–04/12: DCE hợp đồng 01/2027 +3,36%/tuần lên 677,5 NDT/tấn (tăng tuần mạnh nhất từ tuần kết thúc 13/3), SGX 91,05 USD/tấn; thép cây VN vẫn đứng yên (Hòa Phát D10 CB300 14.210 đ/kg)",
@@ -56,8 +71,8 @@
     }
    ],
    "n_news": 4,
-   "n_moves": 0,
-   "rank": 1.2,
+   "n_moves": 1,
+   "rank": 3.2,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -92,20 +107,48 @@
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
      "url": "mat-hang.html?id=lme_aluminium"
+    },
+    {
+     "id": "te_zinc",
+     "name": "Kẽm (TE/LME)",
+     "region": "",
+     "d1": -2.74,
+     "date": "2026-12-07",
+     "prev_date": "2026-12-04",
+     "price": 3455.25,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_zinc"
     }
    ],
    "news": [
+    {
+     "title": "\"Dinh thự trên không\" trị giá 60 tỷ của Trấn Thành: Có thang máy, hồ bơi riêng nhìn thẳng ra sông Sài Gòn",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdjU3cDN2YUVJUmZmc01zR2lqX2E1UENlYUNDZGVnazVkc2VHM0FLY29zeTVZTnJCNW4xc1hORl9ZbHVaZ3pBZ1dmVlRId2l4YlRySktJUWpqckZuLTYtRGczdmpfZFdxTkh4UzV1VER2cFh1TG5Ea1IyVWxhenk1c2N5RmlNQVJxaWVGZmRzV000NnpvQU82SGhLaEptME5WZUkza05ua2NnWVR2Sjl4RVZjWl9nd0ZlRDhjTURQbkFCS01Cb2w0VlZjei1mRDNNNUpQaTgwc0Myai1RLW92b1pFYw?oc=5",
+     "date": "2026-12-07",
+     "score": 10.0,
+     "source": "Ngôi Sao VN – Chuyển động cùng Sao"
+    },
     {
      "title": "LME Aluminium Alloy Day-16 Nov '26 Futures Price History",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uYnBFVUl2SU5EZWlYVUhaSkkzRWE1LUluRUk1ZlgwbEI2Qmlqa25qbVVfaWZkcU4yT0laUzE0SmtWbUVpM2hvTi1naW1UUkt0dk9NT0ZIakZ5M1BfcExOU0dMTC1BOUp5a0RPMEJHcHczSXFUSkdQbmRtVQ?oc=5",
      "date": "2026-12-06",
      "score": 8.7,
      "source": "Barchart.com"
+    },
+    {
+     "title": "Tech jitters, oil and Fed meeting weigh on copper",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGVqUU9wNDdYVEpuMzA0OWZ3T044Y094em5EUkhXZ04wR05IQ1Ewc1BtdWNpamxTRFVHdkIzLUFfT3lPLS0tdXpKWE9mQTlJS21iZERYQmxSOUxhT1ZhNHgtSjRELVVoMzh4cEUwWVJONHVfc015ZjJPTUFUbFV2em5rSE02YlBSTklSNmc1VGM4NDBXQ3drbTl3c1EyalJteldkVQ?oc=5",
+     "date": "2026-12-07",
+     "score": 7.0,
+     "source": "The Standard (HK)"
     }
    ],
-   "n_news": 1,
-   "n_moves": 2,
-   "rank": 3.3,
+   "n_news": 3,
+   "n_moves": 4,
+   "rank": 5.28,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -160,10 +203,10 @@
    "news": [
     {
      "title": "Hơn 1.200 đại biểu tham dự Tuần lễ Công trình xanh và Giao thông xanh 2026",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HMTVRUzJQTVdOd29mYnZqUnZkWGpVRzdhd2NRNVMwWFhWZVJPVlRWRGQzRVhyQkVvNHpmaHRJLUhaaGFZcHdfWHlxb0h3UzNQOTI4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHJNMW1TUzhKQjJVX0E3dWhYd2QtYUhzZ0hnVWllSkhDdGYzNFdxRkdFS3NycnNoZS1ralNoa0VoV3NGZC1ZaTVHVEVzTGJxbjMtWFZ6YmY2d09vcVgxdHNYS05RT1hBZG4taS1vU1RaZHcwc2pOMERXUzBtRnVORVNJTnVZdXJycGlCZ3dpYVl1TTZZNUw2ZVFVU2Vidw?oc=5",
      "date": "2026-12-07",
-     "score": 5.0,
-     "source": "شبكة تواصل الإخبارية"
+     "score": 7.0,
+     "source": "Vietnam.vn"
     },
     {
      "title": "Công trình xanh cần được đánh giá thực chất trong toàn bộ vòng đời",
@@ -184,18 +227,32 @@
    "icon": "🌏",
    "prices": [
     {
-     "id": "fx_usd_vnd",
-     "name": "USD/VND Vietcombank (chuyển khoản)",
+     "id": "lbma_gold",
+     "name": "Vàng London Fixing (LBMA)",
      "region": "",
-     "d1": -0.5,
+     "d1": 3.48,
+     "date": "2026-12-07",
+     "prev_date": "2026-12-04",
+     "price": 3771.9,
+     "unit": "USD/oz",
+     "kind": "gold",
+     "threshold": 2.0,
+     "tax": "tt.ty-gia",
+     "url": "mat-hang.html?id=lbma_gold"
+    },
+    {
+     "id": "yf_silver",
+     "name": "Bạc (COMEX Silver)",
+     "region": "",
+     "d1": -2.15,
      "date": "2026-12-07",
      "prev_date": "2026-12-06",
-     "price": 25770.0,
-     "unit": "VND/USD",
-     "kind": "fx",
-     "threshold": 0.5,
+     "price": 45.0,
+     "unit": "USD/oz",
+     "kind": "gold",
+     "threshold": 2.0,
      "tax": "tt.ty-gia",
-     "url": "mat-hang.html?id=fx_usd_vnd"
+     "url": "mat-hang.html?id=yf_silver"
     }
    ],
    "news": [
@@ -214,16 +271,16 @@
      "source": "Tạp chí Tài chính Doanh nghiệp"
     },
     {
-     "title": "Giá thép hôm nay 7/12: Xuất khẩu than luyện cốc của Australia sang Trung Quốc tăng mạnh",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWFFd2ZheXRvZWpKZzNlOFRJZXJNRHdwbVhBbmw0YzVkU3c3U2RzdExhdTVXRXU4NFViTmxITVpGRDBTVnlwV0V5MGQ1SHFpbll0blZQdVRHUG83dTkzMy1uNzZEM0ZOM0U5WWNpVVhEOHVjVzNPV3R5R25PeENkQ3cwSm9ZbF81MDY5aVd3V1VTSVRxcnNBVmV3NFU2TjRTRl9lQmxQaU1sdS1uSG1KVzZJaWRLcVhBQlZlUDdsLUJwOGpuTlE?oc=5",
+     "title": "Anh khởi xướng điều tra chống bán phá giá một số sản phẩm thép mạ từ Việt Nam",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG94U1FsM1JheVlWUGROWjlleWpaNXgxX0RzbWFPUERxUGNnNFdCOVNPVjcyTHVEeGFURy1UVHQ3WkZSb3JtQk90RE90R2doUnpha2VrWkF0eWVlSnMxblhJR3NxbWNxVUZDYzlVY1JyQ2dJUHhRcDZ0S2ZoWnYzeFZ4SnZJblFxbDNLVUJUa2gyMGJ4Z3VhRVBCZmFCZDRiTEJqVjhtNnVwMktCelJVbmJRbU0tRENfVFZGUA?oc=5",
      "date": "2026-12-07",
-     "score": 10.0,
-     "source": "VietnamBiz"
+     "score": 11.0,
+     "source": "Vietnam+ (VietnamPlus)"
     }
    ],
-   "n_news": 10,
-   "n_moves": 1,
-   "rank": 4.0,
+   "n_news": 17,
+   "n_moves": 2,
+   "rank": 5.81,
    "link": "danh-muc.html?c=tt"
   }
  ]
