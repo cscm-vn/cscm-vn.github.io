@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-08T07:41+07:00",
+ "built": "2026-12-08T15:10+07:00",
  "today": "2026-12-08",
  "news_since": "2026-12-07",
  "thresholds": {
@@ -23,15 +23,30 @@
  },
  "top": [
   "tt",
-  "mep",
-  "xd"
+  "xd",
+  "mep"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": -2.81,
+     "date": "2026-12-07",
+     "prev_date": "2026-12-06",
+     "price": 1417.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Quặng sắt tuần 01–04/12: DCE hợp đồng 01/2027 +3,36%/tuần lên 677,5 NDT/tấn (tăng tuần mạnh nhất từ tuần kết thúc 13/3), SGX 91,05 USD/tấn; thép cây VN vẫn đứng yên (Hòa Phát D10 CB300 14.210 đ/kg)",
@@ -48,16 +63,16 @@
      "source": "VietnamBiz"
     },
     {
-     "title": "Giá thép hôm nay 7/12/2026: Thép Thượng Hải tăng nhẹ, quặng sắt giảm",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYmNsNU9zZGdETEdBeE9Jd2p2NjFhNnNsdGlrSTFhQU95d1BZN08wQ3FRbjg5YmNKMVJfcEJjUFplN25iQWJqck5ET1ZYMXJlWDUtZ0pYRUNQaGxYdFM1X0tkWTA4cDNxeXY0ckhKXzN5aEg3bFc5SHZpX2VSdmZKZE1CUHYwYURGTTkxNHZyd1lVUXVFZGF1TC1LcWxud19UMThpdW94aW5tdw?oc=5",
-     "date": "2026-12-07",
-     "score": 7.7,
+     "title": "Giá thép hôm nay 8/12/2026: Quặng sắt giảm sâu khi sản lượng gang chạm đáy 9 tháng",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWp3bmRQZDZaLVJtdk5VVnQ5TFBUcnhuWHdSZzdwXzVnWVdPSGJDVEtablVjdWNzdXplWVd3TE5HdkV6Q1ZjOFZDaE5FVTR5cGdJT3plOEg4a09MZ1ZqU1JsekJNZFBXc1NvVXV1c21rSkR5dVYwei1hbTlNS0VyelI5eWdQMUNNNmVac2xmZ2tSWkZsN05BalNoc3J3S09FQzFCZHNfY0FpOEJud3N0Wm43N2QxYzhFekRNYUd3?oc=5",
+     "date": "2026-12-08",
+     "score": 8.0,
      "source": "Tạp chí Doanh nghiệp và Hội nhập"
     }
    ],
-   "n_news": 3,
-   "n_moves": 0,
-   "rank": 0.9,
+   "n_news": 5,
+   "n_moves": 1,
+   "rank": 2.91,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -65,20 +80,6 @@
    "name": "MEP",
    "icon": "⚡",
    "prices": [
-    {
-     "id": "te_zinc",
-     "name": "Kẽm (TE/LME)",
-     "region": "",
-     "d1": -2.74,
-     "date": "2026-12-07",
-     "prev_date": "2026-12-04",
-     "price": 3455.4,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_zinc"
-    },
     {
      "id": "te_tin",
      "name": "Thiếc (TE/LME)",
@@ -104,22 +105,22 @@
     },
     {
      "title": "US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market]",
-     "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNY0ozWXdwbE5CS1ZUaVZXN1Bsc01hejA1Y2R0Z3c0ZUhwUkhGb25TLWtybXhKWi1SYmVjZDIyVjFnYlAwcmFBUEdMNlk3QzZkLWRsRS1kVWdWelhzU24yTUZVZHcwQVpTZ003cDNhN0xrUWpfM3ZfelphdVNlQkdIUWVRdmxKNUtabG9BcDBsUURSRVQ4VnZtbEZaUGdRcUNZV3RKN2wzZXpRR191LVlUWm1taVU2MV9UQnpJeGlzbHdGcGctdzFsV2paR0RQNGZpNDh0OFU3Ujg1WGVwVU1tR1h6UGR2dmlHYnprSVpjR3YyRVlBblhUdndLM3FhOFJSdHFKYXQ1amh1TmFacENzT0V1VEdLdmhXVElsNFFEV09iblRaWnJadzNBNlpqS3UtUTJUUFpNNUcyUVZ6dHdFdUpwUkpVNWpYUFhYeWNkWWdaaXNVMFBmZDNMRlRfbmpLNWRfY0h1UkdWWEVrSGNWMG5GZHIyQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPWC1hcEczR3Y5TFExcWFxcnNZSkRpb0Z4XzNLSVJ5WUJLTzlQU1NXVVo5TUJEQjVmNFNjOE5OVzZwWG5ielRuc0pQNkZQdE9LY3JKbFpQSkY2Vm9PRFlfSjFoZHRZbTlTTThMSnYwb2lCOVJnR3U1N3N3UkZTUnZSNzAwcXJwaVI3TUhJMHQxZVRjSVhyUDgtREdiMXZCci1WUXZ0ZzNKemNsMHpiZF9TUktJSTNSbFY0V3g3eVlsUTZxY2gtMHBnQWI2Z1JpRGlnZVZRUEdoZl9uRExEaVlJcUxYN2pGd1lPdU5aNFZTR3AtZ1ZoNGJZTUNtZi1PSkt6Rkt0YkRZWGEzY2RUQWxLYS1mYl9xT25RTzBwUEFGRGt3MkdTZ2lIN0lzeEtsUkZXOVdZUFZRY3VqR2laODFCSk1sc1dSUm51RldQbjE2dFJxUlc0dVY2M3AzMGNkLTB1aGV6ZDhrTEhZbVRoaE1iVi1B?oc=5",
      "date": "2026-12-08",
      "score": 9.0,
      "source": "Shanghai Metals Market"
     },
     {
-     "title": "Tech jitters, oil and Fed meeting weigh on copper",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGVqUU9wNDdYVEpuMzA0OWZ3T044Y094em5EUkhXZ04wR05IQ1Ewc1BtdWNpamxTRFVHdkIzLUFfT3lPLS0tdXpKWE9mQTlJS21iZERYQmxSOUxhT1ZhNHgtSjRELVVoMzh4cEUwWVJONHVfc015ZjJPTUFUbFV2em5rSE02YlBSTklSNmc1VGM4NDBXQ3drbTl3c1EyalJteldkVQ?oc=5",
-     "date": "2026-12-07",
-     "score": 6.7,
-     "source": "The Standard (HK)"
+     "title": "Copper rallies on tight China supply",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FZko2S2NROXlCRVVrMUh3SkZaNU9ybmVCSmQ1SVU4anNVdUpLeXN6UVdyY0VfaUYzNWFob2lkWG9wdzhqR3RQMzQwWmZyLUlCWFJTOTZ30gFWQVVfeXFMTkVmSjZLY1E5eUJFVWsxSHdKRlo1T3JuZUJKZDVJVThqc1V1Skt5c3pRV3JjRV9pRjM1YWhvaWRYb3B3OGpHdFAzNDBaZnItSUJYUlM5Nnc?oc=5",
+     "date": "2026-12-08",
+     "score": 9.0,
+     "source": "Business Recorder"
     }
    ],
-   "n_news": 4,
-   "n_moves": 2,
-   "rank": 3.79,
+   "n_news": 5,
+   "n_moves": 1,
+   "rank": 2.73,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -174,10 +175,10 @@
    "news": [
     {
      "title": "Hơn 1.200 đại biểu tham dự Tuần lễ Công trình xanh và Giao thông xanh 2026",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHJNMW1TUzhKQjJVX0E3dWhYd2QtYUhzZ0hnVWllSkhDdGYzNFdxRkdFS3NycnNoZS1ralNoa0VoV3NGZC1ZaTVHVEVzTGJxbjMtWFZ6YmY2d09vcVgxdHNYS05RT1hBZG4taS1vU1RaZHcwc2pOMERXUzBtRnVORVNJTnVZdXJycGlCZ3dpYVl1TTZZNUw2ZVFVU2Vidw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HMTVRUzJQTVdOd29mYnZqUnZkWGpVRzdhd2NRNVMwWFhWZVJPVlRWRGQzRVhyQkVvNHpmaHRJLUhaaGFZcHdfWHlxb0h3UzNQOTI4?oc=5",
      "date": "2026-12-07",
-     "score": 6.7,
-     "source": "Vietnam.vn"
+     "score": 4.7,
+     "source": "شبكة تواصل الإخبارية"
     }
    ],
    "n_news": 1,
@@ -207,6 +208,13 @@
    ],
    "news": [
     {
+     "title": "Anh điều tra chống bán phá giá thép mạ Việt Nam: Doanh nghiệp cần chủ động ứng phó",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONTBjVEQwVEpnZW5TNEFBdkNjM0JYWWhycC0yd3dLblBjV09QT1BIOTdRM2wzYzczTGszNVM4ZW9OeE01NkZybHk2c1FOYXVGY2UxbnFENXVYRDIyV2FkOHdXZ1BMdV9KOG5WbmNzdlR5LTJWZFlaVWJxb2MtcXdOZV9ZM2dQY3RwQUtab2pJLXR4YlhXNVdxRkQ0djhXSDVEd3RFNmJWOS1VM3BVT2tzS1E0d1MtZUJ0MFhDOTlGQVJzMlI3?oc=5",
+     "date": "2026-12-08",
+     "score": 12.0,
+     "source": "Tạp chí Thương trường"
+    },
+    {
      "title": "Thép mạ Việt Nam đối mặt nguy cơ bị Anh áp thuế chống bán phá giá",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUZUNFF0M1RSLXZkWWNNU2hGaVZtNy1GTURGdFdCeFNlVnNXSEphck9RSGloTXp0UHF5XzY2b2pWX29Hc2F5Ml94RjNuRkVIamR4aGtaR2plSklGbmhDb0dmRjR3NFBudGNlNktxZ0dHdzNEZGVMNzV1SmpfRDlLU18zQ1htTnBmU1JwcVp5SWpWUE01ZGZfMmUtampsZUE?oc=5",
      "date": "2026-12-07",
@@ -219,16 +227,9 @@
      "date": "2026-12-07",
      "score": 10.7,
      "source": "Vietnam+ (VietnamPlus)"
-    },
-    {
-     "title": "Mexico áp thuế chống bán phá giá tới 224 USD/tấn với thép Việt Nam",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGRXbE80dC1RTV9fVFdfSDV4Rks4YTZoTEVSeWRJYkZ6WEM5MTd2NWVEbGtuS29RalUteHRGbTR0VGRidmd2U3V6azV3Um9rX0dYLUxodGdDTlFBVnZPbktvT251NklDZ1VoOFVwQUtsN3Q1NlcwYnZ2ZzRvSy1Va2VBMHhtc3F2SF9vdXFVcVgySHEtSlE?oc=5",
-     "date": "2026-12-07",
-     "score": 10.7,
-     "source": "Bloomberg Businessweek Vietnam"
     }
    ],
-   "n_news": 15,
+   "n_news": 24,
    "n_moves": 1,
    "rank": 4.74,
    "link": "danh-muc.html?c=tt"
