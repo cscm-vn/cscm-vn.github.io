@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-10T06:37+07:00",
+ "built": "2026-12-10T06:46+07:00",
  "today": "2026-12-10",
  "news_since": "2026-12-09",
  "thresholds": {
@@ -22,8 +22,8 @@
   }
  },
  "top": [
-  "tt",
   "mep",
+  "tt",
   "xd"
  ],
  "groups": [
@@ -107,6 +107,20 @@
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
      "url": "mat-hang.html?id=te_zinc"
+    },
+    {
+     "id": "te_copper",
+     "name": "Đồng (TE)",
+     "region": "",
+     "d1": 2.0,
+     "date": "2026-12-09",
+     "prev_date": "2026-12-08",
+     "price": 5.61,
+     "unit": "USD/lb",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_copper"
     }
    ],
    "news": [
@@ -133,8 +147,8 @@
     }
    ],
    "n_news": 5,
-   "n_moves": 2,
-   "rank": 4.07,
+   "n_moves": 3,
+   "rank": 5.07,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -223,10 +237,10 @@
      "id": "yf_silver",
      "name": "Bạc (COMEX Silver)",
      "region": "",
-     "d1": 4.03,
+     "d1": 3.96,
      "date": "2026-12-09",
      "prev_date": "2026-12-08",
-     "price": 47.03499984741211,
+     "price": 47.005001068115234,
      "unit": "USD/oz",
      "kind": "gold",
      "threshold": 2.0,
@@ -259,7 +273,7 @@
    ],
    "n_news": 7,
    "n_moves": 1,
-   "rank": 4.12,
+   "rank": 4.08,
    "link": "danh-muc.html?c=tt"
   }
  ]
