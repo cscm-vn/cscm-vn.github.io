@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-10",
  "registry_updated": "2026-11-13",
  "emerging": [
   {
@@ -143,31 +143,6 @@
      "date": "2026-10-11"
     }
    ]
-  },
-  {
-   "id": "fotile",
-   "name": "FOTILE",
-   "origin": "Trung Quốc",
-   "note": "Văn phòng tại The Flemington Tower, TP.HCM",
-   "kws": [
-    "fotile"
-   ],
-   "query": "\"Fotile\"",
-   "tax": {
-    "ht.thiet-bi-bep": "cao-cap"
-   },
-   "signal": "vao-vn",
-   "first_seen": "2026-11-13",
-   "date": "2026-09-08",
-   "why": "Hãng thiết bị bếp cao cấp Trung Quốc đưa sản phẩm cao cấp đầu tiên vào VN là lò hấp nướng E3 (hơn 50 chương trình nấu cài sẵn), đặt văn phòng tại TP.HCM.",
-   "impl": "Theo dõi; có thể mời chào giá thử cho gói bếp căn hộ cao cấp để so với Bosch/Siemens khi hãng có nhà phân phối và dịch vụ bảo hành rõ ràng.",
-   "sources": [
-    {
-     "name": "Báo Mới (Tri thức – Znews) 08/09/2026 – Fotile Việt Nam kiến tạo gian bếp thông minh",
-     "url": "https://baomoi.com/fotile-viet-nam-kien-tao-gian-bep-thong-minh-cho-gia-dinh-hien-dai-c56001146.epi",
-     "date": "2026-09-08"
-    }
-   ]
   }
  ],
  "note": "Phân khúc = định vị giá phổ biến tại VN (biên tập, tham khảo); một hãng có nhiều dòng sản phẩm – xác nhận theo báo giá/hồ sơ dự án.",
@@ -274,7 +249,24 @@
    }
   },
   "ht.cua": {
-   "ctx": "(khóa OR cửa OR phụ kiện)"
+   "ctx": "(khóa OR cửa OR phụ kiện)",
+   "digest": {
+    "date": "2026-12-10",
+    "text": "Eurowindow được Techcombank nâng hạn mức tín dụng lên 1.300 tỷ đồng (08/12), sức khỏe tài chính hỗ trợ năng lực nhận gói cửa lớn; Techcombank cũng triển khai bao thanh toán cho nhà thầu sân bay Gia Bình cùng Masterise.",
+    "impl": "Khi mời thầu gói cửa nhôm kính, có thể so thêm điều kiện thanh toán qua bao thanh toán; vẫn yêu cầu bảo lãnh thực hiện hợp đồng.",
+    "sources": [
+     {
+      "name": "Thị trường Tài chính Tiền tệ 08/12/2026 – Techcombank duyệt hạn mức tín dụng 1.300 tỷ đồng cho Eurowindow, hợp tác với Masterise tại dự án sân bay Gia Bình",
+      "url": "https://thitruongtaichinhtiente.vn/techcombank-duyet-han-muc-tin-dung-1-300-ty-dong-cho-eurowindow-hop-tac-voi-masterise-tai-du-an-san-bay-gia-binh-87586.html",
+      "date": "2026-12-08"
+     },
+     {
+      "name": "Tin nhanh chứng khoán 08/12/2026 – Techcombank hợp tác với Masterise bao thanh toán cho nhà thầu sân bay Gia Bình",
+      "url": "https://www.tinnhanhchungkhoan.vn/techcombank-tcb-hop-tac-voi-masterise-bao-thanh-toan-cho-nha-thau-san-bay-gia-binh-post402822.html",
+      "date": "2026-12-08"
+     }
+    ]
+   }
   },
   "md.kinh": {
    "ctx": "(kính OR glass)"
@@ -1448,6 +1440,23 @@
    "query": "\"Eurowindow\"",
    "tax": {
     "md.nhom": "trung-cap"
+   },
+   "digest": {
+    "date": "2026-12-10",
+    "text": "Techcombank duyệt (nghị quyết 07/12/2026) nâng hạn mức tín dụng cho Eurowindow từ 800 lên 1.300 tỷ đồng: 550 tỷ vốn lưu động + 250 tỷ cho vay theo hợp đồng đầu ra, kỳ hạn tối đa 12 tháng, lãi suất dự kiến 11%/năm. Cùng ngày, Techcombank duyệt chương trình bao thanh toán nhà cung cấp cho nhà thầu dự án sân bay Gia Bình với CTCP Hạ tầng hàng không Masterise (36 tháng).",
+    "impl": "Eurowindow có thêm dư địa vốn lưu động để nhận gói cửa lớn; đồng thời chương trình bao thanh toán cho nhà thầu Gia Bình là công cụ giúp nhà cung cấp dự án nhận tiền sớm – cân nhắc dùng làm điều kiện đàm phán tiến độ/giá (GIẢ ĐỊNH: phí bao thanh toán do nhà cung cấp chịu).",
+    "sources": [
+     {
+      "name": "Thị trường Tài chính Tiền tệ 08/12/2026 – Techcombank duyệt hạn mức tín dụng 1.300 tỷ đồng cho Eurowindow, hợp tác với Masterise tại dự án sân bay Gia Bình",
+      "url": "https://thitruongtaichinhtiente.vn/techcombank-duyet-han-muc-tin-dung-1-300-ty-dong-cho-eurowindow-hop-tac-voi-masterise-tai-du-an-san-bay-gia-binh-87586.html",
+      "date": "2026-12-08"
+     },
+     {
+      "name": "Tin nhanh chứng khoán 08/12/2026 – Techcombank hợp tác với Masterise bao thanh toán cho nhà thầu sân bay Gia Bình",
+      "url": "https://www.tinnhanhchungkhoan.vn/techcombank-tcb-hop-tac-voi-masterise-bao-thanh-toan-cho-nha-thau-san-bay-gia-binh-post402822.html",
+      "date": "2026-12-08"
+     }
+    ]
    }
   },
   {
