@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-10T14:31+07:00",
+ "built": "2026-12-10T23:46+07:00",
  "today": "2026-12-10",
  "news_since": "2026-12-09",
  "thresholds": {
@@ -22,16 +22,31 @@
   }
  },
  "top": [
-  "tt",
   "mep",
-  "esg"
+  "tt",
+  "xd"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": 3.17,
+     "date": "2026-12-10",
+     "prev_date": "2026-12-09",
+     "price": 1463.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Giá thép hôm nay 10/12: Quặng sắt phục hồi, thị trường chờ hội nghị kinh tế của Trung Quốc",
@@ -48,23 +63,66 @@
      "source": "VietnamBiz"
     },
     {
-     "title": "Giá thép hôm nay 9/12: Thị trường quặng sắt mất đà tăng trước tín hiệu từ Trung Quốc",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNVdNaWN5bnJZOU05M19PTlJVQjBRdlhtVU5uSHREcWltNi13bGFNZktSdVBKUDdNQVJaZmNxeE9NYlppSXIwZnQxRlJsbzVRRTJQMGJrUlI5S0JIOWJQMWV1b0dmZHRhMHAwTkNYWDNHOERpWEVKVzdGZ2lWbnhDaEFkYmNuMHdlTDlXVEVoOEQwbnBmRnA3ZHlHeFJJamtsZERtNC01WTdJTEZaVnk1UDNJXzA0eS0wM0JWTm9zcFZNTW1YMkJTbDB3?oc=5",
-     "date": "2026-12-09",
-     "score": 9.7,
-     "source": "Thuonghieucongluan.com.vn"
+     "title": "Can Vietnam make lower-carbon cement pay?",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb1N4c0JJVDY3VFB4ak5uMlhTakZfeGdWbUFvMjZ0blp4SFdqcl9fWmZZeDJzN3c2RUdvV1k4MHk2Tk0zem9KWjVzb3dxMkxNbXp6clVhdFlBb3JYUlN3U09nMi1GemJmOWtNQzIyUzlTeHV6V1VaX2c1Tjc1OGRjcTlHM3R2X2czelFkV0w1ZFE?oc=5",
+     "date": "2026-12-10",
+     "score": 11.0,
+     "source": "CemNet.com"
     }
    ],
-   "n_news": 6,
-   "n_moves": 0,
-   "rank": 1.8,
+   "n_news": 7,
+   "n_moves": 1,
+   "rank": 3.69,
    "link": "danh-muc.html?c=xd"
   },
   {
    "id": "mep",
    "name": "MEP",
    "icon": "⚡",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_aluminium",
+     "name": "Nhôm (COMEX Aluminum)",
+     "region": "",
+     "d1": -3.78,
+     "date": "2026-12-10",
+     "prev_date": "2026-12-09",
+     "price": 2777.75,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=yf_aluminium"
+    },
+    {
+     "id": "te_zinc",
+     "name": "Kẽm (TE/LME)",
+     "region": "",
+     "d1": -2.67,
+     "date": "2026-12-10",
+     "prev_date": "2026-12-09",
+     "price": 3440.6,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_zinc"
+    },
+    {
+     "id": "te_copper",
+     "name": "Đồng (TE)",
+     "region": "",
+     "d1": -2.5,
+     "date": "2026-12-10",
+     "prev_date": "2026-12-09",
+     "price": 5.47,
+     "unit": "USD/lb",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_copper"
+    }
+   ],
    "news": [
     {
      "title": "US Fed hikes rates by 25 basis points as expected, gold and silver rally together, LME zinc leads the gains, LME copper, SHFE tin and SHFE lead top the gainers [Overnight market]",
@@ -88,9 +146,9 @@
      "source": "VietQ.vn"
     }
    ],
-   "n_news": 9,
-   "n_moves": 0,
-   "rank": 2.7,
+   "n_news": 11,
+   "n_moves": 3,
+   "rank": 7.47,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -120,10 +178,25 @@
    "name": "Smart home & ELV",
    "icon": "📶",
    "prices": [],
-   "news": [],
-   "n_news": 0,
+   "news": [
+    {
+     "title": "Vật liệu xanh, nhà thông minh hút doanh nghiệp tại Vietbuild Home 2026",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaWd4Slk3WjZOSUMzQ1FTaDRRRlN1TUtIT0ZJTWlnQ1RYQ1Y4VVZOM3ZiSlJPV2dfQVVKeFQ1b281anNrMWM0LVk2Sk53T3l5eURWdEUtcGRPUWxXbE9CZEttN0djYTVldnh6SDFPWUdoU0dvUjNPX0NYWUpjZVp0VmFLNWwxUjRVX08yMVJqSjMwX055V0hUd1gteEctV0M1bEIzRUZR?oc=5",
+     "date": "2026-12-10",
+     "score": 11.0,
+     "source": "VTC News"
+    },
+    {
+     "title": "Học sinh Trường chuyên Trần Đại Nghĩa tự chế tạo robot, nhà thông minh trong phòng STEM hơn 3 tỉ đồng",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnVUaXFRMHZaNG5HXzg2N0luRmk0c2VteVhWYjBvajhNaU1jNGx3di12QzVnZlA0TVlKNGdFR3NRcnNpWG9rb3Z4Sl9mbktkNVl5SzBrOVRqeWdWc0VJRUdILXpGX3VKYVVsN3prZUc2dTRCRzV6aEktcVE4YXlSeS0tdEpWamEyeU9zRm13YTdEVlUwN0tIcHpYQm5PMDhQYm5JYi1ObEh5R2hyWXNXYnplQWpkWDJaajJGSThrZVhlNmVmMFIwWDFEN3Jla3ZVdTFtQnZCLXg?oc=5",
+     "date": "2026-12-10",
+     "score": 10.0,
+     "source": "Báo Tuổi Trẻ"
+    }
+   ],
+   "n_news": 2,
    "n_moves": 0,
-   "rank": 0.0,
+   "rank": 0.6,
    "link": "danh-muc.html?c=elv"
   },
   {
@@ -159,23 +232,23 @@
      "source": "Baodautu.vn"
     },
     {
+     "title": "LEED Gold factories: New edge in attracting green FDI",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWDVwSFBkVUVaNW0xWUZ2ZFAyYW5VeGhsVlVEU1c1ZXh3a2RwM2RKNjZoNFRqa2R6RzlxajNfdHVETEdhSlZEd01TMFU1X1ZvSEMxWU42NjRxZlVEUkpPdWVYaFFraEVxZkJCclpxYnZvUHYxVHZxb04xMjl6LTZfN3l3ajkwOWlJMVM4?oc=5",
+     "date": "2026-12-10",
+     "score": 6.0,
+     "source": "Vietnam Investment Review - VIR"
+    },
+    {
      "title": "Vietnam, Tajikistan sign cooperation documents, pledge to deepen bilateral ties",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGhVbWNLbElheDJtZ003T0JKYV9JdXVZaEQyMWMxcHVMNGcyX3VwdllWM1FqdGYwQWxXY1dKSkRaZGFDeFVqTmNJclgtanBVYU5iN0k0VHJxamtYdXJZc1FxUmVaTnVCdE0tRXRPcUxEczVMT1N3T0xrU2IzaGR0bEpuU0lOWlVZc2xJX1FxdWJLQmZIREVmbG1ZYS1BajBibGx5TWRoWDdCUk9sSEJ1M0M5cWxGSFdlLVE?oc=5",
      "date": "2026-12-09",
      "score": 5.7,
      "source": "Vietnam+ (VietnamPlus)"
-    },
-    {
-     "title": "Đo phát thải công trình từ vật liệu đến vận hành",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTGRZdHhCeGduU1VkQm8wbGJDaVJYbG1iZy1yV1c5U3FkWG5TUEhrMXhaZm1EdWJLMlp0VDVXMVhLd0xPTFhxajVJcG1NcXRsaXVfVEZxOU13dlRidnpNa0Vfb3ZUdlUwOF9TWmxZbC1INEk4QV9kVEFFbHRiWDE1MGU2Q0VpVmxpSE5EMEZJTW4?oc=5",
-     "date": "2026-12-10",
-     "score": 5.0,
-     "source": "Tạp chí Người xây dựng"
     }
    ],
-   "n_news": 9,
+   "n_news": 11,
    "n_moves": 0,
-   "rank": 2.7,
+   "rank": 3.0,
    "link": "danh-muc.html?c=esg"
   },
   {
@@ -187,15 +260,29 @@
      "id": "yf_silver",
      "name": "Bạc (COMEX Silver)",
      "region": "",
-     "d1": -3.3,
+     "d1": -5.08,
      "date": "2026-12-10",
      "prev_date": "2026-12-09",
-     "price": 45.45500183105469,
+     "price": 44.6150016784668,
      "unit": "USD/oz",
      "kind": "gold",
      "threshold": 2.0,
      "tax": "tt.ty-gia",
      "url": "mat-hang.html?id=yf_silver"
+    },
+    {
+     "id": "yf_gold",
+     "name": "Vàng (COMEX Gold)",
+     "region": "",
+     "d1": -2.33,
+     "date": "2026-12-10",
+     "prev_date": "2026-12-09",
+     "price": 3760.5,
+     "unit": "USD/oz",
+     "kind": "gold",
+     "threshold": 2.0,
+     "tax": "tt.ty-gia",
+     "url": "mat-hang.html?id=yf_gold"
     }
    ],
    "news": [
@@ -207,23 +294,23 @@
      "source": "Znews – Sếp Coteccons dự báo ngành xây dựng ngày càng ít lao động phổ thông (10/12/2026)"
     },
     {
+     "title": "Bắc Ninh tháo gỡ vướng mắc, tăng nguồn cung, minh bạch giá vật liệu xây dựng",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnBlRy0yVllNS0VNdG4yVkR3enpVMmdWV2pBb2Vsd2RGVFBkaUwzYWxtQ0FCVDJFa0hndjNjT3htc1hYZ1VmMlNjU2VrdTU4SGdZemxOSW9lMG1QM1JEX05YaGhPdzVqR0hUTF9JdE9NX09yNXluZl9yZU1xZWRwN0NPNWdiQlQzSUhEV2hHZlNWQ291bE5makxDSFlyZFZ3eFotVFNKMzFnVkYzTDVn?oc=5",
+     "date": "2026-12-10",
+     "score": 10.0,
+     "source": "Báo Nhân Dân điện tử"
+    },
+    {
      "title": "Bảo đảm nguồn cung vật liệu xây dựng cho đầu tư công",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmZfbnAtTUcyZVlnd0tNR0w0OWlMRmVDemZ6QmJyTUhPd1RKNWJsSXpFWXFwM1doMUR5ZVhkbDJiX1dRYnhHMFFzRnJaaTh4Z1AxSVlCN1RqWHJWdWsxV2tBZHNzZDR1b0t1dktxcjF1Z3JTWTZOX2hyMlV3dDBmOTNzUTMwRUlIa0M2aGZJMmlwUQ?oc=5",
      "date": "2026-12-09",
      "score": 9.7,
      "source": "Báo Nhân Dân điện tử"
-    },
-    {
-     "title": "Gia Lai: Đồng bộ các giải pháp đảm bảo nguồn cung vật liệu xây dựng",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2tRcXhjb240S1h0LXB0U084UldwUFllc3QyNHhhaV9UNDlLUXZ1WFo3akpZSGI4Mzdvbnh0UnVwS3F4UUNrRkcwOEJVNGVrYXFoM2J6YzQxdk5vQkduZ24tdWp6Z29GRGp1UXpkN3Y5N3FjUFBQOGZ3SEhKSjhHODdzR3d6enlwSmQ3dS1JY1VrWk1JRVBuRzFZUUlNbE4tRGRteC1IeEVjeFJZM1BSQg?oc=5",
-     "date": "2026-12-09",
-     "score": 9.7,
-     "source": "Báo Xây dựng"
     }
    ],
-   "n_news": 9,
-   "n_moves": 1,
-   "rank": 4.35,
+   "n_news": 11,
+   "n_moves": 2,
+   "rank": 6.71,
    "link": "danh-muc.html?c=tt"
   }
  ]
