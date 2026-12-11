@@ -151,7 +151,9 @@
  document.getElementById("scmw").innerHTML = scm ? `<tr><th>Nhóm</th><th>Tín hiệu</th><th>Nguồn mua</th></tr>` + scm.categories.slice().sort((a, b) => ORDER[a.signal] - ORDER[b.signal]).map(c => `<tr><td><a href="scm.html?c=${c.id}">${E(c.name)}</a></td><td><span class="sig" style="background:${SIGC[c.signal][1]}">${SIGC[c.signal][0]}</span> <span class="small mute">${{up: "↑", down: "↓", flat: "→"}[c.trend]}</span></td><td class="small">${E(c.rec)}</td></tr>`).join("") : '<tr><td class="mute">Chưa có dữ liệu SCM.</td></tr>';
  const SEGN = Object.fromEntries((sg?.segments || []).map(s => [s.id, s.name]));
  let orgRows = [], orgNext = 0; // orgNext: chỉ số tin kế tiếp chưa thử lấp chỗ (dùng chung cho fitOrg và bộ cắt tin khi nhãn MỚI làm tin xuống dòng)
- const orgLi = x => `<li><span class="pill cat">${E(x.o)}</span><a href="${E(x.u)}" target="_blank" rel="noopener">${E(x.t)}</a> <span class="small mute">${HUB.date(x.d)} · ${E(x.s)}</span></li>`;
+ // tiêu đề biên tập dài (>130 ký tự) được rút gọn để box hiển thị đủ ≥12 tin; tiêu đề đầy đủ ở thuộc tính title (di chuột)
+ const orgT = t => t.length > 130 ? t.slice(0, Math.max(t.lastIndexOf(" ", 127), 100)).replace(/[\s,;:–(]+$/, "") + "…" : t;
+ const orgLi = x => `<li><span class="pill cat">${E(x.o)}</span><a href="${E(x.u)}" target="_blank" rel="noopener"${x.t.length > 130 ? ` title="${E(x.t)}"` : ""}>${E(orgT(x.t))}</a> <span class="small mute">${HUB.date(x.d)} · ${E(x.s)}</span></li>`;
  // Số tin theo chỗ trống: khi 2 cột (box đứng cạnh "Hà Nội vs TP.HCM") hiện thêm tin cho đến khi sát đáy cột bên cạnh (chiều cao hàng không đổi); 1 cột (điện thoại) giữ 8 tin.
  const fitOrg = () => { const ul = document.getElementById("orgl"); if (ul.hidden) return; const sec = ul.closest("section"), row = sec.parentElement, sib = [...row.children].find(z => z !== sec);
   const two = getComputedStyle(row).gridTemplateColumns.trim().split(/\s+/).length > 1; let n = Math.min(orgRows.length, two ? 30 : 8);
