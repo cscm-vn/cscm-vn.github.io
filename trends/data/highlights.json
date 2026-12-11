@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-11T07:25+07:00",
+ "built": "2026-12-11T19:04+07:00",
  "today": "2026-12-11",
  "news_since": "2026-12-10",
  "thresholds": {
@@ -24,29 +24,14 @@
  "top": [
   "tt",
   "mep",
-  "xd"
+  "esg"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [
-    {
-     "id": "yf_hrc",
-     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
-     "region": "",
-     "d1": 2.33,
-     "date": "2026-12-10",
-     "prev_date": "2026-12-09",
-     "price": 1451.0,
-     "unit": "USD/short ton",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "xd.thep-ket-cau",
-     "url": "mat-hang.html?id=yf_hrc"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Giá thép hôm nay 10/12: Quặng sắt phục hồi, thị trường chờ hội nghị kinh tế của Trung Quốc",
@@ -71,8 +56,8 @@
     }
    ],
    "n_news": 4,
-   "n_moves": 1,
-   "rank": 2.37,
+   "n_moves": 0,
+   "rank": 1.2,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -81,74 +66,46 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "yf_aluminium",
-     "name": "Nhôm (COMEX Aluminum)",
+     "id": "lme_aluminium",
+     "name": "Nhôm LME",
      "region": "",
-     "d1": -3.46,
+     "d1": 3.36,
      "date": "2026-12-10",
      "prev_date": "2026-12-09",
-     "price": 2787.0,
+     "price": 3080.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=yf_aluminium"
-    },
-    {
-     "id": "te_copper",
-     "name": "Đồng (TE)",
-     "region": "",
-     "d1": -3.39,
-     "date": "2026-12-10",
-     "prev_date": "2026-12-09",
-     "price": 5.42,
-     "unit": "USD/lb",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_copper"
-    },
-    {
-     "id": "te_zinc",
-     "name": "Kẽm (TE/LME)",
-     "region": "",
-     "d1": -2.21,
-     "date": "2026-12-10",
-     "prev_date": "2026-12-09",
-     "price": 3456.65,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_zinc"
+     "url": "mat-hang.html?id=lme_aluminium"
     }
    ],
    "news": [
+    {
+     "title": "LME aluminium stocks fall 5% in November, with Russian metal holding 97% share",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGppRlJNeUFYREhoYUl4T1BlYTFYX0t0UFFtM3czVURET1FlWUJ0OGZST002azB4Y3FMd0ZrQ2Nsb2x4MXNvQ2ZzcS1VMHItdEpxbFpyWnFveXZKYTBqWHlWbjRyX2lUaHhQWEFLZG5ZaEtPUWZ2eGJiRTQ4TXZ3TncxY3dsRTd1QWVWTGN2VVVSVFJhcVVfMWlVa2ZYR0VVOWdPeFFTalRyYWd0d3NVNDVB?oc=5",
+     "date": "2026-12-11",
+     "score": 9.0,
+     "source": "AL Circle"
+    },
+    {
+     "title": "Dollar surges over 1%, gold and silver plunge, metals mostly fall, LME copper, LME zinc, SHFE aluminum, LME tin lead declines [Overnight market]",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOXJmb3NBS2ZmaVRUVFR6V3plUTdHWkdwR2JQNXc3R09lTmJlTTl5LXR3U1ktWGtmQkw1X0JGNEg3WloyMUVRRlM5U0pIZVhVMzdKNEh3b1UwamhnX1N1RWF3QlpFdjFNdTZRTGpXa2xkTU9WTmdXb0tRWUlkcWRVMFU5VDhYVXlfNkMxRHZpQ0YwTWtzUjFLLUVfT1h1R0tHdXBIbVRhLTZza2ZFX3pDRjc1bHc1UDRUWGhQU3NXNGUzQm1BU3hvcjBzT2xncTRRdTUzZG5CZUNDY05WTDlMNEtqVXBQN2ZBVV9LelJrVVpYdzU1MEQyU1JYNjVPVlBVeUhMWUFRYlVhY0J5aGtNOWJrcnc0S0FiM2NUX0NkTVl2b2dFclZTOU5xcmVkUENEVTJkSQ?oc=5",
+     "date": "2026-12-11",
+     "score": 9.0,
+     "source": "Shanghai Metals Market"
+    },
     {
      "title": "US Fed hikes rates by 25 basis points as expected, gold and silver rally together, LME zinc leads the gains, LME copper, SHFE tin and SHFE lead top the gainers [Overnight market]",
      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNaHhZVEVmMXFrd0xGTzNBdkpVbnQ3azJOZzl5OGdQbkxfWUlfLWsxQmdtUW9iU3YtUnExSkVIcWlFSEptS2hkellCMUlUWVIweng2RTVEUlNzUFJIdzd5NzZONlBLNzB4T3R3bV82MDlBV2xPMUZDZG8yZ0d3S3ZydVVlVy0zOXZueVJpSnM0SHU3YWYtRE9vazEtdmxFdVBWWHpxcEtjUHhzNG5CZE9EbnlzN1ZlcWMzUTNnLURuWnNLaVlocExBQUNxTWdmN19xQmtiMTdGYXBJUWJWc05kaWZvT0JMMGIwM0o5MWR6TFNJNE9iWkRzVFlpU3E4SHNuMGVZMWtnZmxWaGVmOHprUk5NY0tEVTR2b19rblg0S0lCd0IxbXBRRTJkY05yQW9lTTZqZHAyVmhweUF4UkVpMXZKV3RsS05yRVhzNllBVDk1RFgwR0I1Y0M4dXhXcmVhWGR3YjNB?oc=5",
      "date": "2026-12-10",
      "score": 8.7,
      "source": "Shanghai Metals Market"
-    },
-    {
-     "title": "Copper price pulls back on strong dollar, worries of higher rates after US data",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFhRVHNPVUpvQ0VfdEVtYWFiczNOZ2E5SFZOV1hmVWI0Y1ctU2c5TW5yeWd4YnVzeE83NktJMEpfWTBkWkNMZ0xDeV9WY0N5VDdZOHpETkl2U2psX3JLVjN2QVdlVUd6SGd3d0JCLVd5NV8teDVjalFsVUk2MjN5UWl0b19ZMDVOWVZ6OUNTcTdHdkxFVHRraUd3QmdLcHFFX0psSjFmdW5Bdw?oc=5",
-     "date": "2026-12-11",
-     "score": 7.0,
-     "source": "Mining.com"
-    },
-    {
-     "title": "Copper declines as Fed tightening pressures demand outlook",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWlzU013TFp3bFJGRk9pczhCVVQ3bWY2Z2JlLUctanU2VG1PaGdtWnZpY3NHYm4xa3h4RmZxUFVDWUpCYmt4VHlJS1I3dEppanRreGlEQkZxTF9nc3hQUFJxSmZpUVhUbWdSSGxMcFJoNWFiV3ZpeHFRQVd3dkpMY21EQ1RUNnEwMTZpSTNnbER3b0syZE1pYUxB?oc=5",
-     "date": "2026-12-10",
-     "score": 6.7,
-     "source": "Moneyweb"
     }
    ],
-   "n_news": 6,
-   "n_moves": 3,
-   "rank": 6.33,
+   "n_news": 9,
+   "n_moves": 1,
+   "rank": 4.38,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -156,10 +113,18 @@
    "name": "Hoàn thiện",
    "icon": "🛁",
    "prices": [],
-   "news": [],
-   "n_news": 0,
+   "news": [
+    {
+     "title": "Vietnam's ceramics and stone sectors look to Italy for upgrades",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWVJiQ2I3SFBXNVFJaG9Vd2U3N3NWV1BQTmZteXFRaWlPVzY3MS1jdVdjN3AwWU5XeGpJZDR3VThSUnR0YlJQcDN3WENLMFY5blFpeFNLRnhyZGo2cEhyMjRQMVpJS1F3VGhuUl9FZjJ6N3F0aFIzZFRMOUJ0bllnX1Y3VjFWZ0RWNTVZZ0Z4cW9Tdy1ER1prLQ?oc=5",
+     "date": "2026-12-11",
+     "score": 7.0,
+     "source": "Vietnam Investment Review - VIR"
+    }
+   ],
+   "n_news": 1,
    "n_moves": 0,
-   "rank": 0.0,
+   "rank": 0.3,
    "link": "danh-muc.html?c=ht"
   },
   {
@@ -260,10 +225,10 @@
      "id": "yf_silver",
      "name": "Bạc (COMEX Silver)",
      "region": "",
-     "d1": -8.69,
-     "date": "2026-12-10",
-     "prev_date": "2026-12-09",
-     "price": 42.91999816894531,
+     "d1": 3.58,
+     "date": "2026-12-11",
+     "prev_date": "2026-12-10",
+     "price": 44.45500183105469,
      "unit": "USD/oz",
      "kind": "gold",
      "threshold": 2.0,
@@ -274,10 +239,10 @@
      "id": "yf_gold",
      "name": "Vàng (COMEX Gold)",
      "region": "",
-     "d1": -4.2,
-     "date": "2026-12-10",
-     "prev_date": "2026-12-09",
-     "price": 3688.39990234375,
+     "d1": 2.0,
+     "date": "2026-12-11",
+     "prev_date": "2026-12-10",
+     "price": 3762.199951171875,
      "unit": "USD/oz",
      "kind": "gold",
      "threshold": 2.0,
@@ -308,9 +273,9 @@
      "source": "Báo Nhân Dân điện tử"
     }
    ],
-   "n_news": 5,
+   "n_news": 8,
    "n_moves": 2,
-   "rank": 7.95,
+   "rank": 5.19,
    "link": "danh-muc.html?c=tt"
   }
  ]

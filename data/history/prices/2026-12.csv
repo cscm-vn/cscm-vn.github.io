@@ -1337,6 +1337,8 @@ date,item_id,region,source,price,price_high,unit,currency,change_pct,fetched_at
 2026-12-10,te_polypropylene,,Trading Economics,9191,,CNY/tấn,CNY,,2026-12-11T06:39:35+07:00
 2026-12-10,te_pvc,,Trading Economics,4986,,CNY/tấn,CNY,,2026-12-10T23:41:07+07:00
 2026-12-10,te_rebar_shfe,,Trading Economics,2968,,CNY/tấn,CNY,-0.84,2026-12-10T23:41:07+07:00
+2026-12-10,te_scrap,,Trading Economics,391.5,,USD/tấn,USD,-1.26,2026-12-11T18:58:42+07:00
+2026-12-10,te_tin,,Trading Economics,41538,,USD/tấn,USD,-1.68,2026-12-11T18:58:42+07:00
 2026-12-10,te_zinc,,Trading Economics,3456.65,,USD/tấn,USD,-2.21,2026-12-11T06:39:35+07:00
 2026-12-10,vnsteel_hoa_phat_mien_bac_cb240_d6_cuon,Miền Bắc,steelonline.vn,14920,,VND/kg,VND,,2026-12-10T14:26:03+07:00
 2026-12-10,vnsteel_hoa_phat_mien_bac_cb300_d10,Miền Bắc,steelonline.vn,14210,,VND/kg,VND,,2026-12-10T14:26:03+07:00
@@ -1399,6 +1401,7 @@ date,item_id,region,source,price,price_high,unit,currency,change_pct,fetched_at
 2026-12-10,yf_copper,,Yahoo Finance (HG=F),5.498000144958496,,USD/lb,USD,-1.4430340059229163,2026-12-11T07:19:46+07:00
 2026-12-10,yf_gold,,Yahoo Finance (GC=F),3688.39990234375,,USD/oz,USD,-2.982801436896443,2026-12-11T07:19:46+07:00
 2026-12-10,yf_hrc,,Yahoo Finance (HRC=F),1451,,USD/short ton,USD,2.3272214386459877,2026-12-11T06:39:35+07:00
+2026-12-10,yf_ironore,,Yahoo Finance (TIO=F),90.9800033569336,,USD/tấn,USD,-0.524814927119932,2026-12-11T18:58:42+07:00
 2026-12-10,yf_silver,,Yahoo Finance (SI=F),42.91999816894531,,USD/oz,USD,-5.601867152013429,2026-12-11T07:19:46+07:00
 2026-12-11,aac_hcm_eblock_b3_d100,TP.HCM,eblock.com.vn (niêm yết nhà máy),1720000,,VND/m³,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,aac_hcm_eblock_b3_d75,TP.HCM,eblock.com.vn (niêm yết nhà máy),1720000,,VND/m³,VND,,2026-12-11T06:39:35+07:00
@@ -1407,9 +1410,9 @@ date,item_id,region,source,price,price_high,unit,currency,change_pct,fetched_at
 2026-12-11,cable_cxv_cadivi_1x95,,thanhdattech.com.vn (bảng giá niêm yết đại lý CADIVI),414249,,VND/m,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,ceiling_vinhtuong_mr_tika,,vinhtuong.com (giá tham khảo hãng),240000,,VND/m²,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,ceiling_vinhtuong_std_tika,,vinhtuong.com (giá tham khảo hãng),210000,,VND/m²,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,fx_cny_vnd,,Vietcombank,3834.29,,VND/CNY,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,fx_eur_vnd,,Vietcombank,27790.6,,VND/EUR,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,fx_usd_vnd,,Vietcombank,25800,,VND/USD,VND,,2026-12-11T06:39:35+07:00
+2026-12-11,fx_cny_vnd,,Vietcombank,3841.86,,VND/CNY,VND,,2026-12-11T18:58:42+07:00
+2026-12-11,fx_eur_vnd,,Vietcombank,27762.91,,VND/EUR,VND,,2026-12-11T18:58:42+07:00
+2026-12-11,fx_usd_vnd,,Vietcombank,25870,,VND/USD,VND,,2026-12-11T18:58:42+07:00
 2026-12-11,mesh_fiberglass_eblock,TP.HCM,eblock.com.vn (niêm yết nhà máy),7000,,VND/m,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,mortar_aac_eblock_ebs301,TP.HCM,eblock.com.vn (niêm yết nhà máy),6600,,VND/kg,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,mortar_aac_mater_m75,Hà Nội,gachbetongnhe.com.vn (tổng kho HN),3000,,VND/kg,VND,,2026-12-11T06:39:35+07:00
@@ -1454,15 +1457,22 @@ date,item_id,region,source,price,price_high,unit,currency,change_pct,fetched_at
 2026-12-11,rmc_hn_chem_m350,Hà Nội,betongtuoichem.com,1160000,1300000,VND/m³,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,rmc_hn_chem_m400,Hà Nội,betongtuoichem.com,1210000,1350000,VND/m³,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,sika_latex_th_25l,TP.HCM,hoachatxaydung.vn (đại lý Sika Chính Tiến),57600,,VND/lít,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,sjc_bar,,giavang.org (giá SJC),136500000,,VND/lượng,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,sjc_bar_webgia,,webgia.com,136500000,,VND/lượng,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,sjc_ring,,giavang.org (giá SJC),136300000,,VND/lượng,VND,,2026-12-11T06:39:35+07:00
+2026-12-11,sjc_bar,,giavang.org (giá SJC),135300000,,VND/lượng,VND,,2026-12-11T18:58:42+07:00
+2026-12-11,sjc_bar_webgia,,webgia.com,135300000,,VND/lượng,VND,,2026-12-11T18:58:42+07:00
+2026-12-11,sjc_ring,,giavang.org (giá SJC),135100000,,VND/lượng,VND,,2026-12-11T18:58:42+07:00
 2026-12-11,skimcoat_eblock_ebs302,TP.HCM,eblock.com.vn (niêm yết nhà máy),7400,,VND/kg,VND,,2026-12-11T06:39:35+07:00
 2026-12-11,skimcoat_mater_401,Hà Nội,gachbetongnhe.com.vn (tổng kho HN),6000,,VND/kg,VND,,2026-12-11T06:39:35+07:00
-2026-12-11,te_ironore_cny,,Trading Economics,640,,CNY/tấn,CNY,-0.31,2026-12-11T07:02:02+07:00
+2026-12-11,te_aluminium,,Trading Economics,2764,,USD/tấn,USD,0.07,2026-12-11T18:58:42+07:00
+2026-12-11,te_copper,,Trading Economics,5.47,,USD/lb,USD,-0.06,2026-12-11T18:58:42+07:00
+2026-12-11,te_hrc,,Trading Economics,1470,,USD/short ton,USD,-0.2,2026-12-11T18:58:42+07:00
+2026-12-11,te_ironore_cny,,Trading Economics,633.5,,CNY/tấn,CNY,-1.32,2026-12-11T18:58:42+07:00
+2026-12-11,te_lead,,Trading Economics,1889.5,,USD/tấn,USD,-1.17,2026-12-11T18:58:42+07:00
+2026-12-11,te_nickel,,Trading Economics,15197,,USD/tấn,USD,-0.67,2026-12-11T18:58:42+07:00
 2026-12-11,te_polyethylene,,Trading Economics,8674,,CNY/tấn,CNY,,2026-12-11T07:19:46+07:00
 2026-12-11,te_polypropylene,,Trading Economics,9268,,CNY/tấn,CNY,,2026-12-11T07:19:46+07:00
-2026-12-11,te_pvc,,Trading Economics,4986,,CNY/tấn,CNY,,2026-12-11T07:19:46+07:00
+2026-12-11,te_pvc,,Trading Economics,4978,,CNY/tấn,CNY,,2026-12-11T18:58:42+07:00
+2026-12-11,te_rebar_shfe,,Trading Economics,2946,,CNY/tấn,CNY,-0.74,2026-12-11T18:58:42+07:00
+2026-12-11,te_zinc,,Trading Economics,3468.75,,USD/tấn,USD,0.35,2026-12-11T18:58:42+07:00
 2026-12-11,vnsteel_hoa_phat_mien_bac_cb240_d6_cuon,Miền Bắc,steelonline.vn,14920,,VND/kg,VND,,2026-12-11T07:19:46+07:00
 2026-12-11,vnsteel_hoa_phat_mien_bac_cb300_d10,Miền Bắc,steelonline.vn,14210,,VND/kg,VND,,2026-12-11T07:19:46+07:00
 2026-12-11,vnsteel_hoa_phat_mien_bac_cb400_d16,Miền Bắc,steelonline.vn,14410,,VND/kg,VND,,2026-12-11T07:19:46+07:00
@@ -1520,3 +1530,8 @@ date,item_id,region,source,price,price_high,unit,currency,change_pct,fetched_at
 2026-12-11,vnsteel_viet_y_mien_bac_cb300_d10,Miền Bắc,steelonline.vn,13940,,VND/kg,VND,,2026-12-11T07:19:46+07:00
 2026-12-11,vnsteel_viet_y_mien_bac_cb400_d16,Miền Bắc,steelonline.vn,14240,,VND/kg,VND,,2026-12-11T07:19:46+07:00
 2026-12-11,vnsteel_viet_y_mien_bac_cb500_d16,Miền Bắc,steelonline.vn,14240,,VND/kg,VND,,2026-12-11T07:19:46+07:00
+2026-12-11,yf_aluminium,,Yahoo Finance (ALI=F),2784,,USD/tấn,USD,-3.1904720507693662,2026-12-11T18:58:42+07:00
+2026-12-11,yf_copper,,Yahoo Finance (HG=F),5.551499843597412,,USD/lb,USD,1.3972591835136772,2026-12-11T18:58:42+07:00
+2026-12-11,yf_gold,,Yahoo Finance (GC=F),3762.199951171875,,USD/oz,USD,0.4378210830789264,2026-12-11T18:58:42+07:00
+2026-12-11,yf_hrc,,Yahoo Finance (HRC=F),1470,,USD/short ton,USD,3.667136812411842,2026-12-11T18:58:42+07:00
+2026-12-11,yf_silver,,Yahoo Finance (SI=F),44.45500183105469,,USD/oz,USD,1.2573217198365017,2026-12-11T18:58:42+07:00
