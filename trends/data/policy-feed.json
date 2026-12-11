@@ -1,6 +1,6 @@
 {
 "schema_version": 1,
-"updated": "2026-12-11T07:06+07:00",
+"updated": "2026-12-11T07:25+07:00",
 "window_days": 30,
 "topics": {
 "dat-dai": "Đất đai",
@@ -228,13 +228,15 @@
 "Google News: Luật Nhà ở chung cư nghị định when:14d": 13,
 "Google News: thời hạn sở hữu chung cư when:30d": 27,
 "Google News: Luật Kinh doanh bất động sản nghị định when:14d": 19,
-"Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 8,
-"Google News: giấy phép xây dựng quy định mới when:14d": 17,
+"Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 10,
+"Google News: giấy phép xây dựng quy định mới when:14d": 16,
+"Google News: phòng cháy chữa cháy chung cư quy định when:14d": 8,
 "Google News: Luật Địa chất và Khoáng sản nghị định when:14d": 11,
 "Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d": 5,
 "Google News: mỏ đá mỏ đất san lấp cấp phép when:14d": 3,
 "Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 12,
 "Google News: dự thảo nghị định bất động sản lấy ý kiến when:14d": 6,
+"Google News: Masterise Homes when:30d": 0,
 "Google News: thành lập thành phố trực thuộc trung ương nghị quyết Quốc hội when:30d": 0,
 "Google News: sáp nhập đổi tên tỉnh thành phố đơn vị hành chính when:30d": 0,
 "Google News: sắp xếp đơn vị hành chính cấp xã thành lập phường when:30d": 1,
@@ -245,11 +247,11 @@
 "Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d": 12,
 "Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 7,
 "Google News: giải ngân vốn đầu tư công Thủ tướng công điện nghị định when:30d": 1,
-"Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 17,
+"Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 18,
 "Google News: lựa chọn nhà đầu tư PPP đấu thầu qua mạng when:30d": 0,
 "Google News: dự án PPP cao tốc đường sắt cơ chế chính sách mới when:30d": 2,
-"Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d": 21,
-"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 83,
+"Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d": 20,
+"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 82,
 "Google News: site:moc.gov.vn when:30d": 15,
 "Google News: site:xaydung.gov.vn when:30d": 0,
 "Google News: site:cafeland.vn chính sách when:14d": 7,
@@ -261,10 +263,7 @@
 "Báo Chính phủ – Kinh tế (lọc BT/PPP/ĐTC)": 0,
 "Chinhphu.vn – Đầu tư & kinh doanh (lọc BT/PPP/ĐTC)": 0
 },
-"errors": [
-"Google News: phòng cháy chữa cháy chung cư quy định when:14d: HTTPError",
-"Google News: Masterise Homes when:30d: HTTPError"
-],
+"errors": [],
 "count": 400,
 "items": [
 {
@@ -1391,7 +1390,13 @@
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
+"cluster_label": "Chung cư & nhà ở thương mại",
+"also": [
+{
+"source": "Tạp chí Doanh nghiệp và Hội nhập",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdEp3cGJwVm5ObTFJc0ZYRDJzbnl5aDZVVUprckc4cGllbWpHMDYzeUxfaUc1TGhYUUkyNThjVHdwRmllTVpGQWJRdHhmenpGSlh6U2NDMEk0RDI3SXBjV1FkbTMyNmVjbHZVZ05yMHJWOWM5OEhPaUJYSGoxbzBUT1FkYTBLVnBTSGtKb1A4Y2dlMFJ2Qzl2ei1lLTF5SEZ1SWRCMm9yZVQ4Q3M?oc=5"
+}
+]
 },
 {
 "id": "1e4585ba914d",
@@ -3755,6 +3760,9 @@
 "dyn": 0,
 "rec": 19
 },
+"theme": "dat-dai:2",
+"cluster": "theme:dat-dai:2",
+"cluster_label": "Giá đất & tiền sử dụng đất",
 "also": [
 {
 "source": "Thư Viện Pháp Luật",
@@ -3766,16 +3774,13 @@
 },
 {
 "source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQmxJWl80NUxwdFBWRi05alhIdnB0dTdUVVo3UC16NXhRU20ybXd3VGVSVzl5NGZOVlNld0MzM1AtRnVVemxPU2RORE5lNDVRMVlGaHRXXzJHdEREM2ZLMHp1QUxaLTdWcFUwNmxCM2ZOUnlLOWNQYXNCUmp1SHFYVnJIR0RKTXBFZjNUMzJLT1NaMnZmX1AyZ2FfRkJkaU90UkhGemhZeTY4LVJLaHZtbmE1eTVacWlNQmRIbjllTmh1ckktcm5YMXZjeXc5REZxMU9qQl9RdkpXTVVFcGI0WWxB?oc=5"
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFl2SG1TTlc3REVjWmRSQzlEb1hXYllWNEtLWDZvLUFGWm1qQWZETUVQSHBPRkhsQUk4YXJsVTBHTW1LcGVKQXRMUTFWdzVjbUllbUhSaWp1OFdtcnFHVkpldWtxV0tjOUhxNDlGdFZQZFhjcGtHelBHZlhTT0J6a3FtVTk3LUk3UV9CNWE2ZV90X0hNb1AzY2Q1SkxubW5QdzEzcU5nSUFnZHA0NWY4aXQtcXk5SUxTWFJQMTN3RjZENmtBb2RuUTgzYldhQktESUZzS2E0V19rd0ljMk5B?oc=5"
 },
 {
 "source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFl2SG1TTlc3REVjWmRSQzlEb1hXYllWNEtLWDZvLUFGWm1qQWZETUVQSHBPRkhsQUk4YXJsVTBHTW1LcGVKQXRMUTFWdzVjbUllbUhSaWp1OFdtcnFHVkpldWtxV0tjOUhxNDlGdFZQZFhjcGtHelBHZlhTT0J6a3FtVTk3LUk3UV9CNWE2ZV90X0hNb1AzY2Q1SkxubW5QdzEzcU5nSUFnZHA0NWY4aXQtcXk5SUxTWFJQMTN3RjZENmtBb2RuUTgzYldhQktESUZzS2E0V19rd0ljMk5B?oc=5"
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNajJXZXVEOWUzaUo3a0poOFg0MEJ0SlF5UFE3XzlYdlFZT0ZHOW9JV3RsbEsxWTJ4WnhGNDFlYzR2M3BsOXNNQTVEdG96QmRjUDBic096c29LdE9rTlhQRUlCTy1wdzY0ZVdJa1J5U0Q2R3ItNjZhcm1iTHh5MzdkOVRVaHlHZzFFSEdhSDd3d2NvQXJENWJzRjZiRVhUaGZmVHNIY2kwLXVzWE5qaTZYZGRtSFQtUTU0dVhqeC10Y1B2eFlmTmJJNXBBMjItYmF4clV6SHF6NXpyYWhDM0RV?oc=5"
 }
-],
-"theme": "dat-dai:2",
-"cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất"
+]
 },
 {
 "id": "9dbf642d8e62",
@@ -5997,7 +6002,13 @@
 },
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất"
+"cluster_label": "Giá đất & tiền sử dụng đất",
+"also": [
+{
+"source": "Gia đình & Xã hội",
+"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1ZMTFZoeGZTUUpPTVRCcnFQSUM5dS0ydUFPUUtKaVhRVWU5Ui1uR19oR0Y2aDlrMEVFQ19pb2ppdGNsS2lBQ3pxRFVZX0Q5VzhscHhXU2RGaUVCSnpmZ1ZwY2hsTWlxb293SUo4Q2VvT2dhSjBrbXRpem9qMWw2NkhpaXJ4MENaUHRVaFNjd0o2VTNjTHcybUcwSWtuNGRCRUZWQTRuTmU3RVpDdkJ3TmhNbw?oc=5"
+}
+]
 },
 {
 "id": "e1a595100647",
@@ -6046,8 +6057,8 @@
 "impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
 "also": [
 {
-"source": "Báo Tiền Phong",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX1NQd09OMHFESzBWMUhXS2lmdnJ6STdOQUhaRXZpSE5YcGxrdjc4cU9mdFR4REVpckNNTFg2MDJXZ3prZkVjRlVock1wMFNfWnB2dkZSckd4Ty1pcXNwdG93c2ZpVlFKRVZoNk9mUF9iODdjWmVCOVBROXNoN3dUSXBNTThtWDBYUk9KNnlNLTFYNFNtNEh6cVZtNVExOUJEWWcyQw?oc=5"
+"source": "Vietstock",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPallfN1JOaWt3c01HMUNpd3BrNFA0Z1NfRDVKRDVMYzgxUWNQd2swaEt5S0NfOVZqZ0diQnpNZ3RXNnVKNGtsYV9FaUhmZlZYVmxfdjBSX2ZYR0Q1RFZsZGJUR3Bkd2lYU0tSdkd6NUlsb1VzUWV0Y0FNNU9iaEZZMkJOOTM3Ynl3VU1Ra25NYmJhdmxTZ0hmQVY1UExya0lwWHdFWi14Qm40NlJESzdR?oc=5"
 },
 {
 "source": "Baodautu.vn",
