@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-12T06:44+07:00",
+ "built": "2026-12-12T19:21+07:00",
  "today": "2026-12-12",
  "news_since": "2026-12-11",
  "thresholds": {
@@ -23,15 +23,30 @@
  },
  "top": [
   "mep",
-  "tt",
-  "xd"
+  "xd",
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": -2.27,
+     "date": "2026-12-11",
+     "prev_date": "2026-12-10",
+     "price": 1418.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Giá thép hôm nay 11/12: Áp lực nguồn cung gia tăng, thị trường quặng sắt đối mặt năm khó khăn",
@@ -41,23 +56,23 @@
      "source": "Thuonghieucongluan.com.vn"
     },
     {
-     "title": "Giá thép hôm nay 11/12: Quặng sắt trái chiều, ING dự báo dư cung gần gấp đôi năm 2027",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON09IRjc5emNMOC1jaElHTHlNRXFxVThISzFheDBhbTFyR3hUamJSZzcySVhhdHpkN1JiZmFQYVZpN2VvR2loUWx0TDVyZVZncjItZGRtZHVLd1RoQzlnWnd5WUxXaG5LbG9vZ0JHNGtqTEttM3JmVHJ2ZmFoMDVFbktVNk1LX0Jydm1COGJRU29GdDVHMkdYa2dwNV9zU0V4dW9MMnc5VXJiTHpYenhYaUJOVFJFcGxmQWxSVkQtVnZzSXM?oc=5",
-     "date": "2026-12-11",
-     "score": 9.7,
-     "source": "VietnamBiz"
+     "title": "Giá thép hôm nay 12/12/2026: Thép thanh và quặng sắt đồng loạt giảm",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaENvY3NwOE1YQlFHUVh1QXlUUW5mYkZUOU1Pd1RsQkN2TTdvbFZ5ZG1HN0JqU3NEbVY3S0EtVXZlV3hGVTFYblQyNzBrOHNrejEwRDZ0OUJfR3BiZjRGM0pHWGtkV1QtOU1GT0ROZi1nWHlGNjdPSC00SXNfR2FsZDdZOFRhMWdOdWo5WDNReVJmNml6N1RhSFpNSHdIRDZCMkpOMmlrb1oxdw?oc=5",
+     "date": "2026-12-12",
+     "score": 10.0,
+     "source": "Tạp chí Doanh nghiệp và Hội nhập"
     },
     {
-     "title": "Giá thép hôm nay 11/12/2026: Thép giảm, quặng sắt trái chiều",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaFdoOU01SThsSl8za3dQcnYtZmwydDlWQ3RXbEJiRWNwYzJqN1QtWlZGU2ptTWd6b3UySUxtRFpBOFNQTDFhRjBBNlFiNjJ3OV9nam9Dekg0SUt4SU1DV0loQ1lWaERKQWxhTWRhSWRzVVdYaFZYdnJPSlRzQUF2YmUwRUpBZ09TTlNDMjN3YlROdU1wWGhZQnBDZVBiZzQ?oc=5",
-     "date": "2026-12-11",
-     "score": 7.7,
-     "source": "Tạp chí Doanh nghiệp và Hội nhập"
+     "title": "Giá thép hôm nay 12/12: Quặng sắt chạm đáy hơn 4 năm",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnhaZ050VmNwTXVidUppaTZHX2lfVjRicTB4dnpJX2ZnWFRPeFFzLTl3Y0FXa0taS21WQ205WEhST3hNcmIyMmdmSXI3NmVYQXJ1N2h6b1JSQ3drTGUyQnZKTW53NFdjekY1cnd6YXN0SmtZZzJfNDFiU2dNaHUySFNmMGpfMFdoWGhUU05JNGVKVWRrMjJXWFNR?oc=5",
+     "date": "2026-12-12",
+     "score": 10.0,
+     "source": "VietnamBiz"
     }
    ],
-   "n_news": 3,
-   "n_moves": 0,
-   "rank": 0.9,
+   "n_news": 6,
+   "n_moves": 1,
+   "rank": 2.93,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -66,26 +81,40 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "lme_aluminium",
-     "name": "Nhôm LME",
+     "id": "yf_aluminium",
+     "name": "Nhôm (COMEX Aluminum)",
      "region": "",
-     "d1": 3.36,
-     "date": "2026-12-10",
-     "prev_date": "2026-12-09",
-     "price": 3080.0,
+     "d1": 4.09,
+     "date": "2026-12-11",
+     "prev_date": "2026-12-10",
+     "price": 2901.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=lme_aluminium"
+     "url": "mat-hang.html?id=yf_aluminium"
+    },
+    {
+     "id": "lme_copper",
+     "name": "Đồng LME",
+     "region": "",
+     "d1": -2.14,
+     "date": "2026-12-11",
+     "prev_date": "2026-12-10",
+     "price": 12007.0,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=lme_copper"
     }
    ],
    "news": [
     {
-     "title": "[SMM Flash News] LME Aluminium Ingot Stocks Down 575 Tonnes on Dec 10",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbXNiYXFiZXdpaDlPQWFvRS1SUGZVSGgyN0liTkNpREh3TXFUbGpuaDdCYXItMlVWcDhESV9xVFBYVHcybzlCVnBvUWpqRjVFSVJVV2lvZWZCQ0toWEU5ajUwemEwUUFLdHdndlVOc293MVBwekNBbloxRk1ZYzduMmQwZ3N4Sm9MMklUbnZLMWxHb1FXUnpzaG9fQ2lBUndCTmQ0eVdsNzV4QUJRMG95UHVlVWFDb3NJZFJfcVdrcnpsczZHMFlrZTd3LWFibl90dWFOVzZ6UzNpQQ?oc=5",
-     "date": "2026-12-11",
-     "score": 8.7,
+     "title": "Metals broadly fell, with SHFE aluminum, SHFE copper, lead, LME tin, and cast aluminum leading the declines, while crude oil and SHFE silver posted heavy weekly losses [Overnight Market]",
+     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQaUlldW1BemFMNFpQWmVyRGM3aW5HaUp6V0pZU2xxS0ZwV3c0NnMzSm5zTkVzNjB3RUtyQVVadGRUekNDLVRpOHU1UUEwYWhKOVhZZzdneFBuaVhETUpfcUJiQUR6bk9rdHJaMHIyYWVoQTBtR2NPc0FYX0MxYUt0dFdwX0ZHSndPd1prY1c3Zy1rMmNYbVphcU53UEw2V1l2em9VNWJvblRVTnNIZWtEckNlZWx2dmV4R0ZmUjVRV2R4eVpKWlFPaDlyNndHY215djRzZ2VZQmxyYmhpYzdfWnZiQ0paMmRCOGROSU9URzNmUzNBUXVkMVNGQ2VLT1N1cklGcjNvWTBtbjZySnd2WlQxd3FiYWZOVnc1Unc5amVXejlUTjZiYTZCb3YyX3NNMy1mZ1M3aDBsQ1JuM09NZThaZzg0TU9yb2pMaDVlWUx6QmR2VGFLWkdvYUlmbTlMNFRTOUFXUE9ZUWhqbnc?oc=5",
+     "date": "2026-12-12",
+     "score": 9.0,
      "source": "Shanghai Metals Market"
     },
     {
@@ -96,16 +125,16 @@
      "source": "AL Circle"
     },
     {
-     "title": "Dollar surges over 1%, gold and silver plunge, metals mostly fall, LME copper, LME zinc, SHFE aluminum, LME tin lead declines [Overnight market]",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOXJmb3NBS2ZmaVRUVFR6V3plUTdHWkdwR2JQNXc3R09lTmJlTTl5LXR3U1ktWGtmQkw1X0JGNEg3WloyMUVRRlM5U0pIZVhVMzdKNEh3b1UwamhnX1N1RWF3QlpFdjFNdTZRTGpXa2xkTU9WTmdXb0tRWUlkcWRVMFU5VDhYVXlfNkMxRHZpQ0YwTWtzUjFLLUVfT1h1R0tHdXBIbVRhLTZza2ZFX3pDRjc1bHc1UDRUWGhQU3NXNGUzQm1BU3hvcjBzT2xncTRRdTUzZG5CZUNDY05WTDlMNEtqVXBQN2ZBVV9LelJrVVpYdzU1MEQyU1JYNjVPVlBVeUhMWUFRYlVhY0J5aGtNOWJrcnc0S0FiM2NUX0NkTVl2b2dFclZTOU5xcmVkUENEVTJkSQ?oc=5",
+     "title": "[SMM Flash News] LME Aluminium Ingot Stocks Down 575 Tonnes on Dec 10",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbXNiYXFiZXdpaDlPQWFvRS1SUGZVSGgyN0liTkNpREh3TXFUbGpuaDdCYXItMlVWcDhESV9xVFBYVHcybzlCVnBvUWpqRjVFSVJVV2lvZWZCQ0toWEU5ajUwemEwUUFLdHdndlVOc293MVBwekNBbloxRk1ZYzduMmQwZ3N4Sm9MMklUbnZLMWxHb1FXUnpzaG9fQ2lBUndCTmQ0eVdsNzV4QUJRMG95UHVlVWFDb3NJZFJfcVdrcnpsczZHMFlrZTd3LWFibl90dWFOVzZ6UzNpQQ?oc=5",
      "date": "2026-12-11",
      "score": 8.7,
      "source": "Shanghai Metals Market"
     }
    ],
-   "n_news": 5,
-   "n_moves": 1,
-   "rank": 3.18,
+   "n_news": 6,
+   "n_moves": 2,
+   "rank": 4.92,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -168,37 +197,36 @@
    "news": [
     {
      "title": "4 tòa tháp Palm River đạt chứng nhận công trình xanh EDGE",
-     "url": "https://vnexpress.net/4-toa-thap-palm-river-dat-chung-nhan-cong-trinh-xanh-edge-5155158.html",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUtZeEJWLXg2QWkwN3pVaXRDVE5Ldkwxb0FzQU5qTzRaazdlRV9MOUFuXzgtNmxiMUhKR1BNS1NMVklDY1NkUDZaN1Zxbk1nQ3ZBM0lSQlRraUs3eGhEbU5SOTJPSTlyNWJ5SFRNaGdFVWplWmhtUGNGaE96cVFwVFF4eUVSZ18wWGJFQm1DUDJ1NDJfeWZN?oc=5",
      "date": "2026-12-11",
-     "score": 10.7,
-     "source": "VnExpress Bất động sản"
+     "score": 6.7,
+     "source": "VnExpress"
+    },
+    {
+     "title": "Từ những công trình xanh đến hệ sinh thái đô thị xanh",
+     "url": "https://cafef.vn/tu-nhung-cong-trinh-xanh-den-he-sinh-thai-do-thi-xanh-188261212141616749.chn",
+     "date": "2026-12-11",
+     "score": 4.7,
+     "source": "CafeF Bất động sản"
+    },
+    {
+     "title": "Vietnam’s pilot carbon exchange is yet to soar",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFVrS3VkUkM3OHAzNFhoWTdhZTF5QzNWcTZaai1ad0dVcUtXeEZlTjQxWHR6aVpkd09MSkViU3pJc2N1TlkzTkFGUVZNR3JLb19YRXpMa0xBX3lqYVpHY2d6a3pYS1Q2NWRmWmhzaXI2MFp0SWMzUGJlM3BOa3gyaG1TZWNZNDFUU3B3?oc=5",
+     "date": "2026-12-12",
+     "score": 4.0,
+     "source": "East Asia Forum"
     }
    ],
-   "n_news": 1,
+   "n_news": 3,
    "n_moves": 0,
-   "rank": 0.3,
+   "rank": 0.9,
    "link": "danh-muc.html?c=esg"
   },
   {
    "id": "tt",
    "name": "Vĩ mô & thương mại",
    "icon": "🌏",
-   "prices": [
-    {
-     "id": "yf_silver",
-     "name": "Bạc (COMEX Silver)",
-     "region": "",
-     "d1": 2.25,
-     "date": "2026-12-11",
-     "prev_date": "2026-12-10",
-     "price": 43.8849983215332,
-     "unit": "USD/oz",
-     "kind": "gold",
-     "threshold": 2.0,
-     "tax": "tt.ty-gia",
-     "url": "mat-hang.html?id=yf_silver"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "VASEP đề xuất 7 nhóm giải pháp ứng phó nguy cơ Mỹ tăng thuế nhập khẩu",
@@ -223,8 +251,8 @@
     }
    ],
    "n_news": 4,
-   "n_moves": 1,
-   "rank": 2.33,
+   "n_moves": 0,
+   "rank": 1.2,
    "link": "danh-muc.html?c=tt"
   }
  ]
