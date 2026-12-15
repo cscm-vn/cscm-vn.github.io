@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-15T07:34+07:00",
+ "built": "2026-12-15T23:43+07:00",
  "today": "2026-12-15",
  "news_since": "2026-12-14",
  "thresholds": {
@@ -24,7 +24,7 @@
  "top": [
   "mep",
   "tt",
-  "esg"
+  "xd"
  ],
  "groups": [
   {
@@ -34,16 +34,30 @@
    "prices": [],
    "news": [
     {
+     "title": "Giá thép hôm nay 15/12: Quặng sắt lập đáy mới do nhu cầu yếu và nhà máy bảo trì lò cao",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeG4yU0lfQzBkWFNWSzllX2pndmxtZHNkN210RFJqQ0JxUjFwSjljSkhDdFBNMGdiSnNwTDNYUWlIQ2hpYjVLcVNZUnhBR3czOFNZbERSQ19oTzJRUE10cGhNcjN3cE51NnFRUUNJSU92R2J1X1VfMFAwQlM0OThBaFNWdlZhdnJVWGxBMzAyWV9HOVNYN0VVaXRPVkwwaGFEYU9sNkx3UDlUemFlZE9HVTU1aEU3VEpnWWtyVXEtbWdfaklueVZB?oc=5",
+     "date": "2026-12-15",
+     "score": 10.0,
+     "source": "VietnamBiz"
+    },
+    {
      "title": "Việt Nam huy động hàng nghìn người đưa 35.000 tấn sắt thép, xi măng xuyên rừng, vận chuyển 4.200 khối đá nặng 300 kg để xây tuyến cáp treo lên thẳng đỉnh núi cao 3.143 m, xác lập 2 kỷ lục thế giới",
      "url": "https://cafef.vn/viet-nam-huy-dong-hang-nghin-nguoi-dua-35000-tan-sat-thep-xi-mang-xuyen-rung-van-chuyen-4200-khoi-da-nang-300-kg-de-xay-tuyen-cap-treo-len-thang-dinh-nui-cao-3143-m-xac-lap-2-ky-luc-the-gioi-188261215000439764.chn",
      "date": "2026-12-15",
      "score": 10.0,
      "source": "CafeF Bất động sản"
+    },
+    {
+     "title": "Giá thép hôm nay 15/12/2026: Quặng sắt lập đáy mới vì nhu cầu yếu",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTDVqT2hoV0lTOTRaeG5uV215MDRrdi01bjU2anBnQW8yVXdndGVueTByWDlnYTNmeV9ETlhESXpVMFVNZ2V5anNRWEVFajYxa2hqWWhXR0p5M1lLNENXeHhfcy0yMy05S1NSWjB2NXIwZ3M5QVRBT3ZxOVU5RTl3Rjl2UmphWG1ZYVN2T1pVUmpTazZSc1FaUDU2RkZkZFZsck1qT3llVQ?oc=5",
+     "date": "2026-12-15",
+     "score": 8.0,
+     "source": "Tạp chí Doanh nghiệp và Hội nhập"
     }
    ],
-   "n_news": 1,
+   "n_news": 3,
    "n_moves": 0,
-   "rank": 0.3,
+   "rank": 0.9,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -52,27 +66,13 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "te_tin",
-     "name": "Thiếc (TE/LME)",
-     "region": "",
-     "d1": -3.86,
-     "date": "2026-12-11",
-     "prev_date": "2026-12-10",
-     "price": 40743.0,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_tin"
-    },
-    {
      "id": "lme_aluminium",
      "name": "Nhôm LME",
      "region": "",
-     "d1": -3.41,
-     "date": "2026-12-11",
-     "prev_date": "2026-12-10",
-     "price": 2975.0,
+     "d1": 3.23,
+     "date": "2026-12-14",
+     "prev_date": "2026-12-11",
+     "price": 3071.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
@@ -80,46 +80,60 @@
      "url": "mat-hang.html?id=lme_aluminium"
     },
     {
-     "id": "yf_copper",
-     "name": "Đồng (COMEX Copper HG)",
+     "id": "lme_copper",
+     "name": "Đồng LME",
      "region": "",
-     "d1": -2.46,
+     "d1": -2.59,
      "date": "2026-12-14",
-     "prev_date": "2026-12-13",
-     "price": 5.318999767303467,
-     "unit": "USD/lb",
+     "prev_date": "2026-12-11",
+     "price": 11696.0,
+     "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=yf_copper"
+     "url": "mat-hang.html?id=lme_copper"
+    },
+    {
+     "id": "lme_zinc",
+     "name": "Kẽm LME",
+     "region": "",
+     "d1": -2.1,
+     "date": "2026-12-14",
+     "prev_date": "2026-12-11",
+     "price": 3421.5,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=lme_zinc"
     }
    ],
    "news": [
     {
      "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
-     "date": "2026-12-14",
-     "score": 14.7,
+     "date": "2026-12-15",
+     "score": 15.0,
      "source": "ChemAnalyst"
     },
     {
-     "title": "Quảng cáo thang máy của Chicilon Media có thật sự đắt gấp 4 lần đối thủ?",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcE9PNjl5SlVsQXJxVDVMSE9YalB0eGRhdjFCWWJmV1hSdDRuQnFkdDNyS3NlbVg4d3lmVHdJQXJZZTc0T29rWlZEMlluWGduQWdFaWJNeklhdjF6S3dFYXZJVHk4cENxVkc3aWhIaENBWDB5Nk1hcWN1d1VMemNHdW1ub2lJNllWV1o1NzhtOXhicGc2Zl9Sd1g5YVkzS2lLdFdHZFF2ZXhpT0tFaHc?oc=5",
-     "date": "2026-12-14",
-     "score": 7.7,
-     "source": "VTV.vn"
+     "title": "The Commodities Feed: Oil And Copper Slide While Aluminium Squeeze Persists - TalkMarkets",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81WXFRenl0OGZhNzNybFV1b0ZjT3k3TFBZek9WYjVxSnJxR1FkNkRfOHd3Tk5aWnpWdWpr?oc=5",
+     "date": "2026-12-15",
+     "score": 9.0,
+     "source": "Howl.Link"
     },
     {
-     "title": "Focus Media Việt Nam đổi tên pháp nhân, mở rộng mạng lưới quảng cáo thang máy",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTG52b3ZSR3dfdm1HSGtzNTY2UHJxTmoxZHM2RmpnRi1ZOHJwSE9LYmxyS3FTblVSQkp5Y1JxNnNpN3E3WncxTENheDhkSGxnRV8yU3lybVQybUhWZGV4WkRBR0lDVWcxSk9SYTJWUnk5TV9mLWhxS0JBYWxLdHltMnNnU0ljU20zUV9saThWaVI4SFdJVV9mazJIQlVwY0lZeEdaNjM3dHhTaDBGQzhIbE00bUZjRVFKcDlsdDFoTEk4SExMbWt6TGV1T2FBYS1IdGhr?oc=5",
-     "date": "2026-12-14",
-     "score": 7.7,
-     "source": "VOV.VN"
+     "title": "Metals fell across nearly the board, with LME copper and tin, SHFE copper, and NYMEX silver dropping notably, while LME aluminum and zinc, along with SHFE lead, zinc, and tin, led the declines [Overnight Market].",
+     "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNS1lQcXRmdjlfTU5wZEF1N0Uzd3hpY3FzM1RtUjhKMTVUa0NJNU9kYWJlNEFhakNHdEpUZGttZVhtTldJeklOV3dqcWg2WkhpZUFRZjVxOTJUWlhiWGs2bXg1LWZQNEZ4UnFUd0lFdmwtMVF5NlRBZGpVR0FTc3IyM1RJb3dmY3FLVERCbUlBTmxkdDVrUC01aGN0NVp2aVpzalBBcmxOU2pGYzJYOWNKeHV0ZzNRYzZqUkZNblpCaEpER2ZHakFOclhDbVNCQlV6NTdCaFZ1YUtYRDY0eFRYZjBCQm01VWc2WjVnRXVsY0lraVBlRlFtdmpPcDFNZnZkemU3a2JDMk16cHJiQmJxeGpWWDltdmZMSzRjQ29yMm9OUlozMFRlTmpvVHYyNVU4anBnSnVxRmIweWtKc0Z2dFF1UFY5QzM3cDhLUHhiWGZONS1mREljRkQ3QW1uMG9HN0dVdG1sMmFMSjc3ODlRblRqbWRfamtTTXQ2Z3ZGM3p0Zi1HLU5VZWF1Q0g?oc=5",
+     "date": "2026-12-15",
+     "score": 9.0,
+     "source": "Shanghai Metals Market"
     }
    ],
-   "n_news": 6,
-   "n_moves": 4,
-   "rank": 6.67,
+   "n_news": 13,
+   "n_moves": 3,
+   "rank": 6.96,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -216,10 +230,10 @@
      "id": "yf_silver",
      "name": "Bạc (COMEX Silver)",
      "region": "",
-     "d1": -3.46,
-     "date": "2026-12-14",
-     "prev_date": "2026-12-13",
-     "price": 42.099998474121094,
+     "d1": 2.53,
+     "date": "2026-12-15",
+     "prev_date": "2026-12-14",
+     "price": 43.165000915527344,
      "unit": "USD/oz",
      "kind": "gold",
      "threshold": 2.0,
@@ -250,9 +264,9 @@
      "source": "VOV Giao Thông"
     }
    ],
-   "n_news": 9,
+   "n_news": 11,
    "n_moves": 1,
-   "rank": 4.43,
+   "rank": 4.26,
    "link": "danh-muc.html?c=tt"
   }
  ]
