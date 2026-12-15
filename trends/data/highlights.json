@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-15T05:18+07:00",
+ "built": "2026-12-15T07:34+07:00",
  "today": "2026-12-15",
  "news_since": "2026-12-14",
  "thresholds": {
@@ -24,29 +24,14 @@
  "top": [
   "mep",
   "tt",
-  "xd"
+  "esg"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [
-    {
-     "id": "te_ironore_cny",
-     "name": "Quặng sắt (DCE, CNY)",
-     "region": "",
-     "d1": -2.29,
-     "date": "2026-12-14",
-     "prev_date": "2026-12-11",
-     "price": 619.0,
-     "unit": "CNY/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "xd.thep-ket-cau",
-     "url": "mat-hang.html?id=te_ironore_cny"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Việt Nam huy động hàng nghìn người đưa 35.000 tấn sắt thép, xi măng xuyên rừng, vận chuyển 4.200 khối đá nặng 300 kg để xây tuyến cáp treo lên thẳng đỉnh núi cao 3.143 m, xác lập 2 kỷ lục thế giới",
@@ -57,8 +42,8 @@
     }
    ],
    "n_news": 1,
-   "n_moves": 1,
-   "rank": 1.45,
+   "n_moves": 0,
+   "rank": 0.3,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -67,32 +52,18 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "te_polyethylene",
-     "name": "Polyethylene (PE, DCE LLDPE)",
+     "id": "te_tin",
+     "name": "Thiếc (TE/LME)",
      "region": "",
-     "d1": -3.85,
-     "date": "2026-12-14",
-     "prev_date": "2026-12-11",
-     "price": 8388.0,
-     "unit": "CNY/tấn",
+     "d1": -3.86,
+     "date": "2026-12-11",
+     "prev_date": "2026-12-10",
+     "price": 40743.0,
+     "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
-     "tax": "mep.ong-nuoc",
-     "url": "mat-hang.html?id=te_polyethylene"
-    },
-    {
-     "id": "te_polypropylene",
-     "name": "Polypropylene (PP, DCE)",
-     "region": "",
-     "d1": -3.5,
-     "date": "2026-12-14",
-     "prev_date": "2026-12-11",
-     "price": 9040.0,
-     "unit": "CNY/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.ong-nuoc",
-     "url": "mat-hang.html?id=te_polypropylene"
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_tin"
     },
     {
      "id": "lme_aluminium",
@@ -107,6 +78,20 @@
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
      "url": "mat-hang.html?id=lme_aluminium"
+    },
+    {
+     "id": "yf_copper",
+     "name": "Đồng (COMEX Copper HG)",
+     "region": "",
+     "d1": -2.46,
+     "date": "2026-12-14",
+     "prev_date": "2026-12-13",
+     "price": 5.318999767303467,
+     "unit": "USD/lb",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=yf_copper"
     }
    ],
    "news": [
@@ -132,9 +117,9 @@
      "source": "VOV.VN"
     }
    ],
-   "n_news": 5,
-   "n_moves": 5,
-   "rank": 6.88,
+   "n_news": 6,
+   "n_moves": 4,
+   "rank": 6.67,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -196,6 +181,13 @@
    "prices": [],
    "news": [
     {
+     "title": "Sớm xây “thư viện” vật liệu xanh để giảm phát thải carbon",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcm9xN2lOSW5UYzJlalNRYnlRQ0VvdktRUmRsZnhHM25sY2VnQ25QRjFzQkJsOGxmX2FTeERQUmc2Q3pCRFJHWkU4UkM0d24tYUIxNVdfeWU1VFNKN21YT3JBcUI3M0lnN1VLNFRNUnZaVkFxUE8xS0tDSHc5REN1U2pvUzM?oc=5",
+     "date": "2026-12-14",
+     "score": 6.7,
+     "source": "Vietnam.vn"
+    },
+    {
      "title": "TT GENESIS đạt chứng nhận EDGE: Khẳng định giá trị bền vững bằng chuẩn xanh quốc tế",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWJTa0tqdjc4MjJmZ2hqQ2dQLWRKUkI4VzhfY1AzXzV6aDJ0M1VudjU0U0pCSVFPN3BJUXctQWdMeTRlaFZOaG5kdXZUZi1aR1ByXzhlNlNwSHk3TFN2QTh0TE40U1NoLXN4em1HLXFQTm1zREJIdnd3Nkp2Q0h6TU54NUhjcjFHOVF5RjdzWGxCMVYxTWg0bm1vdFp4Q19YVW9fMnczMEh3RTFmMmJXRlFVLUQ0WllTUl9tdlZhclNfRkE5SEhN?oc=5",
      "date": "2026-12-14",
@@ -210,9 +202,9 @@
      "source": "CafeF Bất động sản"
     }
    ],
-   "n_news": 2,
+   "n_news": 3,
    "n_moves": 0,
-   "rank": 0.6,
+   "rank": 0.9,
    "link": "danh-muc.html?c=esg"
   },
   {
@@ -224,10 +216,10 @@
      "id": "yf_silver",
      "name": "Bạc (COMEX Silver)",
      "region": "",
-     "d1": -3.62,
+     "d1": -3.46,
      "date": "2026-12-14",
      "prev_date": "2026-12-13",
-     "price": 42.029998779296875,
+     "price": 42.099998474121094,
      "unit": "USD/oz",
      "kind": "gold",
      "threshold": 2.0,
@@ -237,30 +229,30 @@
    ],
    "news": [
     {
+     "title": "Vinhomes nâng tổng vốn đầu tư Hạ Long Xanh lên 528.480 tỷ đồng (+12.967 tỷ so với kế hoạch 6/2026) và chuẩn bị phát hành 9.000 tỷ đồng trái phiếu có tài sản bảo đảm",
+     "url": "thi-truong.html#715062296450",
+     "date": "2026-12-14",
+     "score": 13,
+     "source": "CafeF – Vinhomes bất ngờ tăng giá mạnh (14/12/2026)"
+    },
+    {
+     "title": "Masterise Homes bàn giao Masteri Rivera Danang (Đà Nẵng); nhóm có 36 dự án và kỳ vọng bàn giao khoảng 18.000 căn trong 2027",
+     "url": "thi-truong.html#c499cf1f4216",
+     "date": "2026-12-14",
+     "score": 13,
+     "source": "Tiền Phong – Masterise Group tiếp nối năng lực thực thi với dấu ấn mới tại miền Trung (14/12/2026)"
+    },
+    {
      "title": "“Khát” nhân công, “khan” vật liệu, nhà thầu xây dựng nhỏ lao đao",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFMtcm1sazJ0M2dWMUF3ZzJRZlByV3R1cXhZekNZVTJpSngtZ25ac1JqOG5fYlI5bjY5NWNNOXdvRVI4aDR3VkZrdnY3VUFaY2d1SGRWbEdWS2NzcExodjhPTFRraEw3Q25JYTJvUXpHblV3VlhDa2h3Tkx3MzV5Q2Y0UXZZa0ZoWEsyUk4xcGlvU3lSZUx3TnNnVkY1a2FFSXdTTE5IQQ?oc=5",
      "date": "2026-12-14",
      "score": 10.7,
      "source": "VOV Giao Thông"
-    },
-    {
-     "title": "Giá thép hôm nay 14/12: Trung Quốc siết kiểm soát xuất khẩu thép từ đầu năm 2027",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUp3V3R2cHd4eTZPWlFNX3djQVVwX2ZxTjUwYmt2OFgxWTdoMXdjRDRPaC0yNkZ1bUZ3MTdPLWhqVGZqVUtGVnowXzNsRkVNWGVmRHJPZ0UzRHNlZ1Zac1N2eWUyV0ZtMmJLMHdkUVlCQzF6VEpFU3JoR1RxQWt5M1VOWW5ZSjhUMGRvaGNVY2RVSUh6X1h5d1RsSWw1T3gtYndTTm5ZLTFRN29oRFpzTnBRRk9DbEZSWmF5X2pYOA?oc=5",
-     "date": "2026-12-14",
-     "score": 9.7,
-     "source": "VietnamBiz"
-    },
-    {
-     "title": "Giá thép hôm nay 14/12/2026: Giảm nhẹ đầu tuần, Trung Quốc siết xuất khẩu",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYm5PN1JUbi1RcEFHLWZGWGRkdkwxNUpNdzBHaHdFMmw3RDZmVlpYdHFodjFNYXd5c1FWelRSTlJ3YmE1ZkJ5TktiRFBQRmh0SzNPNTNxNTJITTlrd3lsV216UEhPYVVCMFdUYUFBMjJkQmRiYzU3eFlqZTVncmxuS1VlV05WWC1kdnFyYVR3ZDg0TG5NbzZ4T0N1OEhlWmx4SklnT0NuSERSSk5uaVBvNw?oc=5",
-     "date": "2026-12-14",
-     "score": 7.7,
-     "source": "Tạp chí Doanh nghiệp và Hội nhập"
     }
    ],
-   "n_news": 7,
+   "n_news": 9,
    "n_moves": 1,
-   "rank": 3.91,
+   "rank": 4.43,
    "link": "danh-muc.html?c=tt"
   }
  ]
