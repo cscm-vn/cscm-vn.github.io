@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-17T10:14+07:00",
+ "built": "2026-12-17T14:31+07:00",
  "today": "2026-12-17",
  "news_since": "2026-12-16",
  "thresholds": {
@@ -23,30 +23,15 @@
  },
  "top": [
   "mep",
-  "xd",
-  "tt"
+  "tt",
+  "xd"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [
-    {
-     "id": "yf_hrc",
-     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
-     "region": "",
-     "d1": 2.33,
-     "date": "2026-12-16",
-     "prev_date": "2026-12-15",
-     "price": 1452.0,
-     "unit": "USD/short ton",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "xd.thep-ket-cau",
-     "url": "mat-hang.html?id=yf_hrc"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Giá thép hôm nay 17/12/2026: Quặng sắt tăng nhẹ, nguồn cung đè nặng",
@@ -63,16 +48,16 @@
      "source": "VietnamBiz"
     },
     {
-     "title": "Giá thép hôm nay 16/12: Giá thép thanh ổn định",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEJDQU1YWVBXS1VQOV91b0dnNlZ2RGJUa20yOGRUSEtGNlBXakRHdmRJWW9hQnhvbGc3R3NzLTlSOTdMVEo5NTZOa0l1b2poVnVLd0lNV3J4dVZHUGVEZG9TMlRSWHF4ODRyMXJsT2dfM2pSTWdFS2xwbTh4ekpsNEpLTzFzcWt1QlFLMERTZ2hhY1pSR1Nj?oc=5",
-     "date": "2026-12-16",
-     "score": 7.7,
+     "title": "Giá thép hôm nay 17/12: Quặng sắt tăng trở lại nhờ lực cầu bắt đáy",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlREbzNUWHNiV3lVNjZCS1dnTnV6ZUJoTkloaHNlODNZeVBsNDg5TmpuOGdtSmhBOU8yQkVGMTZWS2VxeHg3UkpHa2N2SFBoN2doLTdGbWhMdEwzUTBMZEc4Vm9ROGw1N0JvRGUxQU9KSHgxbmtqN2wyVWtCMWczT0RpWUk0WlpJVzI5Nlp5N3RyZGNUR2RwN0NPUXlmZTBlLXR5REZfSmdxSmZycVdOMllB?oc=5",
+     "date": "2026-12-17",
+     "score": 8.0,
      "source": "Thuonghieucongluan.com.vn"
     }
    ],
-   "n_news": 3,
-   "n_moves": 1,
-   "rank": 2.06,
+   "n_news": 4,
+   "n_moves": 0,
+   "rank": 1.2,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -81,18 +66,46 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "lme_aluminium",
-     "name": "Nhôm LME",
+     "id": "yf_aluminium",
+     "name": "Nhôm (COMEX Aluminum)",
      "region": "",
-     "d1": 5.6,
+     "d1": 6.68,
      "date": "2026-12-16",
      "prev_date": "2026-12-15",
-     "price": 2925.0,
+     "price": 2899.5,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=lme_aluminium"
+     "url": "mat-hang.html?id=yf_aluminium"
+    },
+    {
+     "id": "te_zinc",
+     "name": "Kẽm (TE/LME)",
+     "region": "",
+     "d1": 3.01,
+     "date": "2026-12-17",
+     "prev_date": "2026-12-16",
+     "price": 3489.4,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_zinc"
+    },
+    {
+     "id": "te_copper",
+     "name": "Đồng (TE)",
+     "region": "",
+     "d1": 2.28,
+     "date": "2026-12-17",
+     "prev_date": "2026-12-16",
+     "price": 5.39,
+     "unit": "USD/lb",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_copper"
     }
    ],
    "news": [
@@ -111,16 +124,16 @@
      "source": "Fastmarkets"
     },
     {
-     "title": "Copper rises from one-year low",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vbmRkck55N2JUS3RfZmRTN0RNcThKLTZqWk1YR2FHaEg3eTFmNjVQdEdRbDFsLW44ODdSR2ZfTGx4RUVVYjRXRUlEZnlzZmJRX25scWNIMWUwNlRFeUlLQmszaDc0T1JqbVlZSjhjTjJwV2hCVl9OeXJR0gFWQVVfeXFMTlVMY2k2NlF1LUtfTUtZVHJRcVE5X2NxRDFFcGJ6RHBUSHRsYVhyQmg5ZjAzVWxDZjdSOWZrUjF4QlZaaDlBdG5KLUdjNzR3SzFUY3dzX0E?oc=5",
+     "title": "GELEX và CADIVI là những doanh nghiệp ESG tiên phong",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjBUY21nMnUxWWNvdmFEWmNueTJiV2pHWkJsbHRBakFtSTJ3VXNlTTFydW5hR1Fnb2FlQWRXVmI5NTBHMnd0RnUwUEFRaERGWGFzRkxycVlfdFhMRlZqdUxFV2JHbW01bldsQWk2SUhLOGZ5LVlwVVJKdkROa3llenJ6UFNDQ0tDOGdYb2NNWXZwaV9R?oc=5",
      "date": "2026-12-17",
      "score": 7.0,
-     "source": "Business Recorder"
+     "source": "Gelex Group"
     }
    ],
-   "n_news": 3,
-   "n_moves": 1,
-   "rank": 3.7,
+   "n_news": 5,
+   "n_moves": 3,
+   "rank": 7.48,
    "link": "danh-muc.html?c=mep"
   },
   {
