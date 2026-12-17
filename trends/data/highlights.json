@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-17T14:31+07:00",
+ "built": "2026-12-17T18:38+07:00",
  "today": "2026-12-17",
  "news_since": "2026-12-16",
  "thresholds": {
@@ -23,15 +23,30 @@
  },
  "top": [
   "mep",
-  "tt",
-  "xd"
+  "xd",
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": 2.61,
+     "date": "2026-12-17",
+     "prev_date": "2026-12-16",
+     "price": 1452.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Giá thép hôm nay 17/12/2026: Quặng sắt tăng nhẹ, nguồn cung đè nặng",
@@ -49,15 +64,15 @@
     },
     {
      "title": "Giá thép hôm nay 17/12: Quặng sắt tăng trở lại nhờ lực cầu bắt đáy",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlREbzNUWHNiV3lVNjZCS1dnTnV6ZUJoTkloaHNlODNZeVBsNDg5TmpuOGdtSmhBOU8yQkVGMTZWS2VxeHg3UkpHa2N2SFBoN2doLTdGbWhMdEwzUTBMZEc4Vm9ROGw1N0JvRGUxQU9KSHgxbmtqN2wyVWtCMWczT0RpWUk0WlpJVzI5Nlp5N3RyZGNUR2RwN0NPUXlmZTBlLXR5REZfSmdxSmZycVdOMllB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORllqV0N6dEpOZlp3ak1paENIUEU1NnZuZENCRGtvX2ZKT3BmM00xVy1KRVh1RHVROWpTZC1iTVVNVXM3ei1vaFZFRnlpbWwxQ0V0dVFYUTBnYzdiY1NyZVhHRXBpRlMwSjhWVXlCZU54NWpxcnhOQ2Naa1E1alNBbl9JWGk0dW9pRE01cXlMeDl4dDhzd3Bfck1lME5uUXJDUzNvdmtrQk5IOVVlOUFUT2EtRUhfVEY5czFsU1BB?oc=5",
      "date": "2026-12-17",
      "score": 8.0,
-     "source": "Thuonghieucongluan.com.vn"
+     "source": "Hangthat.vn"
     }
    ],
    "n_news": 4,
-   "n_moves": 0,
-   "rank": 1.2,
+   "n_moves": 1,
+   "rank": 2.5,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -66,27 +81,27 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "yf_aluminium",
-     "name": "Nhôm (COMEX Aluminum)",
+     "id": "lme_aluminium",
+     "name": "Nhôm LME",
      "region": "",
-     "d1": 6.68,
+     "d1": 5.6,
      "date": "2026-12-16",
      "prev_date": "2026-12-15",
-     "price": 2899.5,
+     "price": 2925.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=yf_aluminium"
+     "url": "mat-hang.html?id=lme_aluminium"
     },
     {
      "id": "te_zinc",
      "name": "Kẽm (TE/LME)",
      "region": "",
-     "d1": 3.01,
+     "d1": 3.59,
      "date": "2026-12-17",
      "prev_date": "2026-12-16",
-     "price": 3489.4,
+     "price": 3508.9,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
@@ -110,6 +125,13 @@
    ],
    "news": [
     {
+     "title": "Hà Nội: Giải cứu 5 người mắc kẹt trong thang máy",
+     "url": "https://cafef.vn/ha-noi-giai-cuu-5-nguoi-mac-ket-trong-thang-may-188261217144645424.chn",
+     "date": "2026-12-17",
+     "score": 12.0,
+     "source": "CafeF Bất động sản"
+    },
+    {
      "title": "Quảng cáo thang máy: Mua 20 màn hình nhưng chỉ phủ 1 tòa nhà, liệu có thực sự rẻ?",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRTQtR09yVXFLcDFxbk9Zd1RsNXozc19IMndDT1dxeEdBSWcxT2JpX2prWnl3YVdFV1NCdUpLV0VnNkpTTTF2dTBsaXNuQl9sSENWOHNBTXdMb0dPcUZJYjhncTJUSVc3YnMySTI1dWVhckVpd2ExSjM0c1pNaXRGd1gySzN6eXhEb1VrVzd0UWp4YzVKeXloSVJUOVdKVzVBR2pkV0RMQQ?oc=5",
      "date": "2026-12-16",
@@ -117,23 +139,16 @@
      "source": "Bloomberg Businessweek Vietnam"
     },
     {
-     "title": "LME base metals mostly decline week on week; aluminium leads losses amid Fed pressure",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFhTQzVOcEkyd0hxeGdzdk1vNE8xX2RlY1ctQ1BybGlGV04wMTVjQW9lS2l6OGZ1R0g5Y2l4bUdNUE1UV2xqbnNESFlraHBraWlXVGxhUUItVGNlNm85dmw0MG82Y1hTVXhIR2ppOGVQcmwwSm5NR0VtSEg2UjNTZGlMZmlUSGhVMDNIdS1BYU9GY3ByZUYxakgxSkhPZ0Nkc2Q5bjUxUDFHc3VxSlZwLUh6N2hsRks0dkg4aWhFSQ?oc=5",
-     "date": "2026-12-16",
-     "score": 8.7,
-     "source": "Fastmarkets"
-    },
-    {
-     "title": "GELEX và CADIVI là những doanh nghiệp ESG tiên phong",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjBUY21nMnUxWWNvdmFEWmNueTJiV2pHWkJsbHRBakFtSTJ3VXNlTTFydW5hR1Fnb2FlQWRXVmI5NTBHMnd0RnUwUEFRaERGWGFzRkxycVlfdFhMRlZqdUxFV2JHbW01bldsQWk2SUhLOGZ5LVlwVVJKdkROa3llenJ6UFNDQ0tDOGdYb2NNWXZwaV9R?oc=5",
+     "title": "The Commodities Feed: Oil and copper slide while aluminium squeeze persists",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeVU4YUxxaDVNYzNPWGlvd0pOMnVYM1FuUFdIQ1RLdDZ5S0RFQi1kLVJ6bG1PVjVJbEo2amRIZmlUMWM2cVBoVU1zVkZxdVRQR0hZTjFBY1hDMEpPX3RfcnF6dm1NVHNhMDV1eWJBc3lnVElobkRta3dzUTdTM1pOZTNCVGF3QjhaOGMzSjdWQUctdkZTWUFuTF9nMFUybXpRMnQ3Q1RkOWxFQQ?oc=5",
      "date": "2026-12-17",
-     "score": 7.0,
-     "source": "Gelex Group"
+     "score": 9.0,
+     "source": "ING Think"
     }
    ],
-   "n_news": 5,
+   "n_news": 8,
    "n_moves": 3,
-   "rank": 7.48,
+   "rank": 8.13,
    "link": "danh-muc.html?c=mep"
   },
   {
