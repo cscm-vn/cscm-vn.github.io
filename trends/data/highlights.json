@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-18T09:06+07:00",
+ "built": "2026-12-18T15:05+07:00",
  "today": "2026-12-18",
  "news_since": "2026-12-17",
  "thresholds": {
@@ -23,30 +23,15 @@
  },
  "top": [
   "mep",
-  "xd",
-  "tt"
+  "tt",
+  "xd"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [
-    {
-     "id": "yf_hrc",
-     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
-     "region": "",
-     "d1": 2.69,
-     "date": "2026-12-17",
-     "prev_date": "2026-12-16",
-     "price": 1453.0,
-     "unit": "USD/short ton",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "xd.thep-ket-cau",
-     "url": "mat-hang.html?id=yf_hrc"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Giá thép hôm nay 17/12/2026: Quặng sắt tăng nhẹ, nguồn cung đè nặng",
@@ -71,8 +56,8 @@
     }
    ],
    "n_news": 3,
-   "n_moves": 1,
-   "rank": 2.25,
+   "n_moves": 0,
+   "rank": 0.9,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -80,20 +65,6 @@
    "name": "MEP",
    "icon": "⚡",
    "prices": [
-    {
-     "id": "te_aluminium",
-     "name": "Nhôm (TE/LME)",
-     "region": "",
-     "d1": 3.49,
-     "date": "2026-12-17",
-     "prev_date": "2026-12-16",
-     "price": 2725.85,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_aluminium"
-    },
     {
      "id": "lme_zinc",
      "name": "Kẽm LME",
@@ -121,6 +92,20 @@
      "threshold": 2.0,
      "tax": "mep.ong-nuoc",
      "url": "mat-hang.html?id=te_polyethylene"
+    },
+    {
+     "id": "lme_copper",
+     "name": "Đồng LME",
+     "region": "",
+     "d1": 2.2,
+     "date": "2026-12-17",
+     "prev_date": "2026-12-16",
+     "price": 11892.5,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=lme_copper"
     }
    ],
    "news": [
@@ -132,23 +117,23 @@
      "source": "CafeF Bất động sản"
     },
     {
+     "title": "Ông Trịnh Văn Quyết muốn đưa FLC về tỉnh có điểm cực Tây của Tổ quốc xây tổ hợp nghỉ dưỡng và điện mặt trời",
+     "url": "https://cafef.vn/ong-trinh-van-quyet-muon-dua-flc-ve-tinh-co-diem-cuc-tay-cua-to-quoc-xay-to-hop-nghi-duong-va-dien-mat-troi-188261218113215822.chn",
+     "date": "2026-12-18",
+     "score": 11.0,
+     "source": "CafeF Bất động sản"
+    },
+    {
      "title": "LME Metals Face a Divergent Year-End as Copper Strength Contrasts with Aluminium Weakness",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHNOeTdqMDBpS2g5a0lSSGtGME1MYnMzUTZRa3EyZkJPWWxLSUFhMEQzNWVOekxuRnpya1pHSjFRck5aODl3dktZYUwyRVFZQWZVWjFwSEJpNTA4cWVxTTQxUVVTUjV1OElpalpqOTdyY0pyR3dLUGwxQTVqdEdXcFR1V09Pd1BGcVQxbFNiR01wdmlmT3dMQUhLS0hubks5VlJuOERXQm9KZFRNYXozbFhrZE1VeEI2N0xGWXJVM0hDc1ZE?oc=5",
      "date": "2026-12-17",
      "score": 10.7,
      "source": "kalkine.ca"
-    },
-    {
-     "title": "US dollar falls, metals broadly rise, base metals mostly show strong performance, LME copper, aluminum, zinc, tin, and NYMEX and SHFE silver surge sharply [Overnight market]",
-     "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNSmpsV0tHSGdCdnpJX1Joak1HbGVpUm5SbW9fOXl3clBpZHl1LWVWMUxDcjJieGx0YWR0WmducFVabjFFUWJZbnBkTnlaZ2hRVWlZekYzaUl5LWh2ZjAtUXB3SVVzanlRNzRDR3J5UmpLWEVwb08wM1R6a25mZE9PMHgwSlBHSmNEek9fa1R3N29ockVPMWRWNVlHNUx6c3BEVEtyaHRoLU11V1ROR3hDbV9mOG1fV3NzZ0oxMzQzM2dMQzROeF9ZU2p2VndnUTlEV3FTa1VBeVlDdE1qZXN0NTlEclR3QVpZazZWbUdCclVWVmhOSlJva3k4OFlwUERoVFVDaUNyellxS2tHamY0c0JLMjdWZk93cnpxdWZ6b3VPNmJUMXZoRk5pQlNLOFdwQ0lJNFhIYm5PeWppUDJFVkNvZjMtRW1ZdEg2S1ZZNjdVQWhPUmxRem1fSQ?oc=5",
-     "date": "2026-12-18",
-     "score": 9.0,
-     "source": "Shanghai Metals Market"
     }
    ],
-   "n_news": 10,
-   "n_moves": 4,
-   "rank": 7.96,
+   "n_news": 13,
+   "n_moves": 3,
+   "rank": 7.31,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -242,16 +227,16 @@
      "source": "Báo Nông nghiệp và Môi trường"
     },
     {
-     "title": "Thị trường trái phiếu doanh nghiệp vẫn sôi động dù lãi suất cao",
-     "url": "https://vnexpress.net/thi-truong-trai-phieu-doanh-nghiep-van-soi-dong-du-lai-suat-cao-5155711.html",
-     "date": "2026-12-17",
-     "score": 3.7,
-     "source": "VnExpress Kinh doanh"
+     "title": "Bảo vệ chuỗi giá trị dệt may, da giày 70 tỷ USD trước áp lực phòng vệ thương mại",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXNUNHNSalRDbl8wX2I4aWpHb3BKNWNKZVRPMFNfOXY5THdLV2ZfZ2ZBc3puTnhKa3ZNX0hILWNqeWd2ZmdFeWtVc0s2TVZkbFpKd0VGMmVqR2hWUF9MUHNOdmJaMExLTDRsWG93TlViYzUzVExhQy1ycjVXbVJlSUxmYW5vNGwwNjg1VkhtcV9qODV5T0ZmNmpyYVZUV0kxcHJXN3Z5clRVZXlXNmY2WW1majNWdHAxMjViZ2dB?oc=5",
+     "date": "2026-12-18",
+     "score": 5,
+     "source": "VOV.VN"
     }
    ],
-   "n_news": 3,
+   "n_news": 4,
    "n_moves": 0,
-   "rank": 0.9,
+   "rank": 1.2,
    "link": "danh-muc.html?c=tt"
   }
  ]
