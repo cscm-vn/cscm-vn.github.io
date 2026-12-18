@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-18T15:05+07:00",
+ "built": "2026-12-18T22:18+07:00",
  "today": "2026-12-18",
  "news_since": "2026-12-17",
  "thresholds": {
@@ -31,7 +31,22 @@
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": 2.62,
+     "date": "2026-12-18",
+     "prev_date": "2026-12-17",
+     "price": 1451.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Giá thép hôm nay 17/12/2026: Quặng sắt tăng nhẹ, nguồn cung đè nặng",
@@ -56,8 +71,8 @@
     }
    ],
    "n_news": 3,
-   "n_moves": 0,
-   "rank": 0.9,
+   "n_moves": 1,
+   "rank": 2.21,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -94,18 +109,18 @@
      "url": "mat-hang.html?id=te_polyethylene"
     },
     {
-     "id": "lme_copper",
-     "name": "Đồng LME",
+     "id": "te_tin",
+     "name": "Thiếc (TE/LME)",
      "region": "",
-     "d1": 2.2,
+     "d1": 2.61,
      "date": "2026-12-17",
      "prev_date": "2026-12-16",
-     "price": 11892.5,
+     "price": 41728.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=lme_copper"
+     "url": "mat-hang.html?id=te_tin"
     }
    ],
    "news": [
@@ -132,8 +147,8 @@
     }
    ],
    "n_news": 13,
-   "n_moves": 3,
-   "rank": 7.31,
+   "n_moves": 4,
+   "rank": 7.52,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -210,7 +225,22 @@
    "id": "tt",
    "name": "Vĩ mô & thương mại",
    "icon": "🌏",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_silver",
+     "name": "Bạc (COMEX Silver)",
+     "region": "",
+     "d1": -2.18,
+     "date": "2026-12-18",
+     "prev_date": "2026-12-17",
+     "price": 42.529998779296875,
+     "unit": "USD/oz",
+     "kind": "gold",
+     "threshold": 2.0,
+     "tax": "tt.ty-gia",
+     "url": "mat-hang.html?id=yf_silver"
+    }
+   ],
    "news": [
     {
      "title": "TS Cấn Văn Lực tại VRES 2026 (17/12): Lãi suất cho vay BĐS phổ biến 11–13%/năm, trái phiếu BĐS 12–13%/năm; CPI nhà ở & VLXD 11 tháng tăng 6,64%",
@@ -235,8 +265,8 @@
     }
    ],
    "n_news": 4,
-   "n_moves": 0,
-   "rank": 1.2,
+   "n_moves": 1,
+   "rank": 2.29,
    "link": "danh-muc.html?c=tt"
   }
  ]
