@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-19T09:02+07:00",
+ "built": "2026-12-19T14:45+07:00",
  "today": "2026-12-19",
  "news_since": "2026-12-18",
  "thresholds": {
@@ -23,30 +23,15 @@
  },
  "top": [
   "mep",
-  "xd",
-  "tt"
+  "tt",
+  "xd"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [
-    {
-     "id": "yf_hrc",
-     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
-     "region": "",
-     "d1": 3.54,
-     "date": "2026-12-18",
-     "prev_date": "2026-12-17",
-     "price": 1464.0,
-     "unit": "USD/short ton",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "xd.thep-ket-cau",
-     "url": "mat-hang.html?id=yf_hrc"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Giá thép hôm nay 19/12: Quặng sắt hướng tới tuần giảm thứ hai liên tiếp",
@@ -54,11 +39,18 @@
      "date": "2026-12-19",
      "score": 10.0,
      "source": "VietnamBiz"
+    },
+    {
+     "title": "Xi măng giá hơn 1,2 triệu đồng/tấn trong kế hoạch tiêu thụ năm 2027 của Vicem Hoàng Mai",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUU0UG9nOGdxd3htNkpWSzluR0NCcnlKZ3NJVUhtbGF5TGxZZTRucGxlVmhmODB4T1JWWXVDTkg0Rk9NYlI1WmhsU25mM3MwdTJDdWNvVTRsUEpkVndydnJlcEZoZTFOSnVWaXQ2cTJsR3A1LUpWckF6WDllZ1Y4R3BFbnczZDB6d0lRZ3FjZE5CaEVnc3ZzTUF6MFRpQ0VwcTRxOWYyMU9WOXBqTkNnUnBsNUF1WWgwcXBQTHdmZE9rbTg?oc=5",
+     "date": "2026-12-19",
+     "score": 7.0,
+     "source": "cafeland.vn"
     }
    ],
-   "n_news": 1,
-   "n_moves": 1,
-   "rank": 2.07,
+   "n_news": 2,
+   "n_moves": 0,
+   "rank": 0.6,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -66,6 +58,20 @@
    "name": "MEP",
    "icon": "⚡",
    "prices": [
+    {
+     "id": "yf_aluminium",
+     "name": "Nhôm (COMEX Aluminum)",
+     "region": "",
+     "d1": 4.44,
+     "date": "2026-12-18",
+     "prev_date": "2026-12-17",
+     "price": 2929.0,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=yf_aluminium"
+    },
     {
      "id": "te_polyethylene",
      "name": "Polyethylene (PE, DCE LLDPE)",
@@ -79,6 +85,20 @@
      "threshold": 2.0,
      "tax": "mep.ong-nuoc",
      "url": "mat-hang.html?id=te_polyethylene"
+    },
+    {
+     "id": "yf_copper",
+     "name": "Đồng (COMEX Copper HG)",
+     "region": "",
+     "d1": -2.01,
+     "date": "2026-12-18",
+     "prev_date": "2026-12-17",
+     "price": 5.382999897003174,
+     "unit": "USD/lb",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=yf_copper"
     }
    ],
    "news": [
@@ -105,8 +125,8 @@
     }
    ],
    "n_news": 8,
-   "n_moves": 1,
-   "rank": 3.96,
+   "n_moves": 3,
+   "rank": 7.18,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -194,23 +214,23 @@
      "source": "Báo Công an nhân dân"
     },
     {
-     "title": "Hoa Kỳ công bố mức thuế chống trợ cấp cuối cùng đối với lốp xe Việt Nam",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQkhSYzVoU1NzaWZxVEJKZU9abS1MVXVLS0JQWVFyd2RzVVBvTS16WlVCd2U3WjFEbzEtNHNRelBHN3JDWXoyMnREUUgzdnZHREN5Mjg2WkZSV1dwX2ItZnlJZ0VscjRVdjVBenl3aV9UVkZOZXBhMDV3czg3bFV1QUtSRDNwdTdZN2xSQXhianlYMVRXVFNJNG9rZ1EtWm5zMDVwTjhXYXFaZVowdFhNdDZIY3M?oc=5",
-     "date": "2026-12-18",
+     "title": "Bộ Công Thương thông tin kết quả rà soát thuế chống trợ cấp lốp xe tại Mỹ",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeUJ5NUhMbGJDUlZBZldidVdjTmw0RWRrZFkwb3VMak5EVnRvR2JIcGx2ZGVEVUwwWGE0RldZdW12Zm1RWFBWbFBWMFh0cWVvWmdNYVFYTWZ5a3Y1Z05KdFFOLXh6R3ozRU02Wkw3UWxMNWJTdGVPWWJVR0FMSU5IeDBEQmtrR21LVVhxNmpqRDV6aGx4Njkwam5KSVU?oc=5",
+     "date": "2026-12-19",
      "score": 5,
-     "source": "Vietnam+ (VietnamPlus)"
+     "source": "Vietnam.vn"
     },
     {
-     "title": "Anh quyết định không áp dụng biện pháp tự vệ tạm thời đối với sản phẩm PET nhập khẩu",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalZ3alRPaTNRX0ZDTnVReGF1enBRVl9reHhzNS03QkxsZFVtUHV1eENpY254eGY3akUyYWhoYU9tdnZiN2Nxb1poN0d5UEdGZEhFSFNLaTVFdEFiTUR5VHprd0VkT3dfektXd1ExQk5UYW9fekotczB1d2FIYTVzekttbTlrWVg3VHBTd0pNejd4TlRSY2NHbkhDc0tyU2gxekw2TFA2TUxnelJjZVlNTGU2NnMyaGxK?oc=5",
-     "date": "2026-12-18",
+     "title": "Tạo “lá chắn” phòng vệ thương mại cho hai ngành xuất khẩu trên 75 tỷ USD",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOellYSk84OUFjR1ZyY3hWZUhXSk9WQzFHV1lLY1I2enZ4bzJlOEhrVGk5d3NXM0RNdERLcW9Pb1dub3I4SldQa1pLZXpVSm5DMkROVjhjbkZvS3lTQnFBZXNyVl9uV19ETUNOMFBGM2tqdHZ1NFVoa3JHWE5HWTVLTF9yTHMxVmpDUlp1Wk01c3ByWE1QSEpyTUZjS2gtVTUwekFvWUFR?oc=5",
+     "date": "2026-12-19",
      "score": 5,
-     "source": "moit.gov.vn"
+     "source": "Baodautu.vn"
     }
    ],
-   "n_news": 4,
+   "n_news": 6,
    "n_moves": 0,
-   "rank": 1.2,
+   "rank": 1.8,
    "link": "danh-muc.html?c=tt"
   }
  ]
