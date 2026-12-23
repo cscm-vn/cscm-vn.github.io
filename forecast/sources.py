@@ -110,10 +110,17 @@ def src_hdpe_pipe():
     ts = pd.read_html(io.StringIO(_get(u))); out = []
     for t in ts:
         for _, r in t.iterrows():
-            nm = str(r.iloc[1]); pn = str(r.iloc[3])
+            cells = [str(c).strip() for c in r.tolist()]
+            nm = cells[1] if len(cells) > 1 else ""
+            # Định dạng cũ: "… PE 100 – Phi 110", PN ở cột 3, giá chưa VAT ở cột 5.
+            # Định dạng mới (từ ~15/12/2026): "Ống HDPE PE100 D110", PN ở cột 2 ("PN 10"), giá chưa VAT ở cột 4.
+            pn_old = cells[3] if len(cells) > 3 else ""
+            pn_new = cells[2] if len(cells) > 2 else ""
             for d in ("110", "63"):
-                if re.search(rf"PE 100 – Phi {d}$", nm) and pn in ("10", "10.0"):
-                    p = _vn(r.iloc[5])
+                old_fmt = bool(re.search(rf"PE 100 – Phi {d}$", nm)) and pn_old in ("10", "10.0")
+                new_fmt = bool(re.search(rf"PE ?100\s*D{d}$", nm)) and bool(re.fullmatch(r"PN\s*10(\.0)?", pn_new))
+                if old_fmt or new_fmt:
+                    p = _vn(cells[5] if old_fmt else cells[4])
                     out.append(_it(f"pipe_hdpe_pe100_d{d}_pn10", "Ống nhựa (MEP)", f"Ống HDPE PE100 Ø{d} PN10 Tiền Phong",
                                    "VND/m", "VND", p, "ongnuoctienphong.vn (đại lý Tiền Phong)", u, "Miền Nam",
                                    note="Giá chưa VAT theo bảng giá đại lý; chiết khấu dự án thường 20–40%"))
