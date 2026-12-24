@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "built": "2026-12-24T19:19+07:00",
- "today": "2026-12-24",
- "news_since": "2026-12-23",
+ "built": "2026-12-25T06:48+07:00",
+ "today": "2026-12-25",
+ "news_since": "2026-12-24",
  "thresholds": {
   "world": {
    "abs_pct": 2.0,
@@ -22,104 +22,90 @@
   }
  },
  "top": [
+  "xd",
   "mep",
-  "tt",
-  "xd"
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
-   "news": [
+   "prices": [
     {
-     "title": "Quặng sắt chịu sức ép từ nguồn cung, giá thép Trung Quốc tiếp tục neo thấp",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXVwcV83WnUyV1cxcHlJVmxWaW1lUVNRdGw3NC1ZZUZUNlkwZjF3QUVWUVFtRGdMaU8tM09MVFJQNHBEaTk4NXRWaEswUjNISEJVcjR1SjJRWkwxMDQtWkF1UGl1OXlaanAxT3BpaFg1UmtrRHczUHhpdWV3THd1UE5UaHI4T2lKdmlseXM3TUwwWXJ3QVJoVXltUjhfeHB5SVk0V2dEeEt4M1FWTEE?oc=5",
-     "date": "2026-12-23",
-     "score": 13.7,
-     "source": "Báo Công Luận"
-    },
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": 3.53,
+     "date": "2026-12-24",
+     "prev_date": "2026-12-23",
+     "price": 1466.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
+   "news": [
     {
      "title": "Giá thép hôm nay 24/12: Quặng sắt phục hồi, thép xây dựng trong nước tăng giá",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSFBjbGV0U1F3OFpRdENzTm8xMF9DSll3bmJSU0hTWlVPRlNqQTBiWjF1cm1GeGdmY2NnVHpWMkNWQllwWVZlMXpIVWZFR0RlTkNQMDBhUlVON0FiTi10eGg0T0tfZGk3NGZROWxLbjFSVUZ1WjBDbzJlbDJyS2YydkhrTG9udFNsSTctMWs3ekpoRFlXR0owRktnNTV0WEhjTEpkSkUxcE9RWjJIWW9iZ19rOWRxUTcxMnc?oc=5",
      "date": "2026-12-24",
-     "score": 10.0,
+     "score": 9.7,
      "source": "VietnamBiz"
     },
     {
-     "title": "Giá thép hôm nay 23/12/2026: Thép thanh hồi nhẹ, quặng sắt kẹt sát đáy 4 năm",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdXRTTzBWbEd4QUVTN280YlFRcVQyS1daY2dXU1NSN0l3dlJMODZTV0pDMHpRQU5oaXVPTnB0cXFNYnJPS2xHNmt5VmtjazFJLWRRZ2NjTWgzOV9lNXcwTEhQNE0xUXFPVnhpR2dUb1I1RTljdXFNNFdmdDBFNHJmSk96Ujg1VXY1MlB5ZndaaUFHNG1FV1RQaGZQaWVjcGJZNTVlUnp0RXNJTXBFRFhHSEEySW0?oc=5",
-     "date": "2026-12-23",
+     "title": "Vật liệu xây dựng cuối năm: Thép tăng giá, cát neo cao, xi măng rục rịch tăng",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekxRRHBZMUM0QjJSd0V0aWlyQ0xlTm1wSDRlTHBBMzZGOUdUYThRN0R6RUpHbmVlckI5NmhORTE0NTl3Y2YyTVdvUGQzLVZiaDVWdmpQeHRhRWIxcjR1eU1ZenZXOVBQVlZBVE1TaWgzMlVtNzkxVW1RUm9kQzcxbGcxLWFlUUpNS3BLYnpKTnNOaHJROEdSeXF3d29yMWViN0hmTnlwa2M5VlF3TVdDenVkTmZiMGlGTEhr?oc=5",
+     "date": "2026-12-24",
      "score": 9.7,
-     "source": "Tạp chí Doanh nghiệp và Hội nhập"
+     "source": "Tạp chí Thương trường"
+    },
+    {
+     "title": "Giá thép hôm nay 23/12: Thị trường quặng sắt thiếu động lực phục hồi",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFVySU5MQnNoa094ZkRjT3VNRUdwUjJndmVmYXBWRk5lVlJCNGNjUzN3aGpwX3NLVlBDOVZUVWVOa2lXblkzR3RfVjZ5STJqM2xfd0NZS29YZ0t4Z0luR0JiVG1LRUJYdjhpUGlsUnZyYl90c2FSYnBjT05QT3QyUUlaY0l6dFJPaDZPUlNjcEptODFJTXhrQjdlSklBUm93MFh1NDRReERjc0lVVnltcXlfdks?oc=5",
+     "date": "2026-12-24",
+     "score": 7.7,
+     "source": "Thuonghieucongluan.com.vn"
     }
    ],
-   "n_news": 9,
-   "n_moves": 0,
-   "rank": 2.7,
+   "n_news": 6,
+   "n_moves": 1,
+   "rank": 3.56,
    "link": "danh-muc.html?c=xd"
   },
   {
    "id": "mep",
    "name": "MEP",
    "icon": "⚡",
-   "prices": [
-    {
-     "id": "pipe_hdpe_pe100_d110_pn10",
-     "name": "Ống HDPE PE100 Ø110 PN10 Tiền Phong",
-     "region": "Miền Nam",
-     "d1": 12.51,
-     "date": "2026-12-24",
-     "prev_date": "2026-12-15",
-     "price": 170000.0,
-     "unit": "VND/m",
-     "kind": "vn",
-     "threshold": 1.0,
-     "tax": "mep.ong-nuoc",
-     "url": "mat-hang.html?id=pipe_hdpe_pe100_d110_pn10"
-    },
-    {
-     "id": "pipe_hdpe_pe100_d63_pn10",
-     "name": "Ống HDPE PE100 Ø63 PN10 Tiền Phong",
-     "region": "Miền Nam",
-     "d1": 12.43,
-     "date": "2026-12-24",
-     "prev_date": "2026-12-15",
-     "price": 55400.0,
-     "unit": "VND/m",
-     "kind": "vn",
-     "threshold": 1.0,
-     "tax": "mep.ong-nuoc",
-     "url": "mat-hang.html?id=pipe_hdpe_pe100_d63_pn10"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Khoáng sản và Vật liệu Xây dựng Lâm Đồng (LBM) rót hơn 454 tỷ đồng mở rộng mỏ đá, đầu tư trạm bê tông nhựa và thiết bị",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUlUxMl9seDcwZk1tc01iaU55c2xCMTJ2bmxZNHNkVF9xNTNHSjN6eWxBMzZjdjVCUlFfQmVTcUJ4T3kyeVhZYVBTeDJrU3U1enpSYXM2QThPRTRnMXEzdFhOWkJfa2JMSEFacnpTU1ozQ2NMT1ZzUW5GX3M2cEVHcFpEZkhwM3M2bWZlT2hYSmpaR3pZQ2ZZMEpuNTFnR3Q5YkFMaWZUbDdrVWdUVWszckphTDF5Wk41NU95cTlldmg3emJJTmpSTkFtZWxfcFVaT3lWUzZXUmU1VmtobjItYXhvY1p3MjFB?oc=5",
      "date": "2026-12-24",
-     "score": 10.0,
+     "score": 9.7,
      "source": "Báo Pháp Luật Việt Nam"
     },
     {
-     "title": "LME aluminium price drops to $2,770/t as Asian Ref Price slips 2.16% on Dec 23",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa25IcTE5Z3V2WXpQRWE4TTMtamFlcllCX09ZQUJ1RzJRem1Va01FRW12YWJadmRNbmxmdmV1V1JaczMwNjhBcGMzUmxMX1RnQWRLYXRaSGdnLUJVa0ZXYjUyd0xTT216bnVvRUNHUHd3eHRTWHI3RnV4NXdOM2lpMk9Qb2JBSXcxMlA4cklxVWpzT3F1X3dOMEd5MVVFNXpNRlNuRjhtQnNqdUVOVlVlMVRFWQ?oc=5",
+     "title": "LME aluminium drops more than 11% in 2026 as rising inventories add to market pressure",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdUxzc1VCdUZoMWtZZkNGNVhrZ1F5akJfVkhDUVpQUk1rSlFBZV9HbXl2R1JfYUk5QWZrTVA0bkNEdjBIdG4zTXJWZFpveExvSWR5ZDBsd2hfRXVDUDhNYmRfTVljSEpaSFUxMElSVzFQNDRBSS1XbG0yMUJwRVVXYUtmaXJaZ2hRWi1KQksyc1VUbkxUOWc4VDIwd1VUVk5FTTkxNWU2Y0xMWVJYMmxIUnVsRkM1UEhfUEl1cWNqTQ?oc=5",
      "date": "2026-12-24",
-     "score": 9.0,
+     "score": 8.7,
      "source": "AL Circle"
     },
     {
-     "title": "Aluminium prices broke down on heavy volume and increased open interest, with further downside opened up amid long-term easing and off-season weakening",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVTBwMjBmSnNiZUNjeTc4cU1PYlNxOFBQTnF4dVctMkVsUi1tV01KT3F0d2gtcmNQSXdCeFBob0ZSWWItclM2a0dNdmUwZkRBNUZyZWxJZ3VDb1VJSGlBd01WQ1NnOEphbjlVNFU1aU5tRnNLZ0oxRWhRaTVjUUZjekR2clJPMHFwS0dxLTgyNUEtWTY4MlBrWEJPWUQwZEhpUkNLQmY5bDRlZmI2eXlLaUo2N0k1eHFPWkh0Sk04RVBRT1BQaklqZUpLRnVCS2Vnb2N6SmYxaXlLNjJ3RXNJdjVET2dac05Na3NGUkNSVzF0WjVyTDJIM0ZEd3c3Zlp4X2ZfNDdwd25XSWEyM2dsd1R1Q1VaWll6OS11TElYNURTTXRvQ0MtUw?oc=5",
+     "title": "Copper climbs on Chilean mine halt, US-China trade truce",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XbVZJM3MtRTNyNXdJQ3lGTHo5X2wtcGFkbnZteEpqbzBtUlV2WnRhM1Y4TjQ2TzhqT2pfWDl0NVdPXzVjclBGckFfZ0Z0dXhNdG83anBR0gFWQVVfeXFMT1dtVkkzcy1FM3I1d0lDeUZMejlfbC1wYWRudm14SmpvMG1SVXZadGEzVjhONDZPOGpPal9YOXQ1V09fNWNyUEZyQV9nRnR1eE10bzdqcFE?oc=5",
      "date": "2026-12-24",
-     "score": 9.0,
-     "source": "AL Circle"
+     "score": 8.7,
+     "source": "Business Recorder"
     }
    ],
-   "n_news": 11,
-   "n_moves": 2,
-   "rank": 13.0,
+   "n_news": 9,
+   "n_moves": 0,
+   "rank": 2.7,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -138,18 +124,10 @@
    "name": "Mặt dựng & cửa nhôm kính",
    "icon": "🏢",
    "prices": [],
-   "news": [
-    {
-     "title": "Lãnh đạo UBND tỉnh kiểm tra dự án khai thác đá vôi làm vật liệu xây dựng thông thường tại xã Cai Kinh",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODQtLTBqYzlVRUNydVlBazdNai1ZaU9pSDZLSHBHWFdLVzNRQTAzT09sRDNCcFNWQmY4X291cG1jdWpEYzZNTk1pN2oyNE9wSTJBNGFhOHZybl9oSDREZEc2eWYxVlBGcGlvNEw1aVdGS1FnUVJTZXFIQ05xN0YxQUR1cVFsZU1wZWduSjF4aGtHYVNNMjRTcGlaQ1p6bkNwSEliWDdLOEtIY1FKOFVYcllrQmkxRzBOUVB0eVVvT3ZfT01oY21qT0Y2Zw?oc=5",
-     "date": "2026-12-23",
-     "score": 7.7,
-     "source": "Baolangson.vn"
-    }
-   ],
-   "n_news": 1,
+   "news": [],
+   "n_news": 0,
    "n_moves": 0,
-   "rank": 0.3,
+   "rank": 0.0,
    "link": "danh-muc.html?c=md"
   },
   {
@@ -157,18 +135,10 @@
    "name": "Smart home & ELV",
    "icon": "📶",
    "prices": [],
-   "news": [
-    {
-     "title": "Samsung bắt tay VPBank, mang đến giải pháp hoàn thiện nhà thông minh với ưu đãi đến 37%",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0x0ZGRSc0picG02cVZSUXREOUoxYWlmMzAxT0tRSlB3ZlhUYXpuWUE4czhxVXhpSDFxZVJCbFdxWWlNaEJSYVNxVUoxWXhQaGZiX3ZjWDZmd0NfYS1hdXhoZEpaRElmeHZJcFgtb2VFcGpsRVh6TjlHdDhQb3JaaC16dHh3SmtuU1kyNFJiOVJ4aHFaV0VwSVF0MDBCTDQ0S3JkcG11VDk2WU1MdHpmTg?oc=5",
-     "date": "2026-12-23",
-     "score": 9.7,
-     "source": "TechTimes Vietnam"
-    }
-   ],
-   "n_news": 1,
+   "news": [],
+   "n_news": 0,
    "n_moves": 0,
-   "rank": 0.3,
+   "rank": 0.0,
    "link": "danh-muc.html?c=elv"
   },
   {
@@ -187,18 +157,10 @@
    "name": "ESG & công trình xanh",
    "icon": "♻️",
    "prices": [],
-   "news": [
-    {
-     "title": "LIXIL cung cấp nhôm tái chế phát thải carbon thấp PremiAL cho Toyota Motor Corporation",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXB1b3lTM0dyc2dfLW1VTzc5QXl2SDliRVh0cGdQOGZoaEZQNExfMkR0SHcyQVJVdkNvWUVWd3ozOUp0OXNIRUNQNldiTEZQc1lxMjVmVHpGT3F1ajdGX3J0R2FXVkZVekdIX2VnenlZVjd2YVpfNkNzZjBPMTd3blYyMVNTblpCQ1dlV3NBTl9DWkJGZzk1UDR5SzJzeUpRSXc0eVJ2Y3lzZnVkOVE?oc=5",
-     "date": "2026-12-23",
-     "score": 6.7,
-     "source": "Vietnam.vn"
-    }
-   ],
-   "n_news": 1,
+   "news": [],
+   "n_news": 0,
    "n_moves": 0,
-   "rank": 0.3,
+   "rank": 0.0,
    "link": "danh-muc.html?c=esg"
   },
   {
@@ -208,30 +170,30 @@
    "prices": [],
    "news": [
     {
-     "title": "Hà Nội giao và cho thuê hơn 2.850 ha đất đợt 2 cho liên danh Vinhomes làm Khu đô thị Trung tâm thể thao Quốc tế – Vinhomes Global Centre (giao hơn 2.574 ha, cho thuê hơn 282 ha; 11 phường, xã); còn ~2.222 ha chưa giải phóng mặt bằng",
-     "url": "thi-truong.html#0ed836c7dbd9",
-     "date": "2026-12-23",
+     "title": "Hà Nội: nhà ở xã hội Tiên Dương 1 (Phúc Thịnh, ~44,6 ha, vốn hơn 9.307 tỷ đồng) dự kiến nhận hồ sơ từ quý I/2027 – 2.931 căn, giá bán tạm tính gần 29,9 triệu đ/m²; chủ đầu tư liên danh Viglacera 55%, Hoàng Thành 30%, Central 15%",
+     "url": "thi-truong.html#e4d3731a8216",
+     "date": "2026-12-24",
      "score": 10,
-     "source": "VnExpress"
+     "source": "Người Quan Sát – 24/12/2026"
     },
     {
-     "title": "Hòa Phát dự kiến khởi công Mandarin Garden 3 (Yên Sở, Hà Nội) quý I/2027: hơn 4.000 tỷ đồng, gần 1,5 ha, 2 tháp 28 tầng, 2 hầm liên thông, 1.040 căn hộ cao cấp; bàn giao từ quý IV/2029",
-     "url": "thi-truong.html#ed7b8f48a1df",
-     "date": "2026-12-23",
+     "title": "Thiếu dầu diesel tại Phú Quốc làm gián đoạn công trường APEC 2027: riêng dự án sân bay, 19 nhà thầu cần 71.000 lít/ngày nhưng lượng dầu về chỉ đáp ứng 30–50%; trạm nhựa đường phục vụ ĐT.975 gần như dừng",
+     "url": "thi-truong.html#28be03e5eed7",
+     "date": "2026-12-24",
      "score": 10,
-     "source": "Tuổi Trẻ"
+     "source": "Báo Thanh Niên – 24/12/2026"
     },
     {
-     "title": "Phòng vệ thương mại bảo vệ ngành thép và mở rộng xuất khẩu",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzNiQ2tKcmxNTl9oekZEbG51eUxWcFlRR19MamVFbW9XUnNnaGY1aHhIZTdiRUNaRWVfREFSQmlXNEtwVTJHdkVYMk9LQVZBNDFsQ3VOLXR6U3QzZHNXWk9RellMMGdmYVZCbmZsREQxanRlVWw1LThhY1owYk1DcVptMlVWZFk5WjZoRng3VnR4ampZNlVyeVZEYnczQ3NvZE15R1ZMZzlDV2JtLUFV?oc=5",
-     "date": "2026-12-23",
-     "score": 8,
-     "source": "Báo Công Thương"
+     "title": "Thủ tướng (hội nghị ngành ngân hàng 24/12): chính sách tiền tệ 2027 ưu tiên ổn định vĩ mô, kiểm soát lạm phát; dư nợ tín dụng 21,49 triệu tỷ đồng (+15,5% so với cuối 2025), ước cả năm 2026 tăng trên 17%",
+     "url": "thi-truong.html#f9ecec50d2af",
+     "date": "2026-12-24",
+     "score": 10,
+     "source": "Báo Dân trí – 24/12/2026"
     }
    ],
-   "n_news": 13,
+   "n_news": 6,
    "n_moves": 0,
-   "rank": 3.0,
+   "rank": 1.8,
    "link": "danh-muc.html?c=tt"
   }
  ]
