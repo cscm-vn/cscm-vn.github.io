@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-24T10:12+07:00",
+ "built": "2026-12-24T14:31+07:00",
  "today": "2026-12-24",
  "news_since": "2026-12-23",
  "thresholds": {
@@ -23,15 +23,30 @@
  },
  "top": [
   "mep",
-  "tt",
-  "xd"
+  "xd",
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": -4.84,
+     "date": "2026-12-23",
+     "prev_date": "2026-12-22",
+     "price": 1416.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Quặng sắt chịu sức ép từ nguồn cung, giá thép Trung Quốc tiếp tục neo thấp",
@@ -56,8 +71,8 @@
     }
    ],
    "n_news": 8,
-   "n_moves": 0,
-   "rank": 2.4,
+   "n_moves": 1,
+   "rank": 4.82,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -92,29 +107,15 @@
      "threshold": 1.0,
      "tax": "mep.ong-nuoc",
      "url": "mat-hang.html?id=pipe_hdpe_pe100_d63_pn10"
-    },
-    {
-     "id": "yf_aluminium",
-     "name": "Nhôm (COMEX Aluminum)",
-     "region": "",
-     "d1": -2.31,
-     "date": "2026-12-23",
-     "prev_date": "2026-12-22",
-     "price": 2674.0,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=yf_aluminium"
     }
    ],
    "news": [
     {
-     "title": "LME Aluminium Faces Benchmark Pressure as Warehouse Stocks Remain Exceptionally Low",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2ItVG1GSEQ3YW5SR0NWMVR3eHJLNndNbWM4eTNud2hpUl9DVzdFNkNleWxKY295R2FxR1NNakJDeWl3bmNqOEtXRUE2ckphSUN3b2h4MFowQjhoLVN0ckhQa3ZJX3l3NFQtdm4xYlMtUHBHZkRaUjUxaWMtVUpXdmFubExkWVVHLXEyejRaaEJSaWFRR21BQnhlWUhmbFU2eGRHQVg3R2Ewc3IwTDB1Rl9uRVVSVW9RZUhldQ?oc=5",
-     "date": "2026-12-23",
-     "score": 8.7,
-     "source": "kalkine.ca"
+     "title": "Copper rises as Chile orders mine closure, US-China trade truce extended",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmdPYko5Ui00YTBRaGU0NjFDdXVXZ1dUekhWQlBLV3VkdktmdE1LVF9oNl82ODFNWEFJRlBDZ0ItR3FWRlhzRXI1SHI1THhzRnZyYkMxcVB1S2NoQkhiZThtUi1zWU1iWE4wMVktaUFpc2dCZktfbjR0RXBpSXU2bEl3R2VHMmcwSm1JOGxrRzdHdE1yb3d4WTl3?oc=5",
+     "date": "2026-12-24",
+     "score": 9.0,
+     "source": "Mining.com.au"
     },
     {
      "title": "Aluminium squeeze threatens LME benchmark status",
@@ -124,16 +125,16 @@
      "source": "Mining.com.au"
     },
     {
-     "title": "Aluminium slumps to nearly 15-month low as surplus looms",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3RhVURYdm5MVVBJMjdiRmJkenkxT0FZUTY3bUpuNHdRSTJId3pJUzJZTDVCRFdzQlJBZEt6YkRndlJxOEdYR05fWUJmZXd4dktMLUVQWm1XQ3NyM2tHQXFEYkZsRHdScG5xcnlfdko1OVRsUWV4YjRPV1I2YkNIbmhKRWNkR2ZaSUd5WVpCQjdzMHY0SFJJdkVUWXnSAVZBVV95cUxPWm91MTc4c29DMXotRjFrN2hNeWItZmM2WVViT2QyMzZIMmd5QWJEVEtYYmZrYUs3dUJtOXl6dk00OUdrakxoT0JTN2h1cmhwbXBvV2ZTUQ?oc=5",
+     "title": "LME Aluminium Faces Benchmark Pressure as Warehouse Stocks Remain Exceptionally Low",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2ItVG1GSEQ3YW5SR0NWMVR3eHJLNndNbWM4eTNud2hpUl9DVzdFNkNleWxKY295R2FxR1NNakJDeWl3bmNqOEtXRUE2ckphSUN3b2h4MFowQjhoLVN0ckhQa3ZJX3l3NFQtdm4xYlMtUHBHZkRaUjUxaWMtVUpXdmFubExkWVVHLXEyejRaaEJSaWFRR21BQnhlWUhmbFU2eGRHQVg3R2Ewc3IwTDB1Rl9uRVVSVW9RZUhldQ?oc=5",
      "date": "2026-12-23",
-     "score": 6.7,
-     "source": "Business Recorder"
+     "score": 8.7,
+     "source": "kalkine.ca"
     }
    ],
-   "n_news": 4,
-   "n_moves": 3,
-   "rank": 12.35,
+   "n_news": 5,
+   "n_moves": 2,
+   "rank": 11.5,
    "link": "danh-muc.html?c=mep"
   },
   {
