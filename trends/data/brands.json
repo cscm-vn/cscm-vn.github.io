@@ -1,8 +1,58 @@
 {
  "schema_version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-24",
  "registry_updated": "2026-11-13",
  "emerging": [
+  {
+   "id": "fotile",
+   "name": "FOTILE",
+   "origin": "Trung Quốc",
+   "note": "Thiết bị bếp cao cấp; bài báo không nêu nhà phân phối",
+   "kws": [
+    "fotile"
+   ],
+   "query": "\"Fotile\"",
+   "tax": {
+    "ht.thiet-bi-bep": "cao-cap"
+   },
+   "signal": "vao-vn",
+   "first_seen": "2026-12-24",
+   "date": "2026-12-23",
+   "why": "Công bố gia nhập thị trường VN ngày 23/12/2026 với 4 sản phẩm bếp cao cấp (máy rửa bát kết hợp chậu, hút mùi âm tủ, lò hấp nướng, bếp từ đôi âm); mức giá nhắc tới 30–43 triệu đồng.",
+   "impl": "Theo dõi thêm: chưa rõ nhà phân phối, bảo hành và kênh dự án; khi có đầu mối thì mời chào giá gói bếp căn hộ cao cấp để so với Bosch/AEG/Häfele.",
+   "sources": [
+    {
+     "name": "Dân trí 23/12/2026 – Thêm thương hiệu gia dụng thông minh vào thị trường Việt Nam (FOTILE)",
+     "url": "https://dantri.com.vn/cong-nghe/them-thuong-hieu-gia-dung-thong-minh-vao-thi-truong-viet-nam-20261223175808994.htm",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "id": "poliform",
+   "name": "Poliform",
+   "origin": "Ý",
+   "note": "Phân phối độc quyền: EuroStyle",
+   "kws": [
+    "poliform"
+   ],
+   "query": "\"Poliform\"",
+   "tax": {
+    "ht.tu-bep": "hang-sang"
+   },
+   "signal": "vao-vn",
+   "first_seen": "2026-12-24",
+   "date": "2026-12-01",
+   "why": "Mở showroom monobrand đầu tiên tại VN (26 Trần Hưng Đạo, Hà Nội, 28/11/2026); Poliform có mặt tại 90 quốc gia, 350 đại lý; EuroStyle có gần 20 năm kinh nghiệm, phân phối hơn 40 thương hiệu.",
+   "impl": "Theo dõi cho phân khúc hạng sang (tủ bếp, tủ âm tường biệt thự/penthouse); chỉ mời chào giá khi có gói nội thất thiết kế riêng, cần kiểm tra lead time nhập khẩu.",
+   "sources": [
+    {
+     "name": "MarketTimes 01/12/2026 – Poliform (Ý) vào Việt Nam, chọn EuroStyle làm nhà phân phối độc quyền",
+     "url": "https://markettimes.vn/ong-lon-noi-that-y-co-mat-tai-90-quoc-gia-tien-vao-viet-nam-chon-doanh-nghiep-20-nam-tuoi-lam-nha-phan-phoi-doc-quyen-tham-vong-tiep-can-nhom-khach-thuong-luu-135037.html",
+     "date": "2026-12-01"
+    }
+   ]
+  },
   {
    "id": "taihan",
    "name": "Taihan Cable (Taihan Cable Vina)",
@@ -195,10 +245,34 @@
    }
   },
   "ht.thiet-bi-bep": {
-   "ctx": "(bếp OR gia dụng OR máy rửa bát OR tủ lạnh OR lò)"
+   "ctx": "(bếp OR gia dụng OR máy rửa bát OR tủ lạnh OR lò)",
+   "digest": {
+    "date": "2026-12-24",
+    "text": "FOTILE công bố gia nhập thị trường VN ngày 23/12 với 4 sản phẩm cao cấp (rửa bát kết hợp chậu, hút mùi âm tủ, lò hấp nướng, bếp từ đôi âm), mức giá nhắc tới 30–43 triệu đồng; bài báo định vị so với Bosch, LG, Electrolux, Häfele, Samsung. Cùng với AEG (vào VN 8/2026), phân khúc bếp cao cấp có thêm áp lực cạnh tranh.",
+    "impl": "Mời FOTILE và AEG chào giá gói bếp căn hộ cao cấp để tạo đối trọng với hãng châu Âu hiện hữu; yêu cầu dự án tham chiếu, bảo hành và phụ tùng tại VN trước khi đưa vào danh sách đấu thầu.",
+    "sources": [
+     {
+      "name": "Dân trí 23/12/2026 – Thêm thương hiệu gia dụng thông minh vào thị trường Việt Nam (FOTILE)",
+      "url": "https://dantri.com.vn/cong-nghe/them-thuong-hieu-gia-dung-thong-minh-vao-thi-truong-viet-nam-20261223175808994.htm",
+      "date": "2026-12-23"
+     }
+    ]
+   }
   },
   "ht.tu-bep": {
-   "ctx": "(tủ bếp OR nội thất OR phụ kiện OR gỗ)"
+   "ctx": "(tủ bếp OR nội thất OR phụ kiện OR gỗ)",
+   "digest": {
+    "date": "2026-12-24",
+    "text": "Poliform (Ý) mở showroom monobrand đầu tiên tại VN (Hà Nội, 28/11/2026) qua nhà phân phối độc quyền EuroStyle; danh mục gồm tủ bếp, tủ quần áo, nội thất âm tường, sofa.",
+    "impl": "Có thể thêm vào danh sách tham khảo cho căn hộ/biệt thự hạng sang; quy mô phân phối còn nhỏ nên cần hỏi lead time nhập khẩu và khả năng đáp ứng số lượng lớn.",
+    "sources": [
+     {
+      "name": "MarketTimes 01/12/2026 – Poliform (Ý) vào Việt Nam, chọn EuroStyle làm nhà phân phối độc quyền",
+      "url": "https://markettimes.vn/ong-lon-noi-that-y-co-mat-tai-90-quoc-gia-tien-vao-viet-nam-chon-doanh-nghiep-20-nam-tuoi-lam-nha-phan-phoi-doc-quyen-tham-vong-tiep-can-nhom-khach-thuong-luu-135037.html",
+      "date": "2026-12-01"
+     }
+    ]
+   }
   },
   "ht.gach-da": {
    "ctx": "(gạch OR đá OR gốm OR ốp lát)",
@@ -562,19 +636,19 @@
     "md.kinh": "trung-cap"
    },
    "digest": {
-    "date": "2026-12-03",
-    "text": "Viglacera liên tục chấm dứt chi nhánh/đơn vị phụ thuộc: Đà Nẵng (thông báo 18–19/11), Xây dựng Viglacera (20/11), chi nhánh Sứ Mỹ Xuân (nghị quyết 26/11); trước đó đóng Công ty Sen vòi (18/09). 9 tháng/2026 sứ vệ sinh đạt 984 tỷ đồng (+26%), gạch ốp lát 3.075 tỷ (+12%), kính 2.109 tỷ (+49%).",
-    "impl": "Sứ vệ sinh đang tăng nhưng đầu mối bán hàng/bảo hành theo chi nhánh thay đổi: xác nhận lại đầu mối giao hàng, bảo hành và tiến độ sứ Mỹ Xuân trước khi chốt hợp đồng khung.",
+    "date": "2026-12-24",
+    "text": "HĐQT Viglacera (nghị quyết 18/12) đề ra kế hoạch 2027 hợp nhất: doanh thu 16.330 tỷ đồng (+~7%), lợi nhuận trước thuế 2.150 tỷ đồng; 9 tháng 2026 đã đạt doanh thu ~11.531 tỷ và lợi nhuận trước thuế ~2.281 tỷ nhờ khu công nghiệp và vật liệu xây dựng. Công ty tiếp tục tinh gọn bộ máy (đóng chi nhánh Viện nghiên cứu, dừng ban quản lý dự án dây chuyền kính Low-E).",
+    "impl": "Tài chính vững, tăng trưởng chủ yếu từ khu công nghiệp nên áp lực tăng giá gạch/sứ chưa rõ – GIẢ ĐỊNH có thể đàm phán giữ giá hợp đồng khung 2027; theo dõi việc dừng dự án kính Low-E nếu có gói kính tiết kiệm năng lượng.",
     "sources": [
      {
-      "name": "Báo Pháp luật – Doanh nhân 28/11/2026 – Viglacera đóng thêm chi nhánh Sứ Mỹ Xuân",
-      "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-tiep-tuc-dong-mot-chi-nhanh-day-manh-tinh-gon-bo-may.html",
-      "date": "2026-11-28"
+      "name": "Báo Pháp luật VN (Doanh nhân) 22/12/2026 – Viglacera đặt mục tiêu lãi 2.150 tỷ đồng năm 2027, tiếp tục tinh gọn bộ máy",
+      "url": "https://doanhnhan.baophapluat.vn/viglacera-vgc-dat-muc-tieu-lai-2-150-ty-dong-nam-2027-tiep-tuc-tinh-gon-bo-may.html",
+      "date": "2026-12-22"
      },
      {
-      "name": "VietTimes 19/11/2026 – Viglacera tiếp tục đóng chi nhánh Đà Nẵng",
-      "url": "https://viettimes.vn/cuoc-tai-co-cau-quy-mo-lon-tai-viglacera-tiep-tuc-dong-them-chi-nhanh-o-da-nang-post208635.html",
-      "date": "2026-11-19"
+      "name": "24hMoney 22/12/2026 – Viglacera đặt mục tiêu lợi nhuận 2027 thấp hơn 9 tháng đầu 2026",
+      "url": "https://24hmoney.vn/news/viglacera-dat-muc-tieu-loi-nhuan-2027-thap-hon-9-thang-dau-2026-c2a2873339.html",
+      "date": "2026-12-22"
      }
     ]
    }
@@ -846,14 +920,14 @@
     "ht.tu-bep": "trung-cap"
    },
    "digest": {
-    "date": "2026-11-13",
-    "text": "9 tháng 2026 An Cường đạt doanh thu 3.550,8 tỷ đồng (+20,8%), LNST 424,7 tỷ (+18,6%); tài sản dở dang dài hạn lên 1.479,1 tỷ (gấp hơn 44 lần đầu năm), nợ vay dài hạn 1.121,9 tỷ – đang đầu tư mở rộng năng lực.",
-    "impl": "Năng lực sản xuất tủ bếp/ván cho dự án sắp tăng – có thể đàm phán tiến độ và giá cho gói 2027; theo dõi đòn bẩy, hạn chế tạm ứng lớn.",
+    "date": "2026-12-24",
+    "text": "Gỗ An Cường (ACG) được HĐQT thông qua nhận chuyển nhượng 12,6 triệu cổ phần An Cường Đồng Nai từ Chủ tịch, nâng sở hữu lên 90,6 triệu cp (75,5%); công ty con đang đầu tư nhà máy ~2.700 tỷ đồng tại KCN Becamex – Bình Phước. Vay nợ ngày 30/9/2026 là 2.492,4 tỷ đồng, tăng 97% so với đầu năm; kế hoạch doanh thu 2026 hạ xuống 4.811,9 tỷ đồng (−9,2%), lợi nhuận 550,2 tỷ đồng.",
+    "impl": "Đòn bẩy tăng nhanh và kế hoạch bị hạ: tránh ứng trước lớn cho ván/gỗ công nghiệp, ưu tiên thanh toán theo tiến độ giao hàng và xem lại bảo lãnh bảo hành; nhà máy mới có thể mở thêm năng lực cung ứng 2027.",
     "sources": [
      {
-      "name": "Báo Pháp luật – Doanh nhân 30/10/2026 – Gỗ An Cường lãi 424,72 tỷ đồng 9 tháng",
-      "url": "https://doanhnhan.baophapluat.vn/go-an-cuong-acg-lai-424-72-ty-dong-trong-9-thang-tai-san-do-dang-tang-hon-44-lan.html",
-      "date": "2026-10-30"
+      "name": "Báo Pháp luật VN (Doanh nhân) 17/12/2026 – Gỗ An Cường (ACG) sắp nhận chuyển nhượng 12,6 triệu cổ phần từ Chủ tịch",
+      "url": "https://doanhnhan.baophapluat.vn/go-an-cuong-acg-sap-nhan-chuyen-nhuong-12-6-trieu-co-phan-tu-chu-tich-le-duc-nghia.html",
+      "date": "2026-12-17"
      }
     ]
    }
