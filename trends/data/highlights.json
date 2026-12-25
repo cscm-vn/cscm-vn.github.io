@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-25T10:02+07:00",
+ "built": "2026-12-25T19:05+07:00",
  "today": "2026-12-25",
  "news_since": "2026-12-24",
  "thresholds": {
@@ -22,8 +22,8 @@
   }
  },
  "top": [
-  "xd",
   "mep",
+  "xd",
   "tt"
  ],
  "groups": [
@@ -31,22 +31,7 @@
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [
-    {
-     "id": "yf_hrc",
-     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
-     "region": "",
-     "d1": 3.53,
-     "date": "2026-12-24",
-     "prev_date": "2026-12-23",
-     "price": 1466.0,
-     "unit": "USD/short ton",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "xd.thep-ket-cau",
-     "url": "mat-hang.html?id=yf_hrc"
-    }
-   ],
+   "prices": [],
    "news": [
     {
      "title": "Giá thép hôm nay 25/12: Quặng sắt nhích nhẹ khi Fortescue kết thúc đàm phán với Trung Quốc",
@@ -71,15 +56,30 @@
     }
    ],
    "n_news": 10,
-   "n_moves": 1,
-   "rank": 4.76,
+   "n_moves": 0,
+   "rank": 3.0,
    "link": "danh-muc.html?c=xd"
   },
   {
    "id": "mep",
    "name": "MEP",
    "icon": "⚡",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_aluminium",
+     "name": "Nhôm (COMEX Aluminum)",
+     "region": "",
+     "d1": 2.3,
+     "date": "2026-12-24",
+     "prev_date": "2026-12-23",
+     "price": 2735.5,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=yf_aluminium"
+    }
+   ],
    "news": [
     {
      "title": "Khoáng sản và Vật liệu Xây dựng Lâm Đồng (LBM) rót hơn 454 tỷ đồng mở rộng mỏ đá, đầu tư trạm bê tông nhựa và thiết bị",
@@ -89,23 +89,23 @@
      "source": "Báo Pháp Luật Việt Nam"
     },
     {
-     "title": "LME aluminium drops more than 11% in 2026 as rising inventories add to market pressure",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdUxzc1VCdUZoMWtZZkNGNVhrZ1F5akJfVkhDUVpQUk1rSlFBZV9HbXl2R1JfYUk5QWZrTVA0bkNEdjBIdG4zTXJWZFpveExvSWR5ZDBsd2hfRXVDUDhNYmRfTVljSEpaSFUxMElSVzFQNDRBSS1XbG0yMUJwRVVXYUtmaXJaZ2hRWi1KQksyc1VUbkxUOWc4VDIwd1VUVk5FTTkxNWU2Y0xMWVJYMmxIUnVsRkM1UEhfUEl1cWNqTQ?oc=5",
-     "date": "2026-12-24",
-     "score": 8.7,
+     "title": "LME aluminium cash bid drops $113.50 as three-month prices fall over 1%",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblRjTkNMeGQ5Zm9GNlpUTnRuVjhZbzI2ZXNTcHFpYllwYlNFNVdIRXFqelJMcWRmTVF1TW4zNGNlNXNGM0F3NGZseXF6R0Y1Ulp3ckpSLW90NjJJQ0lUa3lMQTIxbmYtM0NXektqcFJhaHFoU19ieXQxTEZ0RWtSYUZYUERqODFMbWFrU1BFOWRTLU1EdU5VSkM1Y1ZsVzMzRjFfVFVmdzIzUQ?oc=5",
+     "date": "2026-12-25",
+     "score": 9.0,
      "source": "AL Circle"
     },
     {
-     "title": "Copper climbs on Chilean mine halt, US-China trade truce",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XbVZJM3MtRTNyNXdJQ3lGTHo5X2wtcGFkbnZteEpqbzBtUlV2WnRhM1Y4TjQ2TzhqT2pfWDl0NVdPXzVjclBGckFfZ0Z0dXhNdG83anBR0gFWQVVfeXFMT1dtVkkzcy1FM3I1d0lDeUZMejlfbC1wYWRudm14SmpvMG1SVXZadGEzVjhONDZPOGpPal9YOXQ1V09fNWNyUEZyQV9nRnR1eE10bzdqcFE?oc=5",
-     "date": "2026-12-24",
-     "score": 8.7,
-     "source": "Business Recorder"
+     "title": "LME halves aluminium Tom-Next backwardation cap to 0.25% on Dec 24",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEtpcEVuUFJIUHFnczY4aWhwZ1hvQzBZNXowZFlxTmR4bDJXNzVjaVpKdmh1Vm4xVTN4Y29ZSWRqYzM5LXlyYzJYRGRZSldZYnhIb1hZU2FoLWxHaXBLYm04Zm1oay0zeU9QdkhKeHAzV0hRakppWl9LSkRjNGQ2NjRZZE0xNlpRV2s3azZaN2g3UkY0VmRkOFcyNndTTGdvNjFwbg?oc=5",
+     "date": "2026-12-25",
+     "score": 9.0,
+     "source": "AL Circle"
     }
    ],
-   "n_news": 9,
-   "n_moves": 0,
-   "rank": 2.7,
+   "n_news": 12,
+   "n_moves": 1,
+   "rank": 4.15,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -124,10 +124,18 @@
    "name": "Mặt dựng & cửa nhôm kính",
    "icon": "🏢",
    "prices": [],
-   "news": [],
-   "n_news": 0,
+   "news": [
+    {
+     "title": "Meta bị cấm bán kính thông minh tại Hà Lan",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ua2NxcjA5SWNsLTZQQ2dIclRpMHZ3WGNaTVctMzJzOTYtNERuaHNQRG1lWkpKSml4TGJoekZFdm5wdTlxeWZESjBpTVFwSDAxR2RFSWdsVmJjMmhiYy1OZm94eFpURGFiYmtVTkdTaEZWWXM?oc=5",
+     "date": "2026-12-25",
+     "score": 7.0,
+     "source": "Vietnam.vn"
+    }
+   ],
+   "n_news": 1,
    "n_moves": 0,
-   "rank": 0.0,
+   "rank": 0.3,
    "link": "danh-muc.html?c=md"
   },
   {
@@ -178,30 +186,30 @@
    "prices": [],
    "news": [
     {
+     "title": "TPHCM tìm phần mềm quản lý nguồn cung vật liệu xây dựng",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbUlwLXpjS1FYWmRveFZRZlpGakFReVBPWFM0NVNjZkV6Y1dZQjdIS2RGckpOajJ6M21VZHI0N092d21jSVE2QlV6YTQzeEtoZVlqMlVrMldwaXVWVTJDelc0VTI3Z2dQSkVaVHRfRHNydUFYT3pmWVM2bUk3UW5zWW1QREFVck40d3hkU0pEeDBZbDBuOXBwYnJFSnA?oc=5",
+     "date": "2026-12-25",
+     "score": 12.0,
+     "source": "VOH"
+    },
+    {
+     "title": "Quyết định 3334/QĐ-BCT 2026 điều tra áp dụng biện pháp chống bán phá giá sản phẩm PET từ Trung Quốc",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWTYyNVVoN1NQUHZOV2Z6RmhFWk9mVFc0aXdPYjZvVEZ6RlZDMXJ3aVFkeWc1dW5LcmtEUDJ6ZFlVcHktU0JOd1VzLWFFVU5JVUZIXzJ1d2hCM2wxVC1ndzRGVnN6S2lZaDF1REU3OGNHWTJuVVVfZzl2TEI3ZTJ6THMwb3pmaFU5NER5SEw1UXd5eFJTN3RyUi1aWi05S2s0bEY3UDFFaVk2MWMtWExwcGpyZEVBenRnRGtnckZjRlJYSnNZNlJMU3ZRMHF5VWh4NVpPdjlzcm9CcWJha25FMTVxWQ?oc=5",
+     "date": "2026-12-25",
+     "score": 10.0,
+     "source": "LuatVietnam"
+    },
+    {
      "title": "Hà Nội: nhà ở xã hội Tiên Dương 1 (Phúc Thịnh, ~44,6 ha, vốn hơn 9.307 tỷ đồng) dự kiến nhận hồ sơ từ quý I/2027 – 2.931 căn, giá bán tạm tính gần 29,9 triệu đ/m²; chủ đầu tư liên danh Viglacera 55%, Hoàng Thành 30%, Central 15%",
      "url": "thi-truong.html#e4d3731a8216",
      "date": "2026-12-24",
      "score": 10,
      "source": "Người Quan Sát – 24/12/2026"
-    },
-    {
-     "title": "Thiếu dầu diesel tại Phú Quốc làm gián đoạn công trường APEC 2027: riêng dự án sân bay, 19 nhà thầu cần 71.000 lít/ngày nhưng lượng dầu về chỉ đáp ứng 30–50%; trạm nhựa đường phục vụ ĐT.975 gần như dừng",
-     "url": "thi-truong.html#28be03e5eed7",
-     "date": "2026-12-24",
-     "score": 10,
-     "source": "Báo Thanh Niên – 24/12/2026"
-    },
-    {
-     "title": "Thủ tướng (hội nghị ngành ngân hàng 24/12): chính sách tiền tệ 2027 ưu tiên ổn định vĩ mô, kiểm soát lạm phát; dư nợ tín dụng 21,49 triệu tỷ đồng (+15,5% so với cuối 2025), ước cả năm 2026 tăng trên 17%",
-     "url": "thi-truong.html#f9ecec50d2af",
-     "date": "2026-12-24",
-     "score": 10,
-     "source": "Báo Dân trí – 24/12/2026"
     }
    ],
-   "n_news": 6,
+   "n_news": 11,
    "n_moves": 0,
-   "rank": 1.8,
+   "rank": 3.0,
    "link": "danh-muc.html?c=tt"
   }
  ]
