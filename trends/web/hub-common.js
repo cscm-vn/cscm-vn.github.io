@@ -72,7 +72,7 @@ HUB.views = async () => {
   let [tot, today, p1, p2, snap] = await Promise.all([get(`TOTAL.json?start=${SINCE}&end=${next}`), get(`TOTAL.json?start=${day}&end=${next}`),
     home ? get("%2F.json") : null, home ? get("%2Findex.html.json") : null, snapP]);
   // Bộ đếm công khai GoatCounter có cache, bản chụp views-daily.json có thể mới hơn: luôn lấy số lớn hơn để nút & biểu đồ khớp nhau.
-  const sd = Array.isArray(snap?.days) ? snap.days : [], sT = sd.reduce((a, x) => a + (x.d >= SINCE ? x.n || 0 : 0), 0), sN = sd.find(x => x.d === day)?.n;
+  const sd = Array.isArray(snap?.days) ? snap.days : [], sT = Math.max(Number(snap?.total) || 0, sd.reduce((a, x) => a + (x.d >= SINCE ? x.n || 0 : 0), 0)), sN = sd.find(x => x.d === day)?.n;
   if (sd.length) { tot = Math.max(tot ?? 0, sT); if (sN != null) today = Math.max(today ?? 0, sN); }
   if (tot == null || document.querySelector(".hn-views-wrap")) return;
   const wrap = document.createElement("div"); wrap.className = "hn-views-wrap";
@@ -87,7 +87,20 @@ HUB.views = async () => {
     if (!open || loaded) return; loaded = true; box.innerHTML = '<div class="vc-empty">Đang tải…</div>';
     const d = await snapP;
     if (!d || !Array.isArray(d.days) || !d.days.length) { box.innerHTML = '<div class="vc-empty">Chưa có dữ liệu xu hướng.</div>'; return; }
-    const D = d.days.map(x => x.d < SINCE ? {...x, pre: true, n: null} : x), max = Math.max(1, ...D.map(x => x.n || 0)), W = 600, H = 120, bw = W / D.length;
+    const days = d.days.map(x => ({...x}));
+    if (days.length && days[days.length - 1].d < day) {
+      let t = new Date(days[days.length - 1].d + "T00:00:00Z");
+      for (let i = 0; i < 366; i++) {
+        t = new Date(t.getTime() + 864e5);
+        const k = t.toISOString().slice(0, 10);
+        if (k > day) break;
+        days.push({d: k, n: null});
+      }
+      days.splice(0, Math.max(0, days.length - 30));
+    }
+    const current = days.find(x => x.d === day);
+    if (current && today != null) current.n = Math.max(current.n || 0, today);
+    const D = days.map(x => x.d < SINCE ? {...x, pre: true, n: null} : x), max = Math.max(1, ...D.map(x => x.n || 0)), W = 600, H = 120, bw = W / D.length;
     const lab = s => { const [y, m, dd] = s.split("-"); return `${dd}/${m}`; };
     const desc = x => `${lab(x.d)}/${x.d.slice(0, 4)}: ${x.pre ? "trước khi bắt đầu đo (22/10/2026)" : x.n == null ? "chưa có số liệu" : nf.format(x.n) + " lượt xem"}`;
     const upd = String(d.updated || ""), updL = upd ? `${upd.slice(11, 16)} ${upd.slice(8, 10)}/${upd.slice(5, 7)}` : "";
@@ -100,7 +113,9 @@ HUB.views = async () => {
     box.innerHTML = `<div class="vc-h"><b>Lượt xem theo ngày</b><span>30 ngày gần nhất · ${nf.format(sum)} lượt${updL ? ` (bản chụp ${updL})` : ""}</span></div>
       <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Biểu đồ lượt xem 30 ngày">${bars}</svg>
       <div class="vc-x"><span>${lab(D[0].d)}</span><span class="vc-tip" aria-live="polite">${HINT}</span><span>${lab(D[D.length - 1].d)}</span></div>
-      <div class="vc-f">Theo giờ Việt Nam · biểu đồ là bản chụp lúc ${updL || "–"}${tot > sum ? `; nút ở trên đã có số trực tiếp mới hơn (${nf.format(tot)})` : ""}${D.some(x => x.pre) ? " · vạch mờ: chưa bắt đầu đo" : ""}</div>`;
+      <div class="vc-f">Theo giờ Việt Nam · biểu đồ là bản chụp lúc ${updL || "–"}${today != null ? '; hôm nay ' + nf.format(today) + ' lượt' : ''}${D.some(x => x.pre) ? " · vạch mờ: chưa bắt đầu đo" : ""}</div>`;
+    const rect = box.getBoundingClientRect();
+    if (rect.bottom > window.innerHeight || rect.top < 0) wrap.scrollIntoView({block: "nearest", behavior: "auto"});
     const tip = box.querySelector(".vc-tip");
     box.querySelectorAll(".vb").forEach(g => { const x = D[+g.dataset.k];
       const show = () => { box.querySelectorAll(".vb.on").forEach(e => e.classList.remove("on")); g.classList.add("on");
