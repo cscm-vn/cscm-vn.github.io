@@ -159,6 +159,7 @@ drv("chinastim",
 drv("hpg",
  "Rà soát 28/12: ngày 23/12, Hòa Phát miền Bắc tăng D10 CB300 từ 14.210 lên 15.120 đ/kg (+6,4%) và thép cuộn CB240 từ 14.920 lên 15.220 đ/kg (+2,0%). Đến 27/12, giá nội địa ổn định: Hòa Phát CB240 15.220 đ/kg, D10 CB300 15.120 đ/kg. Diễn biến này trái với giá thép Trung Quốc đang giảm nhẹ.",
  "vnsteel",title="Hòa Phát tăng giá thép xây dựng từ 23/12/2026; giá nội địa giữ ổn định đến 27/12")
+F["hpg"]["links"]=[y for y in F["hpg"]["links"] if y[1]!="https://steelonline.vn/price-list"]
 F["hpg"]["links"].insert(1,["SteelOnline 23/12/2026 – bảng giá thép","https://steelonline.vn/price-list"])
 drv("copper",
  "Rà soát 28/12: đồng LME giao ngay 23/12 là 11.843 USD/tấn, kỳ hạn 3 tháng 11.911 USD/tấn (18/12: giao ngay 11.866). Dự báo 2027 phân hóa: J.P. Morgan dự báo 11.000 USD/tấn trong nửa đầu năm, UBS 15.500 USD/tấn cuối năm; CICC dự báo 13.500–15.000 USD/tấn theo quý. Nguồn cung mỏ Chile vẫn chịu áp lực do mỏ già hóa và hàm lượng quặng giảm. Hàm ý: chốt cáp theo công thức LME, chia nhiều đợt.",
