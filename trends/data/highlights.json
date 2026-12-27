@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-27T09:28+07:00",
+ "built": "2026-12-27T18:46+07:00",
  "today": "2026-12-27",
  "news_since": "2026-12-26",
  "thresholds": {
@@ -31,7 +31,22 @@
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": 3.95,
+     "date": "2026-12-24",
+     "prev_date": "2026-12-23",
+     "price": 1472.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
     {
      "title": "Dự án ray đường sắt và thép đặc biệt 30.000 tỷ đồng của Hòa Phát tại Dung Quất được phê duyệt kết quả thẩm định ĐTM",
@@ -49,56 +64,41 @@
     }
    ],
    "n_news": 2,
-   "n_moves": 0,
-   "rank": 0.6,
+   "n_moves": 1,
+   "rank": 2.58,
    "link": "danh-muc.html?c=xd"
   },
   {
    "id": "mep",
    "name": "MEP",
    "icon": "⚡",
-   "prices": [
-    {
-     "id": "yf_aluminium",
-     "name": "Nhôm (COMEX Aluminum)",
-     "region": "",
-     "d1": 2.3,
-     "date": "2026-12-24",
-     "prev_date": "2026-12-23",
-     "price": 2735.5,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=yf_aluminium"
-    }
-   ],
+   "prices": [],
    "news": [
     {
+     "title": "Làm rõ nguyên nhân sự cố thang máy khách sạn khiến 7 du khách bị thương ở Vũng Tàu",
+     "url": "https://cafef.vn/lam-ro-nguyen-nhan-su-co-thang-may-khach-san-khien-7-du-khach-bi-thuong-o-vung-tau-188261227094808418.chn",
+     "date": "2026-12-27",
+     "score": 10.0,
+     "source": "CafeF Bất động sản"
+    },
+    {
+     "title": "Vụ rơi thang máy khách sạn khiến 7 du khách rơi từ tầng 9: Xác định nguyên nhân",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0hFYlhmVE5la0dXTlIydWdwcnkyR3ByVGxQVW9LbmhUd1FYcFlaTWNUazlSQ3ZSMGZRYkxxOUprNFgzZTd5MVNjUEhjc0RsNmdHbHpaNXhCWFJ0UVRyLS1Qc3F3VXBFbmh4N3FVZTZJdGlsU0txc185dXRjUC1VZUt5dEtOVVUxVFhuVXdIMXE3ZzhRWG9WRXM3YXBXMGJrcXFIVGRtV3ZtU25jTy1JQlI1WjNQUQ?oc=5",
+     "date": "2026-12-27",
+     "score": 8.0,
+     "source": "Phụ nữ Mới"
+    },
+    {
      "title": "Thang máy khách sạn rơi tự do ở Vũng Tàu, 7 người nhập viện",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjRkNjJ3ZjMxalVER0R2MTlKLU9vNi1zMHp4R1JXZjhyR1h1R1h6NF9vdzVQOHRUa296MUpHTDdPRHAzOEJSMmhhTHNFa0JGT05BZTg2S0R6QW52WVlYckRhMURkWXlna1p2UWszS3oybTRraXNHT0JKYW1RUjlkalhyS2hLUktSTVZ0XzJ5RnliX0J2eC1nUGtlTDVIdGw4YXViag?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmJ0TVJUUDByZVVGTnJfczJfZ0xTMVM2ckEwZmRyNGp3M2tNUy1ib3Uta1B6ZnBnSXNxZVo4cnFQLVpZYklIbTlLc3habndsRFduV3A3MUFCMjB1aDRCb29WUW5GMUJnTTAtYnJyUmkzaXlwcGhKUlMyUU1oOEpjLUpHbjE1VFNlTjAxUGozTTZPRXlneUtIdzJwTXBZUVNzYkE?oc=5",
      "date": "2026-12-27",
      "score": 8.0,
      "source": "CafeBiz"
-    },
-    {
-     "title": "Rơi thang máy khách sạn ở Vũng Tàu, 7 người trong một gia đình bị thương",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREdGQ05NZ3pvQVZ3UzZQQUpTXzBaMXRBZzY5QWlxTE9LSWJqdlpGalNkc2VhM2FkMVNUVVpQSkhLejlCOGo3TDluS0J4OUNJSURnSVBxbUI0c2U2MnBNNG5idDFuMmEzMnpJSWQ2amROQUhRcjUzakhwOTdTbzN4UWNlS2s3ZG9ONUpWN3p4S3l5cTNmd3FIMmdFR2tyQkdyVzg1S3ExV2Y1TjFEVGJ3S2Y3MDNvUVFtY0NzRGE5ZEE?oc=5",
-     "date": "2026-12-26",
-     "score": 7.7,
-     "source": "Báo Dân trí"
-    },
-    {
-     "title": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc2tJX3ZfUHpzTHNzZ2tsdHVmR2JyQ3k0WVB3RDM5bjVFTEtKWTVfOEJDcVlUQk5KVERhZjlTc2lNNmZ3UWdQZTZiN0ZOazlCeHJwN3hlQ2ZWZ1pSSy1lQUUzcV9QZUhidWhWX2hIc0lyZmZXNTZwMzBMdGowTmNRYUt1elo3S2Utak5Zblo2VjNGdw?oc=5",
-     "date": "2026-12-26",
-     "score": 7.7,
-     "source": "VnExpress"
     }
    ],
-   "n_news": 9,
-   "n_moves": 1,
-   "rank": 3.85,
+   "n_news": 12,
+   "n_moves": 0,
+   "rank": 3.0,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -191,11 +191,18 @@
      "date": "2026-12-26",
      "score": 5,
      "source": "Báo Công Thương"
+    },
+    {
+     "title": "THACO cùng nhà thầu Trung Quốc vừa hoàn thành hạng mục quan trọng tại tuyến metro hơn 55.000 tỷ đồng",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV1h3QW9EMllnakt3MzBUS3NQMUNDeHpZNGsxZUp5NDVZMVEzTTU1aGtrY25XdEw3bVEwbEFCRmhPVHFHMXVxMW5YVUZ3MWRvRWQ5NEI3ekdKdEFHY3RTYmhtQmF4dFFSNURyS1R5cE9zUEJDYnN6Z2IwdVM3UWhuRk9zQkI2QnN6NHBKQVlla0lBdUVmbVZpakJ5VzEzOF83XzhlV001ZzdrVTA1Y1U3NTRTNE5KODNPQ0lhUlVUVURPc1MxV0E4bU9BQTdMczZYWWc?oc=5",
+     "date": "2026-12-27",
+     "score": 4.0,
+     "source": "Người Quan Sát"
     }
    ],
-   "n_news": 2,
+   "n_news": 3,
    "n_moves": 0,
-   "rank": 0.6,
+   "rank": 0.9,
    "link": "danh-muc.html?c=tt"
   }
  ]
