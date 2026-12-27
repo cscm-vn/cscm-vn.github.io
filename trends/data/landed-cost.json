@@ -1,36 +1,38 @@
 {
  "schema_version": 1,
  "title": "So sánh landed cost Trung Quốc vs mua nội địa",
- "updated": "2026-10-22",
+ "updated": "2026-12-28",
  "fx": {
-  "usd_vnd": 25660,
-  "cny_vnd": 3836.0,
+  "usd_vnd": 25961,
+  "cny_vnd": 3817.6,
   "src": {
-   "name": "Bảng giá Hub (USD/VND) + open.er-api.com (USD/CNY)",
-   "url": "https://open.er-api.com/v6/latest/USD",
-   "date": "2026-10-22"
+   "name": "Bảng giá Hub (USD/VND) + Vietcombank (CNY/VND, chuyển khoản)",
+   "url": "https://www.vietcombank.com.vn/vi-VN/KHCN/Cong-cu-Tien-ich/Ty-gia",
+   "date": "2026-12-27"
   },
-  "asof": "2026-10-22T20:41",
-  "text": "USD/VND từ Bảng giá Hub · USD/CNY từ open.er-api.com"
+  "asof": "2026-12-28T06:39",
+  "text": "USD/VND từ open.er-api.com · CNY/VND Vietcombank (chuyển khoản) ngày 27/12/2026",
+  "cny_src": "Vietcombank (chuyển khoản)",
+  "cny_date": "2026-12-27"
  },
  "freight": {
   "hn": {
    "port": "Hải Phòng",
-   "d20": 1267,
-   "d40": 1689
+   "d20": 829,
+   "d40": 1230
   },
   "hcm": {
    "port": "Cát Lái (TP.HCM)",
-   "d20": 1432,
-   "d40": 1909
+   "d20": 899,
+   "d40": 1682
   },
   "text": "",
   "src": {
-   "name": "Rateseek – chào giá FCL Shanghai → Hải Phòng / TP.HCM (cập nhật 27/11/2026, hiệu lực 26/11–10/12)",
+   "name": "Rateseek – cước khởi điểm cảng–cảng Shanghai → Hải Phòng / TP.HCM (cập nhật 15/12/2026, hiệu lực đến 12/1/2027)",
    "url": "https://www.rateseek.cn/en/fcl/cnsha-vnhph",
-   "date": "2026-11-27"
+   "date": "2026-12-15"
   },
-  "note": "Rà soát 30/11/2026: trung bình chào giá 3 hãng trên Rateseek 27/11 – Shanghai → HP (COSCO, Wan Hai, RCL) 20GP 1.245–1.284 / 40HQ 1.660–1.712 USD; → TP.HCM (PIL, Wan Hai, T.S. Lines) 20GP 1.408–1.452 / 40HQ 1.877–1.935 USD. Đây là mức BẢO THỦ: Rateseek ghi giá có thể gồm phí đầu Trung Quốc (THC, chứng từ, seal) – với đơn FOB phần này do người bán chịu. Đối chiếu: SCFI 27/11 tuyến Viễn Đông → Đông Nam Á 1.208 USD/TEU (+4,86% tuần); bảng TSL 10/2026 thấp hơn (HP 20GP 650–830, 40HQ 1.060–1.560 USD). Hàng Phật Sơn/Quảng Đông xuất qua Thâm Quyến rẻ hơn nhiều: Shenzhen → HP 20GP 324–475, 40HQ 545–680 USD (Rateseek 28/11) – GIẢ ĐỊNH chung dùng mức Shanghai; xem độ nhạy 'cước ×2' và tự thay mức cước thực tế trong máy tính.",
+  "note": "Rà soát 28/12/2026: dùng cước khởi điểm cảng–cảng trên Rateseek ngày 15/12 – Shanghai → Hải Phòng 20GP 829 / 40HQ 1.230 USD; → TP.HCM 20GP 899 / 40HQ 1.682 USD (https://www.rateseek.cn/en/fcl/cnsha-vnsgn). Đây là GIẢ ĐỊNH mức thấp, có thể chưa gồm phụ phí; các hãng khác báo cao hơn (Shanghai → Hải Phòng 40GP: ASL 1.520, Maersk 1.647 USD). Mức trước (27/11, trung bình 3 hãng): Hải Phòng 1.267 / 1.689 USD; TP.HCM 1.432 / 1.909 USD. SCFI 25/12 = 3.881,20 điểm (+1,8% tuần). Tuyến từ Nam Trung Quốc (Rateseek 21/12): Nansha → Hải Phòng từ 313 USD, Shenzhen → Hải Phòng từ 412 USD. Kiểm tra thêm kịch bản 'cước ×2' và thay bằng cước thực tế trong máy tính.",
   "stale": false
  },
  "port": {
@@ -1405,368 +1407,368 @@
  "results": {
   "gach-6060": {
    "hn": {
-    "landed": 183783,
+    "landed": 188452,
     "local": 133796,
-    "saving": -0.3736,
+    "saving": -0.4085,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.4364,
-     "fx_dn": -0.3108,
-     "frt_x2": -0.5392,
-     "worst": -1.0328,
-     "best": 0.1452
+     "fx_up": -0.4731,
+     "fx_dn": -0.3439,
+     "frt_x2": -0.5962,
+     "worst": -1.0803,
+     "best": 0.1207
     }
    },
    "hcm": {
-    "landed": 183251,
+    "landed": 189083,
     "local": 133796,
-    "saving": -0.3696,
+    "saving": -0.4132,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.4328,
-     "fx_dn": -0.3064,
-     "frt_x2": -0.5424,
-     "worst": -1.0278,
-     "best": 0.1483
+     "fx_up": -0.4786,
+     "fx_dn": -0.3478,
+     "frt_x2": -0.6168,
+     "worst": -1.0862,
+     "best": 0.117
     }
    }
   },
   "gach-8080": {
    "hn": {
-    "landed": 245047,
+    "landed": 250852,
     "local": 236111,
-    "saving": -0.0378,
+    "saving": -0.0624,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.0859,
-     "fx_dn": 0.0102,
-     "frt_x2": -0.1472,
-     "worst": -1.1283,
-     "best": 0.3382
+     "fx_up": -0.1117,
+     "fx_dn": -0.0131,
+     "frt_x2": -0.1864,
+     "worst": -1.1695,
+     "best": 0.3201
     }
    },
    "hcm": {
-    "landed": 244436,
+    "landed": 251596,
     "local": 236111,
-    "saving": -0.0353,
+    "saving": -0.0656,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.0836,
-     "fx_dn": 0.013,
-     "frt_x2": -0.1494,
-     "worst": -1.125,
-     "best": 0.3403
+     "fx_up": -0.1154,
+     "fx_dn": -0.0158,
+     "frt_x2": -0.2001,
+     "worst": -1.1736,
+     "best": 0.3174
     }
    }
   },
   "bon-cau": {
    "hn": {
-    "landed": 1593744,
+    "landed": 1603417,
     "local": 2291667,
-    "saving": 0.3045,
+    "saving": 0.3003,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.2712,
-     "fx_dn": 0.3379,
-     "frt_x2": 0.2462,
-     "worst": -0.1157,
-     "best": 0.6013
+     "fx_up": 0.2668,
+     "fx_dn": 0.3339,
+     "frt_x2": 0.2449,
+     "worst": -0.1239,
+     "best": 0.5994
     }
    },
    "hcm": {
-    "landed": 1595422,
+    "landed": 1643104,
     "local": 2291667,
-    "saving": 0.3038,
+    "saving": 0.283,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.2703,
-     "fx_dn": 0.3374,
-     "frt_x2": 0.2417,
-     "worst": -0.1166,
-     "best": 0.6008
+     "fx_up": 0.2484,
+     "fx_dn": 0.3176,
+     "frt_x2": 0.2072,
+     "worst": -0.1454,
+     "best": 0.5871
     }
    }
   },
   "lavabo": {
    "hn": {
-    "landed": 738973,
+    "landed": 744712,
     "local": 694444,
-    "saving": -0.0641,
+    "saving": -0.0724,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.1163,
-     "fx_dn": -0.012,
-     "frt_x2": -0.1283,
-     "worst": -0.4176,
-     "best": 0.3477
+     "fx_up": -0.1249,
+     "fx_dn": -0.0198,
+     "frt_x2": -0.1334,
+     "worst": -0.4291,
+     "best": 0.343
     }
    },
    "hcm": {
-    "landed": 739532,
+    "landed": 757941,
     "local": 694444,
-    "saving": -0.0649,
+    "saving": -0.0914,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.1173,
-     "fx_dn": -0.0126,
-     "frt_x2": -0.1333,
-     "worst": -0.4185,
-     "best": 0.3471
+     "fx_up": -0.1451,
+     "fx_dn": -0.0378,
+     "frt_x2": -0.1748,
+     "worst": -0.4521,
+     "best": 0.3298
     }
    }
   },
   "voi-lavabo": {
    "hn": {
-    "landed": 845773,
+    "landed": 856139,
     "local": 1056481,
-    "saving": 0.1994,
+    "saving": 0.1896,
     "verdict": "can-nhac",
     "sens": {
-     "fx_up": 0.1595,
-     "fx_dn": 0.2394,
-     "frt_x2": 0.1958,
-     "worst": -0.3266,
-     "best": 0.5543
+     "fx_up": 0.1492,
+     "fx_dn": 0.23,
+     "frt_x2": 0.1855,
+     "worst": -0.3427,
+     "best": 0.5488
     }
    },
    "hcm": {
-    "landed": 845585,
+    "landed": 856154,
     "local": 1056481,
-    "saving": 0.1996,
+    "saving": 0.1896,
     "verdict": "can-nhac",
     "sens": {
-     "fx_up": 0.1597,
-     "fx_dn": 0.2395,
-     "frt_x2": 0.1958,
-     "worst": -0.3264,
-     "best": 0.5544
+     "fx_up": 0.1492,
+     "fx_dn": 0.23,
+     "frt_x2": 0.1851,
+     "worst": -0.3427,
+     "best": 0.5488
     }
    }
   },
   "tu-bep": {
    "hn": {
-    "landed": 2834134,
+    "landed": 2847165,
     "local": 5625000,
-    "saving": 0.4962,
+    "saving": 0.4938,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.4768,
-     "fx_dn": 0.5155,
-     "frt_x2": 0.4602,
-     "worst": 0.322,
-     "best": 0.6355
+     "fx_up": 0.4744,
+     "fx_dn": 0.5133,
+     "frt_x2": 0.4597,
+     "worst": 0.3181,
+     "best": 0.6344
     }
    },
    "hcm": {
-    "landed": 2835592,
+    "landed": 2906111,
     "local": 5625000,
-    "saving": 0.4959,
+    "saving": 0.4834,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.4764,
-     "fx_dn": 0.5154,
-     "frt_x2": 0.4576,
-     "worst": 0.3217,
-     "best": 0.6352
+     "fx_up": 0.4633,
+     "fx_dn": 0.5034,
+     "frt_x2": 0.4366,
+     "worst": 0.3063,
+     "best": 0.625
     }
    }
   },
   "khoa-dien-tu": {
    "hn": {
-    "landed": 1534796,
+    "landed": 1553910,
     "local": 3272727,
-    "saving": 0.531,
+    "saving": 0.5252,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.5078,
-     "fx_dn": 0.5543,
-     "frt_x2": 0.5279,
-     "worst": 0.2593,
-     "best": 0.6214
+     "fx_up": 0.5016,
+     "fx_dn": 0.5488,
+     "frt_x2": 0.5217,
+     "worst": 0.2502,
+     "best": 0.6166
     }
    },
    "hcm": {
-    "landed": 1534346,
+    "landed": 1553994,
     "local": 3272727,
-    "saving": 0.5312,
+    "saving": 0.5252,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.5079,
-     "fx_dn": 0.5545,
-     "frt_x2": 0.5279,
-     "worst": 0.2595,
-     "best": 0.6215
+     "fx_up": 0.5016,
+     "fx_dn": 0.5488,
+     "frt_x2": 0.5213,
+     "worst": 0.2502,
+     "best": 0.6166
     }
    }
   },
   "den-downlight": {
    "hn": {
-    "landed": 41105,
+    "landed": 41798,
     "local": 87818,
-    "saving": 0.5319,
+    "saving": 0.524,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.5098,
-     "fx_dn": 0.5541,
-     "frt_x2": 0.5099,
-     "worst": 0.3943,
-     "best": 0.672
+     "fx_up": 0.5015,
+     "fx_dn": 0.5466,
+     "frt_x2": 0.499,
+     "worst": 0.3848,
+     "best": 0.6659
     }
    },
    "hcm": {
-    "landed": 41011,
+    "landed": 41805,
     "local": 87818,
-    "saving": 0.533,
+    "saving": 0.524,
     "verdict": "co-hoi",
     "sens": {
-     "fx_up": 0.5108,
-     "fx_dn": 0.5552,
-     "frt_x2": 0.51,
-     "worst": 0.3954,
-     "best": 0.6731
+     "fx_up": 0.5013,
+     "fx_dn": 0.5466,
+     "frt_x2": 0.4968,
+     "worst": 0.3847,
+     "best": 0.6658
     }
    }
   },
   "san-spc": {
    "hn": {
-    "landed": 171669,
+    "landed": 174609,
     "local": 208333,
-    "saving": 0.176,
+    "saving": 0.1619,
     "verdict": "can-nhac",
     "sens": {
-     "fx_up": 0.136,
-     "fx_dn": 0.216,
-     "frt_x2": 0.1372,
-     "worst": -0.4981,
-     "best": 0.5358
+     "fx_up": 0.1211,
+     "fx_dn": 0.2026,
+     "frt_x2": 0.1179,
+     "worst": -0.5216,
+     "best": 0.5268
     }
    },
    "hcm": {
-    "landed": 171276,
+    "landed": 174641,
     "local": 208333,
-    "saving": 0.1779,
+    "saving": 0.1617,
     "verdict": "can-nhac",
     "sens": {
-     "fx_up": 0.1378,
-     "fx_dn": 0.218,
-     "frt_x2": 0.1374,
-     "worst": -0.4957,
-     "best": 0.5373
+     "fx_up": 0.1208,
+     "fx_dn": 0.2027,
+     "frt_x2": 0.114,
+     "worst": -0.5218,
+     "best": 0.5267
     }
    }
   },
   "pin-mat-troi": {
    "hn": {
-    "landed": 3112,
+    "landed": 3143,
     "local": 3093,
-    "saving": -0.0064,
+    "saving": -0.0163,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.0562,
-     "fx_dn": 0.0434,
-     "frt_x2": -0.0352,
-     "worst": -0.101,
-     "best": 0.146
+     "fx_up": -0.0665,
+     "fx_dn": 0.034,
+     "frt_x2": -0.0436,
+     "worst": -0.1119,
+     "best": 0.1378
     }
    },
    "hcm": {
-    "landed": 3113,
+    "landed": 3169,
     "local": 3093,
-    "saving": -0.0065,
+    "saving": -0.0245,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.0563,
-     "fx_dn": 0.0434,
-     "frt_x2": -0.0371,
-     "worst": -0.1011,
-     "best": 0.1459
+     "fx_up": -0.0753,
+     "fx_dn": 0.0262,
+     "frt_x2": -0.062,
+     "worst": -0.1206,
+     "best": 0.1298
     }
    }
   },
   "kinh-hop-lowe": {
    "hn": {
-    "landed": 990391,
+    "landed": 998604,
     "local": 1140000,
-    "saving": 0.1312,
+    "saving": 0.124,
     "verdict": "can-nhac",
     "sens": {
-     "fx_up": 0.089,
-     "fx_dn": 0.1735,
-     "frt_x2": 0.0875,
-     "worst": -0.0752,
-     "best": 0.3059
+     "fx_up": 0.0814,
+     "fx_dn": 0.1666,
+     "frt_x2": 0.0825,
+     "worst": -0.0845,
+     "best": 0.3005
     }
    },
    "hcm": {
-    "landed": 990625,
+    "landed": 1013003,
     "local": 1140000,
-    "saving": 0.131,
+    "saving": 0.1114,
     "verdict": "can-nhac",
     "sens": {
-     "fx_up": 0.0887,
-     "fx_dn": 0.1734,
-     "frt_x2": 0.0845,
-     "worst": -0.0754,
-     "best": 0.3057
+     "fx_up": 0.0681,
+     "fx_dn": 0.1547,
+     "frt_x2": 0.0546,
+     "worst": -0.0983,
+     "best": 0.2888
     }
    }
   },
   "da-granite": {
    "hn": {
-    "landed": 739338,
+    "landed": 752808,
     "local": 370000,
-    "saving": -0.9982,
+    "saving": -1.0346,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -1.0954,
-     "fx_dn": -0.901,
-     "frt_x2": -1.11,
-     "worst": -2.3112,
-     "best": -0.2122
+     "fx_up": -1.1336,
+     "fx_dn": -0.9356,
+     "frt_x2": -1.1613,
+     "worst": -2.3671,
+     "best": -0.237
     }
    },
    "hcm": {
-    "landed": 737418,
+    "landed": 753057,
     "local": 370000,
-    "saving": -0.993,
+    "saving": -1.0353,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -1.0905,
-     "fx_dn": -0.8956,
-     "frt_x2": -1.1096,
-     "worst": -2.3043,
-     "best": -0.208
+     "fx_up": -1.1348,
+     "fx_dn": -0.9357,
+     "frt_x2": -1.1727,
+     "worst": -2.368,
+     "best": -0.2375
     }
    }
   },
   "may-phat-500": {
    "hn": {
-    "landed": 973611990,
+    "landed": 983815100,
     "local": 807500000,
-    "saving": -0.2057,
+    "saving": -0.2183,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.2651,
-     "fx_dn": -0.1463,
-     "frt_x2": -0.2269,
-     "worst": -0.737,
-     "best": 0.0601
+     "fx_up": -0.2784,
+     "fx_dn": -0.1583,
+     "frt_x2": -0.2385,
+     "worst": -0.7556,
+     "best": 0.0504
     }
    },
    "hcm": {
-    "landed": 973671994,
+    "landed": 988736950,
     "local": 807500000,
-    "saving": -0.2058,
+    "saving": -0.2244,
     "verdict": "noi-dia",
     "sens": {
-     "fx_up": -0.2653,
-     "fx_dn": -0.1463,
-     "frt_x2": -0.2283,
-     "worst": -0.737,
-     "best": 0.06
+     "fx_up": -0.2849,
+     "fx_dn": -0.164,
+     "frt_x2": -0.252,
+     "worst": -0.7625,
+     "best": 0.045
     }
    }
   }
  },
- "built": "2026-10-22T23:01+07:00"
+ "built": "2026-12-28T06:39+07:00"
 }
