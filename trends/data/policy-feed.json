@@ -1,6 +1,6 @@
 {
 "schema_version": 1,
-"updated": "2026-12-29T06:38+07:00",
+"updated": "2026-12-29T06:48+07:00",
 "window_days": 30,
 "topics": {
 "dat-dai": "Đất đai",
@@ -252,8 +252,8 @@
 "Google News: nghị định Luật Đất đai when:14d": 41,
 "Google News: bảng giá đất Hà Nội TP.HCM when:14d": 13,
 "Google News: thông tư Bộ Xây dựng mới when:14d": 10,
-"Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d": 11,
-"Google News: Luật Nhà ở chung cư nghị định when:14d": 13,
+"Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d": 10,
+"Google News: Luật Nhà ở chung cư nghị định when:14d": 12,
 "Google News: thời hạn sở hữu chung cư when:30d": 16,
 "Google News: Luật Kinh doanh bất động sản nghị định when:14d": 16,
 "Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 3,
@@ -262,7 +262,7 @@
 "Google News: Luật Địa chất và Khoáng sản nghị định when:14d": 6,
 "Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d": 3,
 "Google News: mỏ đá mỏ đất san lấp cấp phép when:14d": 1,
-"Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 11,
+"Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 12,
 "Google News: dự thảo nghị định bất động sản lấy ý kiến when:14d": 14,
 "Google News: Masterise Homes when:30d": 0,
 "Google News: thành lập thành phố trực thuộc trung ương nghị quyết Quốc hội when:30d": 0,
@@ -273,14 +273,14 @@
 "Google News: hợp đồng BT thanh toán bằng quỹ đất nghị định when:30d": 4,
 "Google News: nghị định PPP sửa đổi hợp đồng BOT BT when:30d": 1,
 "Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d": 2,
-"Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 11,
+"Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 9,
 "Google News: giải ngân vốn đầu tư công Thủ tướng công điện nghị định when:30d": 1,
 "Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 13,
 "Google News: lựa chọn nhà đầu tư PPP đấu thầu qua mạng when:30d": 3,
 "Google News: dự án PPP cao tốc đường sắt cơ chế chính sách mới when:30d": 2,
 "Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d": 18,
-"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 76,
-"Google News: site:moc.gov.vn when:30d": 20,
+"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 75,
+"Google News: site:moc.gov.vn when:30d": 19,
 "Google News: site:xaydung.gov.vn when:30d": 0,
 "Google News: site:cafeland.vn chính sách when:14d": 8,
 "Google News: site:baochinhphu.vn nhà ở OR đất đai when:14d": 4,
@@ -1655,7 +1655,13 @@
 },
 "theme": "kd-bds:2",
 "cluster": "theme:kd-bds:2",
-"cluster_label": "Giá đất & tiền sử dụng đất · Kinh doanh BĐS"
+"cluster_label": "Giá đất & tiền sử dụng đất · Kinh doanh BĐS",
+"also": [
+{
+"source": "Báo Hà Tĩnh",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTnpoa3RrMllMcTFrMFdzTjJ4NThIVjRSbFdZdHNSZm04d19SbWhGdHBLeUN0RHdxVHpOYVdxOTJCaEJBU1ZQSGtnYllxcGZybXRReU5fTWljZDcxTXk2LWpwVGZZeFhVVzN5dzVQakg3RjBFbDhYdkZaQWpkUV84Z1psaDlRcVNPbGNRUHRiSk1jT0N6dWc?oc=5"
+}
+]
 },
 {
 "id": "8189a1500189",
@@ -2339,11 +2345,10 @@
 "dyn": 0,
 "rec": 20
 },
+"theme": "dat-dai:2",
+"cluster": "theme:dat-dai:2",
+"cluster_label": "Giá đất & tiền sử dụng đất",
 "also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRHdidWM4RzRBMlRoV3lKUXhEY05lWWRmWnlEUUM3NlRoVkNRUmswN2M3NDlucHFVcUVIcEVWRVdCazVFMVljczZ2VXlGSUFjMzRac2JieVA2a3ZibFBiQUJnTVo5NU1uVE1LR3hJczdhRlhkUExHaG9zWmVmMHN6NXZ4RUQ4UlA4WXR2VnZfdGh1Z0M5R0t6czRLcmJ1WjNKX2tsVjFxOWJLcy1ucmpwYTVJU1hsb3QtLWpOemtnaFg2MC1icS0temlrXzJFUFhOVlpIUHNTRy1yQ0E?oc=5"
-},
 {
 "source": "Thư Viện Pháp Luật",
 "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYjFjdVJLQmhfOGl5NnJOYzFoaXBPQ3BQZDRvaC1vNlc2cVR6ZFozSUJrZmM4VGpjbHhBajA5SDZYY09RQzZfS2F4LVJFVDdXaFA2c1FRT3VtZmt4WkFkb29JRExVX1ZEc3E4X1RqSVktLVV2UkpZZjI2empTaXU5T3QzOUhRWWx0SzI0aE93cThnWi12WGlJc0dfWTVaNEloX2NMUUozMFNybjdxNVpjTjlRSGk3MnRKakM4T3ZFdkhoRkcyMEhqZ0prdHpxRXh2dTZocW5mZEpJaTJTT0F1WUN3?oc=5"
@@ -2355,11 +2360,12 @@
 {
 "source": "Thư Viện Pháp Luật",
 "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMU1LUU5qdnhibERGWEtsVHFlcWp0MWhaZV8xZmd4cnJxWmNmYThuMmpEMThydVRPOWtQTHA0ZVVzcGFYbE5vZmZFWk5mZXpmUXRmd21pNkxaYnNNM0ZJVEp6STlBMWpJSkhSUEFPX21DeEs5Nl80TlB4RFc3bk1UTUEyYk9JY3RZc3R0NG5TTFR3QkJvSG1MLXRWcWlHMlRDS2FmZkZra1p0YWxORmxFN3BWSVM0WUdTNkdVWjNwUm4yYWlFVk9YR1NQRWo3TmNnS0dKVWtFeEdYNkk?oc=5"
+},
+{
+"source": "Thư Viện Pháp Luật",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcERSR3BDUUxqRGREWjhGRzBXS0Fob3d6X0JJOWxIWi1mVUt6NFZva1Q4ZXRJUHU2VjB5SnY4RmhfWGV6cDhSUlQ0LVFxNC0zOUdsZndfZDlQdW9EdGJOSlI0VV9ibmJQT1RhbTVvTjYxN3k5a21jQ1JVUlU0RWppRTV4MG9sUThjVzFmd0VQMWpsQWdVU0U1Y04yS1ducTZ4UVkybXNVQXFjRXlXYkJtMlZ6aWR1UktOejlnNFI3TW5pMTZENE5KdGs4QVNoZWstNDZ0dm8wcEhqTnhfbmk0WktB?oc=5"
 }
-],
-"theme": "dat-dai:2",
-"cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất"
+]
 },
 {
 "id": "22e2f2590f61",
@@ -4161,15 +4167,15 @@
 "dyn": 18,
 "rec": 18
 },
+"theme": "dat-dai:None",
+"cluster": "topic:dat-dai",
+"cluster_label": "Đất đai",
 "also": [
 {
 "source": "Báo Nông nghiệp và Môi trường",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTG45ZDJqWFU0X1k2Z094d21pMHZLSDZ2dnhRbVlWeGRfZTRtYVNCajJzNE5STDNFQUhyWEwtLVJqY2xtVUFBMkQ2N0hvcGJyZUN5eUtJTXdNNHZXWU5SSjVqUklyY0ktZEhLN3BYcTNYZ3djOGdBS2hSZkhveTlHeURzUHRGNUlIeG9OcnVtMUNqTHZILWJCMVpFaUNoWHpNNWx6SEcwb2lpanZBaFZIV0RXYw?oc=5"
 }
-],
-"theme": "dat-dai:None",
-"cluster": "topic:dat-dai",
-"cluster_label": "Đất đai"
+]
 },
 {
 "id": "6b3afde61202",
@@ -5358,28 +5364,6 @@
 "cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
-"id": "30ed67ff5c89",
-"title": "TP. Hồ Chí Minh tăng tốc triển khai Luật Đất đai 2026, bảo đảm hồ sơ không gián đoạn",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcUdPX1doajY1SzE1MmZtRzd6UVhWQTg1a0xtWnVaU0lJVHhwdnNHSF9mVnJwZFc2QVNveFk4TTdCQmpSdE5GX2U2dzliYldWWE5GLTZ3dDN2M1BNV0d6VlRzZXJIYnA2Rjc4VExUVEZqWVVJdFNMS3BfSlBmcW12UEp1Ri14NHlwY0otMElUODJzc1FFWXlGUTRNcWRyN0VDTWdRMGJKTFBMMlh4ODFhbGVESy1jb01DdUpsWGJLQ2V6QQ?oc=5",
-"source": "Tạp chí Doanh nghiệp và Hội nhập",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-12-25T12:46+07:00",
-"found": "2026-12-25T19:05+07:00",
-"score": 33,
-"why": "Áp dụng tại TP.HCM (thị trường dự án)",
-"parts": {
-"rel": 7,
-"dyn": 8,
-"rec": 18
-},
-"theme": "dat-dai:12",
-"cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai"
-},
-{
 "id": "b0e11391017e",
 "title": "Góp ý quy định chi tiết hướng dẫn thi hành Luật Đất đai",
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNnJ0MU10WEJJX25rZ29pd0VuZEREOVNoWG8tQXhXMURtRVZKY25HTUJvSWFQSFZwTUdtQUdXYkN5STV6Nm5uNXJpWHVBUTkxMWpUdk54RGc0eG5LZVM3c0pUVEhqankwZGZoaV83VFgybUhGbEotQXRVUnBVZWRFUjJnYzl3YUZpUG1qU1ExcHY3dEhxWDFUbXBKT2_SAaIBQVVfeXFMUDc5dC1waE9xY3p6VnpkOVNhMHNYUjFKR3ZlSmRPWXlDdy1DVkJCaXBHanlHeXVZYm50NVhVR0tWOEpmd20xLVIzamZXSVRMMjVraVo4X0dnTzkyN1RFWTNqSUJWM1p0akVaMmx2R3gtMEptdjdlRGJhSVdMZm1YRm43LUxhN2l6ZWZyM0NPMlljNi1MUFEyVTFoejkxcXVLNUpR?oc=5",
@@ -5688,6 +5672,28 @@
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
 "cluster_label": "Giá đất & tiền sử dụng đất"
+},
+{
+"id": "30ed67ff5c89",
+"title": "TP. Hồ Chí Minh tăng tốc triển khai Luật Đất đai 2026, bảo đảm hồ sơ không gián đoạn",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcUdPX1doajY1SzE1MmZtRzd6UVhWQTg1a0xtWnVaU0lJVHhwdnNHSF9mVnJwZFc2QVNveFk4TTdCQmpSdE5GX2U2dzliYldWWE5GLTZ3dDN2M1BNV0d6VlRzZXJIYnA2Rjc4VExUVEZqWVVJdFNMS3BfSlBmcW12UEp1Ri14NHlwY0otMElUODJzc1FFWXlGUTRNcWRyN0VDTWdRMGJKTFBMMlh4ODFhbGVESy1jb01DdUpsWGJLQ2V6QQ?oc=5",
+"source": "Tạp chí Doanh nghiệp và Hội nhập",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-12-25T12:46+07:00",
+"found": "2026-12-25T19:05+07:00",
+"score": 32,
+"why": "Áp dụng tại TP.HCM (thị trường dự án)",
+"parts": {
+"rel": 7,
+"dyn": 8,
+"rec": 17
+},
+"theme": "dat-dai:12",
+"cluster": "law:luat-dat-dai",
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "8151ffaadd38",
