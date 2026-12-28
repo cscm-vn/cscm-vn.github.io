@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "built": "2026-12-28T21:06+07:00",
- "today": "2026-12-28",
- "news_since": "2026-12-27",
+ "built": "2026-12-29T06:38+07:00",
+ "today": "2026-12-29",
+ "news_since": "2026-12-28",
  "thresholds": {
   "world": {
    "abs_pct": 2.0,
@@ -22,42 +22,57 @@
   }
  },
  "top": [
+  "xd",
   "mep",
-  "tt",
-  "xd"
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": 5.35,
+     "date": "2026-12-28",
+     "prev_date": "2026-12-24",
+     "price": 1497.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    }
+   ],
    "news": [
+    {
+     "title": "JFE Steel bán toàn bộ cổ phần, rút khỏi dự án thép Formosa Hà Tĩnh",
+     "url": "thi-truong.html#c4b41bcd7faf",
+     "date": "2026-12-28",
+     "score": 13,
+     "source": "Mysteel, 28/12/2026"
+    },
     {
      "title": "Giá thép hôm nay 28/12: Triển vọng nguồn cung gây sức ép lên giá quặng sắt",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHN0SEpKdi13SnpyamhGSTY3YnA0VkYwN0pOYlFlSEJ3N1pZcHpvaUJSazlHeHdIR2pGNnBnS0xQVWhTdm9IN3VzMjVaN3VJXzlBVkxQcmJDM0Z1UWhybGJ1MklXWV94REZlNmRlbHo2U215M25ObENYSmJvNWVxaWE3RkxNbXJtLXNNQWNiNHRaaTRSV2pCYUR1Zk5OekNIZzMxVWEzcXpTcFdTNlNIdTJsZGc3ZFZfa2RoVg?oc=5",
      "date": "2026-12-28",
-     "score": 12.0,
+     "score": 11.7,
      "source": "Thuonghieucongluan.com.vn"
     },
     {
      "title": "Giá thép hôm nay 28/12: Quặng sắt chịu áp lực từ dự báo dư cung năm 2027",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXJPRTR3eWtEUEpFLUZMWG5zbEpuNzF1eU9OWUl2Z3VmYnY2RXdnc3dxcDl6YWlJaWRELV9lNGhuU0k0cXF4NFRqbDRhMy1JeFNiSVZWTk1NS0FxTkJiOEpJOUU4YW90VVhwcnlzdkRLZXBERXU5NzdUYzMzTmVTU3pVR2JlSjVGSTdQLV9aY2R1d3k3d3BMeHJmUlYzV0ZTQS1vb2FNUlA1eE9YbFJWM3BR?oc=5",
      "date": "2026-12-28",
-     "score": 10.0,
+     "score": 9.7,
      "source": "VietnamBiz"
-    },
-    {
-     "title": "Giá thép hôm nay 28/12/2026: Quặng sắt chịu sức ép dư cung năm 2027",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlMyWXBwa1RYdE51cGE4b18ta2dQYlFyLUVFTm1SRjZyaThQR1FiazVibDRIYTRqUzVRUUx5UWswdHh2dlk3RGpRWE1xc3FJMUZJa2MzbU9Oc0N4UjNwM0d3c3B6bU9TMDl3ZEJfM2tDeF80alN4OVlyam9JLVFFWHBRSGhuUk11NUl0czVkQ1BSZ01ldkVTRDE0TXBaX1p0dnphTUZJcGttQQ?oc=5",
-     "date": "2026-12-28",
-     "score": 8.0,
-     "source": "Tạp chí Doanh nghiệp và Hội nhập"
     }
    ],
-   "n_news": 3,
-   "n_moves": 0,
-   "rank": 0.9,
+   "n_news": 4,
+   "n_moves": 1,
+   "rank": 3.88,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -66,46 +81,32 @@
    "icon": "⚡",
    "prices": [
     {
-     "id": "lme_aluminium",
-     "name": "Nhôm LME",
+     "id": "yf_aluminium",
+     "name": "Nhôm (COMEX Aluminum)",
      "region": "",
-     "d1": -4.08,
-     "date": "2026-12-24",
-     "prev_date": "2026-12-23",
-     "price": 2657.0,
+     "d1": -5.44,
+     "date": "2026-12-28",
+     "prev_date": "2026-12-27",
+     "price": 2500.75,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=lme_aluminium"
+     "url": "mat-hang.html?id=yf_aluminium"
     }
    ],
    "news": [
     {
-     "title": "Làm rõ nguyên nhân sự cố thang máy khách sạn khiến 7 du khách bị thương ở Vũng Tàu",
-     "url": "https://cafef.vn/lam-ro-nguyen-nhan-su-co-thang-may-khach-san-khien-7-du-khach-bi-thuong-o-vung-tau-188261227094808418.chn",
-     "date": "2026-12-27",
-     "score": 9.7,
-     "source": "CafeF Bất động sản"
-    },
-    {
-     "title": "LME Cuts Aluminium Backwardation Cap on 24 December 2026",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3M2YUJwdkFJUnBlTzkzSHBPZ0JCMkFNeEFWdUZzSGd4Y1lBeGF3UlJ6VjVNN0lRZF9EYnc2OS1scVcwVzNrdXBaQzc4NUlrd29OZ2xiRXZ2alNtOEpGblFjbFRBWXBfMmFPQWF0M0JoRjFnLXNlcFhtUG1kaHNxZmxmb0dpUjdWdkxpcFJDU2wzZkRsMFBmT1hwRQ?oc=5",
-     "date": "2026-12-27",
-     "score": 8.7,
-     "source": "Admirals"
-    },
-    {
-     "title": "Nguyên nhân thang máy khách sạn ở Vũng Tàu rơi tự do khiến nhiều người bị thương",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVDdFN25HQ2RILTZfT0xrWmJOYlNiUVRDbWoxdmt2TUdGQVUxa19FWEZNRzNTYjVVSDl2YjFNN2l5X01yemVfbEZ2T1RMNWZ3ZzQ3ZjhXM1JMMzBPNnBYUm1mQldnRlZYMXUzSm54Z0lDRVg1VDdTMWMxN0FROHMwYjRWcFlnNjFOWFdldDd5N016LVRoaUNDZzhVUkNTcVRtMmRJbTJUaEVWa2ktRnZOc2RtNW9VRlRxWGE1Q0U0MXRwWUZ3ZHhEbm9MRDdnR0d2eDF0dkRR?oc=5",
-     "date": "2026-12-27",
-     "score": 7.7,
-     "source": "Tin tức 24h"
+     "title": "Japan's primary aluminium buyers negotiate a $125/t premium for Q1 2027",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOakNJbnY2enVqZFZGVjI0T2ZKOTVWS0ZpdWQ4WnlJLUt0LWlVYVQzNUQ1cTE1T3VFOThQdTg1dTRVVVB0OW16dmJWOGphcTUyV25nMW5Oay1ZSnpvRm5xNnRjVTc2UGRyZEJldl9iWlVpMnpDZnRWMXFnZzZmdngzeXF1VEdudXhkR25Wb0QtRHlpUFpSSjdpaWRIR2dEbjVseW8wU01mR1JCdHc?oc=5",
+     "date": "2026-12-28",
+     "score": 6.7,
+     "source": "AL Circle"
     }
    ],
-   "n_news": 10,
+   "n_news": 1,
    "n_moves": 1,
-   "rank": 5.04,
+   "rank": 3.02,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -170,30 +171,30 @@
    "prices": [],
    "news": [
     {
-     "title": "Vinhomes dự kiến xây 86 tòa chung cư tại khu đô thị Bình Minh – Tam Hưng, phía Nam Hà Nội",
-     "url": "thi-truong.html#d838e6e0fa59",
-     "date": "2026-12-27",
-     "score": 10,
-     "source": "Vietstock – Vinhomes dự kiến xây 86 tòa chung cư, 27/12/2026"
+     "title": "Bộ Xây dựng: Sản xuất vật liệu xây dựng năm 2026 ước tăng 14%; đất đắp và đá vẫn thiếu cục bộ",
+     "url": "thi-truong.html#faec79ca8358",
+     "date": "2026-12-28",
+     "score": 13,
+     "source": "Vietstock, 28/12/2026"
     },
     {
-     "title": "Tăng tiền công hơn 20%, nhà thầu vẫn khó tuyển đủ lao động",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjg5ZGJiSHpUQ1FUR01xNFEtZmVCY0lJLTh3MzlUNWpRU29XX0ZMTDJZUV9XTEpQMDEwYk8xTEoyRUtqUjEyNl9kU2QwcWthNHBHbWZjaHd5T0FycE5kREgyRU9ILVNINElzNGJ1bmliQU43d2RuTWttSC1faFFtZno1TEhIM2RWSGhwQ1FuNlg2S3BNblQycHV3?oc=5",
+     "title": "Phân tích sản phẩm Longfor: thiết kế cảnh quan và không gian cộng đồng tại Trùng Khánh, Thâm Quyến, Thượng Hải",
+     "url": "thi-truong.html#949648f3dce5",
      "date": "2026-12-28",
-     "score": 5.0,
-     "source": "VTV.vn"
+     "score": 13,
+     "source": "新浪财经, 28/12/2026"
     },
     {
-     "title": "4 giờ 35 phút sáng, Thaco cùng nhà thầu Trung Quốc làm xong bức tường ngầm sâu 42m, mở đường cho 2 máy đào hầm của tuyến metro 55.179 tỷ đồng",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdURmUmlrSlVYemRlekh0Rlk1b1BNb1h2XzdtUG1PcmNteUc5U3BxNnZKRTY1Z2otczlBaWlXLVkxMm5UZV8zZEFzSkw2M0VHUGFta1B2ZjNORUtTeG5lVEdNTTBRSk1iTnBOWTRkVmJ1bElwUEg1WUFrMnNhbG5EaThRU2FNTDBiRzAtVk96RHNlWDQxYzZsRkIxQ1RYUzctbU5mYjliY1ljZ2xJRGJlVlU3a1Z4UGxJeDI5Y0cwMGJUeW1BVzFxdVBsMTZYMm14RWZHckVOSlVyMWNvWmhiNTJ0ZlBRdWc3WWhfb0Y1NUtnLVJxaVhQcUhrZklnMTR5eHA5c2dSSWJwQQ?oc=5",
+     "title": "Vinhomes Global Gate Hạ Long huy động khoảng 9.000 công nhân, dự kiến bàn giao nhà phố 60 m² trong quý I/2027",
+     "url": "thi-truong.html#30fadc016a0b",
      "date": "2026-12-28",
-     "score": 4.0,
-     "source": "CafeF"
+     "score": 13,
+     "source": "Dân trí, 28/12/2026"
     }
    ],
-   "n_news": 4,
+   "n_news": 9,
    "n_moves": 0,
-   "rank": 1.2,
+   "rank": 2.7,
    "link": "danh-muc.html?c=tt"
   }
  ]
