@@ -93,12 +93,21 @@ def main():
     jobs += [(GN.format(q=urllib.parse.quote(q), hl=hl, gl=gl, lang=lang), f"Google News {label}", k, None) for label, _dom, q, hl, gl, lang, k in CN_SITES]
     jobs += [(GN.format(q=urllib.parse.quote(q + " when:30d"), hl="vi", gl="VN", lang="vi"), "Google News", typ, n) for n, typ, q, _ in ORGS]
     jobs += [(GN.format(q=urllib.parse.quote(q + " when:30d"), hl="zh-CN", gl="CN", lang="zh-Hans"), "Google News", typ, n) for n, typ, q in ORGS_ZH]
+    gn_failures = 0; gn_skipped = 0
     for url, src, kind, qorg in jobs:
+        is_gn = urllib.parse.urlsplit(url).netloc == "news.google.com"
+        # Google News gián đoạn: ngừng chờ từng truy vấn, vẫn lấy RSS trực tiếp và giữ tin cũ.
+        if is_gn and gn_failures >= 5:
+            gn_skipped += 1; continue
         try:
             got = parse(fetch(url), src, kind)
+            if is_gn: gn_failures = 0
             if qorg in TRUST: [x.__setitem__("q_org", qorg) for x in got]
             new += got; time.sleep(0.5)
-        except Exception as e: errs.append(f"{src}: {type(e).__name__}")
+        except Exception as e:
+            if is_gn: gn_failures += 1
+            errs.append(f"{src}: {type(e).__name__}")
+    if gn_skipped: errs.append(f"Google News: bỏ qua {gn_skipped} truy vấn sau 5 lỗi liên tiếp")
     cutoff = (dt.datetime.now(TZ) - dt.timedelta(days=45)).date().isoformat(); seen = set(); items = []
     new.sort(key=lambda x: x.get("kind") not in ("contractor", "developer"))  # org-query hits first so dedupe keeps their org tag
     for x in new + old:
