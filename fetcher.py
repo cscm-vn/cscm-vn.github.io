@@ -107,6 +107,7 @@ def src_westmetall():
     url = "https://www.westmetall.com/en/markdaten.php"
     s = BeautifulSoup(get(url).content, "html.parser")
     out, as_of, section = [], None, None
+    missing = []
     for tr in s.select("tr"):
         c = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
         if not c: continue
@@ -117,17 +118,25 @@ def src_westmetall():
             section = "pm"; pm_date = dt.datetime.strptime(c[1], "%d. %B %Y").date().isoformat(); continue
         if section == "lme" and c[0] in WM_MAP:
             id, vn, sym = WM_MAP[c[0]]
+            # Westmetall đôi khi không công bố giá của một ngày ('-'); không để lỗi này mất các mã còn lại.
+            if len(c) < 2 or not re.search(r"\d", c[1]):
+                missing.append(c[0]); continue
             try: bf = wm_history(sym)
             except Exception as e: bf = []; print("wm hist", sym, e, file=sys.stderr)
             prev = next((p for d, p in bf if d < as_of), None)
+            three = c[2] if len(c) > 2 else ""
             out.append(item(id, "world", "Kim loại màu", f"{vn} LME – giá chính thức (Cash)", "USD/tấn", "USD",
                             num(c[1]), "Westmetall (LME official prices)", url, as_of=as_of,
-                            note=f"3 tháng: {c[2]} USD/t", prev=prev,
+                            note=f"3 tháng: {three} USD/t" if re.search(r"\d", three) else "Nguồn chưa công bố giá 3 tháng", prev=prev,
                             change_pct=((num(c[1]) / prev - 1) * 100 if prev else None), backfill=bf))
         if section == "pm" and c[0].startswith("Gold London Fixing"):
+            if len(c) < 2 or not re.search(r"\d", c[1]):
+                missing.append("Gold"); continue
+            prev_gold = num(c[2]) if len(c) > 2 and re.search(r"\d", c[2]) else None
             out.append(item("lbma_gold", "world", "Kim loại quý", "Vàng London Fixing (LBMA)", "USD/oz", "USD",
-                            num(c[1]), "Westmetall (LBMA)", url, as_of=pm_date, prev=num(c[2])))
-    if len(out) < 4: raise RuntimeError("Westmetall parse failed")
+                            num(c[1]), "Westmetall (LBMA)", url, as_of=pm_date, prev=prev_gold))
+    if missing: print("Westmetall missing prices:", ", ".join(missing), file=sys.stderr)
+    if not out: raise RuntimeError("Westmetall parse failed")
     return out
 
 TE_MAP = {"Steel": ("te_rebar_shfe", "Thép cây (SHFE Rebar)", "Thép & quặng"),
