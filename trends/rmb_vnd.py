@@ -66,6 +66,8 @@ def convert(s, r):
         orig = m.group(0)[len(op):].strip()
         return f"≈ {txt} đ{us} ({orig}" if op else f"≈ {txt} đ{us} ({orig})"  # already inside "(": VND goes before it, no nested paren
     s2 = RX.sub(rep, s); s2 = RXP.sub(rep, s2) if "≈" not in s2 or RXP.search(s2) else s2
+    # avoid duplicate approximation markers such as "khoảng ≈"
+    s2 = re.sub(r"(?<!\w)([Kk]hoảng)\s+≈\s*", lambda m: m.group(1) + " ", s2)
     return s2, n[0]
 
 def walk(o, r, note, cnt, key=None):
