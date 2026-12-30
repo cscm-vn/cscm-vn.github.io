@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2026-12-30T10:28+07:00",
+ "built": "2026-12-30T19:45+07:00",
  "today": "2026-12-30",
  "news_since": "2026-12-29",
  "thresholds": {
@@ -23,15 +23,44 @@
  },
  "top": [
   "mep",
-  "tt",
-  "xd"
+  "xd",
+  "tt"
  ],
  "groups": [
   {
    "id": "xd",
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
-   "prices": [],
+   "prices": [
+    {
+     "id": "yf_hrc",
+     "name": "Thép cuộn cán nóng HRC (CME US Midwest)",
+     "region": "",
+     "d1": -2.75,
+     "date": "2026-12-30",
+     "prev_date": "2026-12-29",
+     "price": 1451.0,
+     "unit": "USD/short ton",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=yf_hrc"
+    },
+    {
+     "id": "te_scrap",
+     "name": "Thép phế liệu",
+     "region": "",
+     "d1": -2.68,
+     "date": "2026-12-29",
+     "prev_date": "2026-12-24",
+     "price": 382.0,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=te_scrap"
+    }
+   ],
    "news": [
     {
      "title": "Giá thép hôm nay 30/12: Quặng sắt chạm đáy 4 năm do lo ngại cắt giảm sản lượng thép",
@@ -55,9 +84,9 @@
      "source": "VietnamBiz"
     }
    ],
-   "n_news": 11,
-   "n_moves": 0,
-   "rank": 3.0,
+   "n_news": 12,
+   "n_moves": 2,
+   "rank": 5.71,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -65,6 +94,20 @@
    "name": "MEP",
    "icon": "⚡",
    "prices": [
+    {
+     "id": "te_tin",
+     "name": "Thiếc (TE/LME)",
+     "region": "",
+     "d1": -6.59,
+     "date": "2026-12-29",
+     "prev_date": "2026-12-28",
+     "price": 39410.0,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_tin"
+    },
     {
      "id": "lme_aluminium",
      "name": "Nhôm LME",
@@ -80,46 +123,46 @@
      "url": "mat-hang.html?id=lme_aluminium"
     },
     {
-     "id": "lme_tin",
-     "name": "Thiếc LME",
+     "id": "te_polyethylene",
+     "name": "Polyethylene (PE, DCE LLDPE)",
      "region": "",
-     "d1": -3.51,
-     "date": "2026-12-29",
-     "prev_date": "2026-12-24",
-     "price": 40050.0,
-     "unit": "USD/tấn",
+     "d1": -2.39,
+     "date": "2026-12-30",
+     "prev_date": "2026-12-29",
+     "price": 7972.0,
+     "unit": "CNY/tấn",
      "kind": "world",
      "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=lme_tin"
+     "tax": "mep.ong-nuoc",
+     "url": "mat-hang.html?id=te_polyethylene"
     }
    ],
    "news": [
     {
-     "title": "Aluminium falls as historic squeeze eases after LME interventions",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaC1uRUMxY3hCMVI2MGpHc2VGejNlQVVMS05OUy1qM09KaGNtYUdVYUMtU1NkYVdja2FSdElDeDUtZ0MydWdTQThRbVZsTXNYd0NpVi14U3NXTVdnR3FNWFdNYVpDZVhud2d1UUt0N2l4dFF2NG1yTjAwME5LQ1l5M2RtbGJhSUd0ZGtPSlcyTlE?oc=5",
-     "date": "2026-12-29",
-     "score": 8.7,
-     "source": "Yahoo Finance Singapore"
-    },
-    {
-     "title": "LME Aluminium Squeeze Puts Inventories, Backwardation and Exchange Rules Under the Spotlight",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaTY5SzF2bFFJVDl1QTNnc1JUanJiX2d5TkowY0tJMVdWNHBWbkkwM0ozaHZLLThDM2RIRlFrSDlmalJtamdETnVNSU5OVFVLNExTbjNpNkRDVHpyTW1sT2UtbXFDa0lJekVJaU13RmlrVGdnaV8zbmZkd01hWEd3RkxTMFFnRjk1d2k2V3VSS3lEOG5TakpDSzJUWXU3MmpjVkZaX0J1ckNFSDRLM0NnNmtDMFFZWXQ0ano3SWRLYTVJaEFuSEJV?oc=5",
-     "date": "2026-12-29",
-     "score": 8.7,
-     "source": "kalkine.ca"
-    },
-    {
-     "title": "Aluminium price hits 18-month low as squeeze eases",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGTWNPS3VFenFaUHpoZEJGRTlOQXozcHhBNnFubjQwQVFLRkVwNlNqTnVvVUVRTjEtd0tQeVExLVZaNlVwaU5tR3Q2NUJhTHJZM01GcUFfUDRpSm9ncHhHbTBWUGRucGt5NHNWUzNmb3hVU1pOTlAxbk12azE2Zw?oc=5",
+     "title": "LME aluminium price hits 18-month low, US-Cuba tensions to impact trade",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN011blNNZm1POGlCNmltVDVrY3RvaUQ5NkdCblFMVDhkYnNoZENPdEc4MEVaR3RLaDF3Mk9tai1ZeG03enBoT0FjZHRVTUFCeExjS2RUNV81c1dJdDNkMm54WnpOdWZ5M2MwdE9IYUVoeFU0SGQzNE5OT1RTczlTREhxS1RwYmlvSUVVQmpQUWlzN0daLWNVaHAzUTI0eURPMzBxVGxHMmpYNUZvcWxNTW02dGdKNERS?oc=5",
      "date": "2026-12-30",
-     "score": 7.0,
-     "source": "Mining.com.au"
+     "score": 9.0,
+     "source": "AL Circle"
+    },
+    {
+     "title": "Beyond LME aluminium prices, Europe’s aluminium premium keeps contradicting: $135/t duty-paid vs duty-unpaid gap is failing to unlock bonded metal",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQM3VubmFOVkhwaGE2RkdWZTR1NnV5TTBkWHU5dmsza3N6SVVUbFduNUJBcGhzRFZoVW92NWZxNzU3YkN4VmtRRmtoMVJmMTR3QnM2ZVVxVXBPT2lvVnFON1c5alZJREtjY2JKME80M3FQZFMzTXJuMG9CYVVkTUtrWjlVd1M2dzlQdHhkUEhaWWl1OUNfRDNqUjh1V2lUUWZHMG5xV2RSRkhyYnFfRlRBMExubWxvRERGTlViSVhBeWhpSUhKTU9wYWZlMEQtMllocFZFcE1DSjBpQ0lycW1tMkN5TXltNndMcWhIc1poRFhWaUl4LURqZnBHTlVsWkFkb3VpYXJMZHRoWU0?oc=5",
+     "date": "2026-12-30",
+     "score": 9.0,
+     "source": "AL Circle"
+    },
+    {
+     "title": "Aluminium hits 18-month low as LME squeeze unwinds, supply outlook improves",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zZHl3dWtfOHZKSmthdi1rdVgwT1pBSXNscFQ5emlDSmpxcEkweGJ1SHgyMjc5Mjk1YWVYMExyVzhSa2VyN2NuVy14MzA1VFJr0gFWQVVfeXFMTjJWWXhYOFdVZVZRYVg3X1VTckFHNW9WakdRU19WX2NjdDNpWGR6M3cyR0pNb3h1aThqZ2RScXhIZmJPaFZMZ0J2VHk0dXBlSE5PVmgzTWc?oc=5",
+     "date": "2026-12-30",
+     "score": 9.0,
+     "source": "Business Recorder"
     }
    ],
-   "n_news": 5,
-   "n_moves": 2,
-   "rank": 5.08,
+   "n_news": 10,
+   "n_moves": 3,
+   "rank": 9.31,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -183,18 +226,18 @@
    "icon": "🌏",
    "prices": [
     {
-     "id": "yf_silver",
-     "name": "Bạc (COMEX Silver)",
+     "id": "fx_eur_vnd",
+     "name": "EUR/VND Vietcombank (chuyển khoản)",
      "region": "",
-     "d1": -2.92,
-     "date": "2026-12-29",
-     "prev_date": "2026-12-28",
-     "price": 41.369998931884766,
-     "unit": "USD/oz",
-     "kind": "gold",
-     "threshold": 2.0,
+     "d1": -0.67,
+     "date": "2026-12-30",
+     "prev_date": "2026-12-29",
+     "price": 27093.95,
+     "unit": "VND/EUR",
+     "kind": "fx",
+     "threshold": 0.5,
      "tax": "tt.ty-gia",
-     "url": "mat-hang.html?id=yf_silver"
+     "url": "mat-hang.html?id=fx_eur_vnd"
     }
    ],
    "news": [
@@ -220,9 +263,9 @@
      "source": "Tạp chí Tài chính Doanh nghiệp"
     }
    ],
-   "n_news": 8,
+   "n_news": 9,
    "n_moves": 1,
-   "rank": 3.86,
+   "rank": 4.04,
    "link": "danh-muc.html?c=tt"
   }
  ]
