@@ -159,12 +159,12 @@ HUB.newTag = (x, kind) => {
 HUB._tagIn = (box, x, kind, after) => {
   if (!box || box.dataset.newtag) return; box.dataset.newtag = kind;
   const t = HUB.newTag(x, kind);
-  if (after === box) box.appendChild(t); else if (after && box.contains(after)) after.after(t); else (box.querySelector("td") || box).appendChild(t);
+  if (kind === "news" && after && /^H[23]$/.test(after.tagName) && box.contains(after)) after.appendChild(t); else if (after === box) box.appendChild(t); else if (after && box.contains(after)) after.after(t); else (box.querySelector("td") || box).appendChild(t);
 };
 HUB.decorate = async (root) => {
   const F = await HUB.fresh(); if (!F || (!F.news.length && !F.prices.length)) return; root = root || document.body;
   if (document.body.dataset.page === "home" && root === document.body) HUB.freshStrip(F);
-  root.querySelectorAll?.('[id^="t-"],[id^="m-"]').forEach(c => { const x = F.byNews.get((c.id[0] === "t" ? "trend:" : "market:") + c.id.slice(2)); if (x) HUB._tagIn(c, x, "news", c.querySelector("h3 a, b")?.closest("a") || c.querySelector("h3 a, b")); });
+  root.querySelectorAll?.('[id^="t-"],[id^="m-"]').forEach(c => { const x = F.byNews.get((c.id[0] === "t" ? "trend:" : "market:") + c.id.slice(2)); if (x) HUB._tagIn(c, x, "news", c.querySelector("h3 a") || c.querySelector("h3, h2, b")); });
   root.querySelectorAll?.("a[href]").forEach(a => {
     if (a.closest("#hubnav, #freshbar, .newtag-skip, .hl")) return;
     const h = a.getAttribute("href"); let x = null, kind = "news", m;
