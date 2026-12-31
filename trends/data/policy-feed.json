@@ -1,6 +1,6 @@
 {
 "schema_version": 1,
-"updated": "2026-12-31T06:54+07:00",
+"updated": "2026-12-31T07:03+07:00",
 "window_days": 30,
 "topics": {
 "dat-dai": "Đất đai",
@@ -249,39 +249,38 @@
 },
 "home_rule": "Trang chủ: tối đa 1 tin/cụm văn bản và 1 tin/chủ đề con, 2 tin/chủ đề chính, điểm ≥ 40 (thiếu thì bù tới 5).",
 "sources": {
-"Google News: nghị định Luật Đất đai when:14d": 35,
-"Google News: bảng giá đất Hà Nội TP.HCM when:14d": 15,
+"Google News: nghị định Luật Đất đai when:14d": 36,
+"Google News: bảng giá đất Hà Nội TP.HCM when:14d": 16,
 "Google News: thông tư Bộ Xây dựng mới when:14d": 9,
 "Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d": 10,
-"Google News: Luật Nhà ở chung cư nghị định when:14d": 14,
-"Google News: thời hạn sở hữu chung cư when:30d": 14,
-"Google News: Luật Kinh doanh bất động sản nghị định when:14d": 15,
+"Google News: Luật Nhà ở chung cư nghị định when:14d": 13,
+"Google News: thời hạn sở hữu chung cư when:30d": 16,
+"Google News: Luật Kinh doanh bất động sản nghị định when:14d": 14,
 "Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 4,
 "Google News: giấy phép xây dựng quy định mới when:14d": 17,
 "Google News: phòng cháy chữa cháy chung cư quy định when:14d": 12,
 "Google News: Luật Địa chất và Khoáng sản nghị định when:14d": 9,
-"Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d": 3,
+"Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d": 2,
 "Google News: mỏ đá mỏ đất san lấp cấp phép when:14d": 2,
-"Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 10,
+"Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 9,
 "Google News: dự thảo nghị định bất động sản lấy ý kiến when:14d": 10,
 "Google News: Masterise Homes when:30d": 0,
 "Google News: thành lập thành phố trực thuộc trung ương nghị quyết Quốc hội when:30d": 0,
 "Google News: sáp nhập đổi tên tỉnh thành phố đơn vị hành chính when:30d": 1,
 "Google News: sắp xếp đơn vị hành chính cấp xã thành lập phường when:30d": 1,
 "Google News: đổi tên địa danh hành chính cập nhật giấy tờ địa chỉ when:30d": 3,
-"Google News: Luật Đầu tư theo phương thức đối tác công tư nghị định hướng dẫn when:30d": 11,
+"Google News: Luật Đầu tư theo phương thức đối tác công tư nghị định hướng dẫn when:30d": 12,
 "Google News: hợp đồng BT thanh toán bằng quỹ đất nghị định when:30d": 5,
 "Google News: nghị định PPP sửa đổi hợp đồng BOT BT when:30d": 1,
 "Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d": 3,
-"Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 10,
+"Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 11,
 "Google News: giải ngân vốn đầu tư công Thủ tướng công điện nghị định when:30d": 0,
 "Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 12,
 "Google News: lựa chọn nhà đầu tư PPP đấu thầu qua mạng when:30d": 2,
 "Google News: dự án PPP cao tốc đường sắt cơ chế chính sách mới when:30d": 1,
 "Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d": 14,
-"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 78,
-"Google News: site:moc.gov.vn when:30d": 20,
-"Google News: site:xaydung.gov.vn when:30d": 0,
+"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 79,
+"Google News: site:moc.gov.vn when:30d": 22,
 "Google News: site:cafeland.vn chính sách when:14d": 5,
 "Google News: site:baochinhphu.vn nhà ở OR đất đai when:14d": 2,
 "Chinhphu.vn – Chính sách mới": 16,
@@ -291,7 +290,9 @@
 "Báo Chính phủ – Kinh tế (lọc BT/PPP/ĐTC)": 0,
 "Chinhphu.vn – Đầu tư & kinh doanh (lọc BT/PPP/ĐTC)": 0
 },
-"errors": [],
+"errors": [
+"Google News: site:xaydung.gov.vn when:30d: HTTPError"
+],
 "count": 400,
 "items": [
 {
@@ -666,10 +667,6 @@
 {
 "source": "xaydungchinhsach.chinhphu.vn",
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmJqeGtNbnNfZjVSMjl1WGFmQWtKRkc2OG5HUkRsOUtMdGMwTTNJLXR6Mmx6ZWZnbU9xNEwxckRtNFY5U29rdTVyUm1SRUNCWkViXzBCRms1eGVlbGJ1VUlKcVdVMVpHZ3VJMGtUaWF4RHUtVmRISFh4ZkN1UEpEbHJxM2Y3RnBseGg4WU9IclpfbGwzeGdjWTRXUFpkRHRtM21uWHV1aWZWS1p0VGZqaEVzalZOM1ZXeEpfQi15NnlzeG9qTXc?oc=5"
-},
-{
-"source": "GIẢI ĐÁP CHÍNH SÁCH ONLINE",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZEZqYVRtcmU2VmFUR1JqdTRqVkRhUjExY21GcUlrX0ljRlFvbmlLckZnTl9TbmI2U1RnQnRES2xJOXdmOHY0MEZLd1E5bmpqSzV5NldsMDlfOEdjOGdfVW5mNzhHdk5MMWhZY2EzeU5jcHNFbm13MmZZd05SLWZwekF0UGdCOXFNTHFRcDM3Sjg4NExNODVGX0RPcXRQOW5Kam9N?oc=5"
 },
 {
 "source": "baochinhphu.vn",
@@ -4009,6 +4006,10 @@
 {
 "source": "BÁO SÀI GÒN GIẢI PHÓNG",
 "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDBJOWxDSHlZV0k3R1lhRnFVX3RsSHB3RndZdjhHSFJOYk42Zkh4YlFaR3d6b0FES1NITVY2X29aNXlUZnFadEVTTFRNZTRhOS1qeDZ3cGEtclNRdjc1Skg4NFE1MFZBcVN3WlZ1b1BHVDJxN1prbmVtX1Ita3JncnpEVXJHYkxhX3E5dGt4OWstelFyZGRpOTAyVQ?oc=5"
+},
+{
+"source": "Báo và Phát thanh, Truyền hình Bắc Ninh",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQy1ZMUd0MG9JaWRNV1FNRXZfY2tXZDVlcklqTHg5MTlwVGFMVEMyYXc0R0FSRG44bjkzTFlrMl9NYkV2a2JNQVFYUllqX3ZqYURwMVpvTkZvTWVkOEttMy05aUQzTXcxTjFTeTRMZUN3Mks5U0ljWmJTcXRWZzJxdFdIQkR2OXpjd1E?oc=5"
 }
 ]
 },
@@ -4474,13 +4475,7 @@
 },
 "theme": "khoang-san:8",
 "cluster": "doc:ngh-nh-419-2026-n-cp",
-"cluster_label": "Nghị định 419/2026/NĐ-CP",
-"also": [
-{
-"source": "CÔNG AN TỈNH CÀ MAU",
-"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHhnc0tSdjJ5RWJhYjNEeEc5MWlydWZVV3d5OGo2cGNXeFF0X3VNSmhVRGdadGtSRDFsdzJkYmhmRS0wNEo4anZfQTQ3M1cwTDdyR21qTUJCbnRhRFdsaVl6SHo2d1htSjRjZl9RaVdKb2pOQUx1eUtHeXQ5UGJwamhDTVNhejFWMVdENEFDSkdSZTBNSWhnY3pieUM0TEREMGxRLW81YUtnS0tLMEg4Z2ZRWmlQeG55QlNZaElQSXJGZXY0dzNmZWU1WjloUlZOVUk4Z19pNmxibHBIUy1VZHk1MEw0U1lCVlE?oc=5"
-}
-]
+"cluster_label": "Nghị định 419/2026/NĐ-CP"
 },
 {
 "id": "efe468db7dfe",
@@ -5966,6 +5961,28 @@
 "cluster_label": "Luật Nhà ở"
 },
 {
+"id": "befa17858ece",
+"title": "Luật Nhà ở 2026: Đối tượng, điều kiện được hưởng chính sách hỗ trợ về nhà ở xã hội từ 01/7/2027 được quy định như thế nào?",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPblRIZ0p1MTlKWXA0eUZGMDJKQ3dKTnRtUDgxXzlUckhoSzlfd2RIUmtRRmRKQjN2RWlva1h1Zjh6SGpyd0Q5cW56T1Z0X254LWdxOFptU3gzOXZBc3l6bHpWQ05xWFhVUXI0UWxMQ184cDRJSzNmRmlkRDJjODlMejBneXV0UkVmcjRVZmR6RC1tMHFHc1NkOG9GR08tR3NJcC1NalViNWJZdk1uQUdZWXFzbl9tRGw5bHRoUzRlMEtjUUJFVUNKNmUycW05WUozMGJnX1JnWVNCX0k5RHZCMnY2andsQQ?oc=5",
+"source": "Thư Viện Pháp Luật",
+"summary": "",
+"topics": [
+"nha-o"
+],
+"published": "2026-12-18T15:00+07:00",
+"found": "2026-12-31T07:03+07:00",
+"score": 31,
+"why": "Nghĩa vụ nhà ở xã hội của chủ đầu tư",
+"parts": {
+"rel": 11,
+"dyn": 8,
+"rec": 12
+},
+"theme": "nha-o:10",
+"cluster": "law:luat-nha-o",
+"cluster_label": "Luật Nhà ở"
+},
+{
 "id": "316ab0e1aded",
 "title": "Từ ngày 15/12, khu vực sạc xe điện tại chung cư phải tuân thủ loạt quy định mới",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3dsVmpYM2pMYkluQ0lDS09Ua041VUxad2MyaVlfVWZocldVR1B1eXdmM0ZsaHl3MktsVmtzaWYyODBZSWgwakl4Y19sR3Q4djFtbEctNHNmQ0s2RldVek9JMUhTR3BlODU5cUxiSXFzc05aVkZKaWNwRG4yQ1h4LWZicUxtT1hOVTMtb3hyVm10TEhuMXloSU5scGpRY0QybHJhVXZLVzI3NU83SkhHa0hDZGZtdi1iNzFNb3ZFWQ?oc=5",
@@ -6168,7 +6185,13 @@
 },
 "theme": "dat-dai:3",
 "cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
+"cluster_label": "Quyền sử dụng đất & giao đất",
+"also": [
+{
+"source": "GIẢI ĐÁP CHÍNH SÁCH ONLINE",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWhHdUFBQjJ2eERITHlKWndDNTFoNXI5eG5GNTUtWnNGRlhBRjc5anAzaGFIWmd3azFJSmdFLUplYlFBN09FSUtlN1U0b3MzdEYzdmx3NG1hTzhqVm9YcnBualBhcnFJS0FGeEYxNG02cWlyQlJ6Z3F4MEFFbzFocmVLRmtjLTBXRUppVExfcUFZcWpwMi0zV0NXdUZRRlNscTlfVExqY1psSUNkV3ZINUx3?oc=5"
+}
+]
 },
 {
 "id": "444ebbe3a805",
@@ -6256,7 +6279,13 @@
 },
 "theme": "xay-dung:None",
 "cluster": "topic:xay-dung",
-"cluster_label": "Xây dựng"
+"cluster_label": "Xây dựng",
+"also": [
+{
+"source": "Cổng thông tin điện tử Bộ Xây dựng",
+"url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZGRQNTdjaE5DSVhNSGJJVnVPdEJ1QjFQMnU2Qzh2UUJabGxiN1FDSHJTeC1ycDZ1RGpuTGNlX3ZOWndKZXRVeFg4TVJuQm1EaW0xQlRoX2NxazI5UXMtcGJRa3JlRXl5UnAzaEE4Y3FrdG9faGQtVm4xeW9VWTRGQXZWdDN1ZHVVQ2xRcm5RQ1ZXeVVmZnBhaE1qcW5aOGtEaW8zVXo2R0ZkRkIwcUJDTFJ6eHgwNzAzMDFSemJSakQwWFJsam5wbTU3NkhDcVQzN09sejlRekpkalFSN1ltMVRxc2FrUVRXbEF5R3E2REx4ZnpoNUZBR05uODNTN05vc3JzMm5JeWNoQS1RU0Z2VWtnNVhyTEcybG1BM2FFRVg1YjZKdFE?oc=5"
+}
+]
 },
 {
 "id": "45b60b4cbe55",
@@ -8523,7 +8552,13 @@
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại"
+"cluster_label": "Chung cư & nhà ở thương mại",
+"also": [
+{
+"source": "Tạp chí Người xây dựng",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNk9mUzZ2NV9zbmpfWjRTcERKVExhbi1hX3ZGQnpIYnVZR3NPNVFRS3lrSWtOWWtUYjBuTFk3cnpxc25HWlBOVkk2Skc0N3JPTldXSzNJTFVMYUlQamxUM0hDQ1kxU0lNRmE0MGYxTXh1aVZCM1NYenlTRkpLdEotS0tJajdZNHA2MmNYWVRJdk4yX3ZHLS1vMUpsT3lIUEdtWlFr?oc=5"
+}
+]
 },
 {
 "id": "b60417f1bc99",
@@ -9450,28 +9485,6 @@
 ],
 "published": "2026-12-08T00:18+07:00",
 "found": "2026-12-08T07:40+07:00",
-"score": 23,
-"why": "Nghĩa vụ nhà ở xã hội của chủ đầu tư",
-"parts": {
-"rel": 11,
-"dyn": 8,
-"rec": 4
-},
-"theme": "nha-o:10",
-"cluster": "law:luat-nha-o",
-"cluster_label": "Luật Nhà ở"
-},
-{
-"id": "b3613cb2923e",
-"title": "Quy định chuyển tiếp về nhà ở xã hội khi Luật Nhà ở 2026 có hiệu lực chi tiết ra sao?",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWHFvbzg5b2c5V0dyZWhReWY2RmJJUUM4UmZha0puazIyQTQtX2hHMUVaUlJ0Z2ZNeWhVeUtjZ0l5dEFyTHVWR0NfVEdPU1JrNkxKZEp3TDJkdC11SkM5dmVhV3c0MHctQU1Fc0U4VUhBX1RNU1pabktyMDJ5TkdfLWlKMzVJVjRlZG1MYnZpUFFNNUpHcVNOemlDMGJ4bFlhTWEyTzVvTUM5UldTakc5Rm1xeUV0X1ZCUFoxWjBEc0VXUWFZUEtRdlRmMlg4XzlUT1laOWRHTGhBUE5q?oc=5",
-"source": "Thư Viện Pháp Luật",
-"summary": "",
-"topics": [
-"nha-o"
-],
-"published": "2026-12-07T17:00+07:00",
-"found": "2026-12-07T23:52+07:00",
 "score": 23,
 "why": "Nghĩa vụ nhà ở xã hội của chủ đầu tư",
 "parts": {
