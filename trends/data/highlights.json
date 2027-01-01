@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2027-01-01T06:53+07:00",
+ "built": "2027-01-01T10:45+07:00",
  "today": "2027-01-01",
  "news_since": "2026-12-31",
  "thresholds": {
@@ -23,8 +23,8 @@
  },
  "top": [
   "mep",
-  "tt",
-  "xd"
+  "xd",
+  "tt"
  ],
  "groups": [
   {
@@ -32,6 +32,20 @@
    "name": "Xây dựng (phần thô)",
    "icon": "🏗️",
    "prices": [
+    {
+     "id": "te_ironore",
+     "name": "Quặng sắt 62% Fe",
+     "region": "",
+     "d1": -5.35,
+     "date": "2027-01-01",
+     "prev_date": "2026-12-31",
+     "price": 83.4,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "xd.thep-ket-cau",
+     "url": "mat-hang.html?id=te_ironore"
+    },
     {
      "id": "te_scrap",
      "name": "Thép phế liệu",
@@ -71,8 +85,8 @@
     }
    ],
    "n_news": 3,
-   "n_moves": 1,
-   "rank": 2.08,
+   "n_moves": 2,
+   "rank": 4.75,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -80,20 +94,6 @@
    "name": "MEP",
    "icon": "⚡",
    "prices": [
-    {
-     "id": "te_copper",
-     "name": "Đồng (TE)",
-     "region": "",
-     "d1": 10.26,
-     "date": "2026-12-31",
-     "prev_date": "2026-12-30",
-     "price": 6.02,
-     "unit": "USD/lb",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_copper"
-    },
     {
      "id": "yf_aluminium",
      "name": "Nhôm (COMEX Aluminum)",
@@ -107,6 +107,34 @@
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
      "url": "mat-hang.html?id=yf_aluminium"
+    },
+    {
+     "id": "lme_copper",
+     "name": "Đồng LME",
+     "region": "",
+     "d1": 2.46,
+     "date": "2026-12-31",
+     "prev_date": "2026-12-30",
+     "price": 12280.0,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=lme_copper"
+    },
+    {
+     "id": "te_tin",
+     "name": "Thiếc (TE/LME)",
+     "region": "",
+     "d1": -2.26,
+     "date": "2026-12-31",
+     "prev_date": "2026-12-30",
+     "price": 38610.0,
+     "unit": "USD/tấn",
+     "kind": "world",
+     "threshold": 2.0,
+     "tax": "mep.dong-nhom",
+     "url": "mat-hang.html?id=te_tin"
     }
    ],
    "news": [
@@ -132,9 +160,9 @@
      "source": "Kotak Neo"
     }
    ],
-   "n_news": 9,
-   "n_moves": 2,
-   "rank": 9.29,
+   "n_news": 10,
+   "n_moves": 3,
+   "rank": 6.95,
    "link": "danh-muc.html?c=mep"
   },
   {
@@ -235,9 +263,9 @@
      "source": "Người Quan Sát, 31/12/2026"
     }
    ],
-   "n_news": 8,
+   "n_news": 10,
    "n_moves": 0,
-   "rank": 2.4,
+   "rank": 3.0,
    "link": "danh-muc.html?c=tt"
   }
  ]
