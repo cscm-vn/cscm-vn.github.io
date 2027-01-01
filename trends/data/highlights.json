@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "built": "2027-01-01T10:45+07:00",
+ "built": "2027-01-01T20:34+07:00",
  "today": "2027-01-01",
  "news_since": "2026-12-31",
  "thresholds": {
@@ -22,8 +22,8 @@
   }
  },
  "top": [
-  "mep",
   "xd",
+  "mep",
   "tt"
  ],
  "groups": [
@@ -50,10 +50,10 @@
      "id": "te_scrap",
      "name": "Thép phế liệu",
      "region": "",
-     "d1": 2.36,
-     "date": "2026-12-30",
-     "prev_date": "2026-12-29",
-     "price": 391.0,
+     "d1": -2.81,
+     "date": "2026-12-31",
+     "prev_date": "2026-12-30",
+     "price": 380.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
@@ -70,23 +70,23 @@
      "source": "Tuổi Trẻ News, 31/12/2026"
     },
     {
+     "title": "Giá thép hôm nay 1/1: Quặng sắt ghi nhận năm giảm mạnh nhất kể từ 2021",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEcwakN6dzJoMlJIWXpKWnJKajZjalJRM3VrT2x3cDFwYWNsSWtJdUQ1WlNXZ1ZfeHVhQ292OTVoNm9CTHh4M09rUjFibVVHNmctNlFFdWZoMmpZXzlGV0JCNVpuTUhMVWpHc1dnV2RpU1JiTWpVUGQzZ0ZTWXYwZUY4RHpGcWQ0UVRNc085V1kwRnRjWFpYSGFPNk1aVkhiLVR4aXFQeXBfRUZmU2hBM1lR?oc=5",
+     "date": "2027-01-01",
+     "score": 10.0,
+     "source": "VietnamBiz"
+    },
+    {
      "title": "Giá thép hôm nay 31/12: Quặng sắt giảm phiên thứ ba, chạm đáy 4 năm",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcnNyNkdhVzJKR0QtWlNCYm8ydzJnR1Q1MzFIZ3dLaFZTNDZwMURBejRKTTRnSExfTUJYbTBNUlhFYnJwQlVLRmZHRUtSUFoyUzBody0xSWtqSUd3SU5qU05YUzdFNVdPQ2hmVVZtWktualV6QU1TcHBBZkZES3VaajRxZDFKLUcyaWFMVDhoYXF1UTVkVHZIRDRzczZQUGZ3alQ2QjNYaTE?oc=5",
      "date": "2026-12-31",
      "score": 9.7,
      "source": "VietnamBiz"
-    },
-    {
-     "title": "Giá thép hôm nay 31/12: Thị trường quặng sắt chưa thoát đà suy yếu",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUU0YUpVaXhpN2ZTcFQ0MzFsTElJZ3pfaVdXZVBYLU5INWxoMnpqWGJJQldBUFRCUU10WXppeHE3WWY3TVNGUDFRczgwOU9LbUEzVUp6b2VuYVlsVkZ3Q1dHRGNYOGstaHhwLXlZQk1NVWVUOVVHSjIwRjBGRmlveW5TdzcycTFNRnN0MEdUMW9NUjVlTEVtLXNPVGphNWpEUEN2bmJpU1NpMnJYNDhMajRyT2FqVmc1cjlXaVZ3?oc=5",
-     "date": "2026-12-31",
-     "score": 7.7,
-     "source": "Hangthat.vn"
     }
    ],
-   "n_news": 3,
+   "n_news": 4,
    "n_moves": 2,
-   "rank": 4.75,
+   "rank": 5.28,
    "link": "danh-muc.html?c=xd"
   },
   {
@@ -94,20 +94,6 @@
    "name": "MEP",
    "icon": "⚡",
    "prices": [
-    {
-     "id": "yf_aluminium",
-     "name": "Nhôm (COMEX Aluminum)",
-     "region": "",
-     "d1": -3.17,
-     "date": "2026-12-31",
-     "prev_date": "2026-12-30",
-     "price": 2547.75,
-     "unit": "USD/tấn",
-     "kind": "world",
-     "threshold": 2.0,
-     "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=yf_aluminium"
-    },
     {
      "id": "lme_copper",
      "name": "Đồng LME",
@@ -123,21 +109,28 @@
      "url": "mat-hang.html?id=lme_copper"
     },
     {
-     "id": "te_tin",
-     "name": "Thiếc (TE/LME)",
+     "id": "lme_aluminium",
+     "name": "Nhôm LME",
      "region": "",
-     "d1": -2.26,
+     "d1": -2.09,
      "date": "2026-12-31",
      "prev_date": "2026-12-30",
-     "price": 38610.0,
+     "price": 2485.0,
      "unit": "USD/tấn",
      "kind": "world",
      "threshold": 2.0,
      "tax": "mep.dong-nhom",
-     "url": "mat-hang.html?id=te_tin"
+     "url": "mat-hang.html?id=lme_aluminium"
     }
    ],
    "news": [
+    {
+     "title": "LME closes 2026 with over 2% drop in aluminium price, inventory dips to 221,975t",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTFwT1k5R3dLWWJCU0ZNdmFRWVJTa1UwVTU5VHNLOFB6bTlIMEE1TFkzRGRzUVFNYVRiRHhTd0hfYkZybHhuT3hmUE5YM0dwOHh6Tl9qbl9xakpTcl9Zb2NkOW9oTWVxYkhLb1pKSUh1RXZJTnpXQzlGX1VfM2NfRnp5Y1UtblV6cFp6WXdEcGRWYWEzTXY4SXJRY3RCRk9WTGxKQmcwUjREZlJHdU5keUtud3g4Zw?oc=5",
+     "date": "2027-01-01",
+     "score": 9.0,
+     "source": "AL Circle"
+    },
     {
      "title": "Copper price surges on Trump tariffs as more metal due to move to US",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
@@ -146,23 +139,16 @@
      "source": "Mining.com.au"
     },
     {
-     "title": "LME aluminium prices decline across contracts, cash bid slips to $2,537 per tonne",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2Z5b0h6VlplQ0loT2N6WnVhQnkyRWh2TG1MRC13dTV6S3NIa0ZjR0g4UWJKcC11NjhFT0lyalp1S2lCbXBsQnhUalZxNjdFZWE4dzFDTzY1QWF4Wkt6bGVQcDB1eTU5SlozRWk0aU1aSHdlZWY2N2h3UE9YT25ZaC0zdXNxYTVZVVVBUFZKZUFRTmRic0liUC1UT1pUazZ3LTdVbUdmVXFNTjdyQkZSRXVfd0ttQ0E?oc=5",
-     "date": "2026-12-31",
-     "score": 8.7,
+     "title": "LME aluminium inventory 2026: Can a 3% rebound after 56% plunge lift the outlook and rewrite the 2027 supply story?",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY01xREFDb0hyZE5nVUhfZ1JjR25vNVhCeTZWVmhOOFk4RzZhLW1pX2ZnQllTT2hYZnlaOUoyZC1NckxybnpUMjJyQWd4R0l0TUVYTDFOdmVHVzdoWDZpNHQ3ZVRnZ0F6TzdfcnBVVEd5bXFHajRlYi1XMUo0T2RYeGtVQ1RaLXhlQVhNY252c1dwZTdMd0ZXSXZCeEFneV8yZ1VXanZ1MURwSzNIWWR2LUVaeUtJQ295LXl3TU9FTEMzVW5URHhCOGE1YW5sa1hvYXNBSUpkcEtVYk8zNGk1Yk93?oc=5",
+     "date": "2027-01-01",
+     "score": 9.0,
      "source": "AL Circle"
-    },
-    {
-     "title": "Polycab, KEI, RR Kabel and Havells Share Prices Rally up to 9% Today After Copper Prices Surge 13% on LME",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNTBJN3p6ZzlUZE8yMUgwMFBmSFF5N3BweE1hX0RKZm9rNjhFZGZZSjhnYzJJcm1TdHVpZWFaLTkwR2l0bHJlRG5aVE5sRGVwLXlXZENoRFVDaUt1cl9mNWsyM01PcmFCbGNqeV9yZ3JYU1VBTnl1STNSRWpsQUd6S3BiMVVXQmNaN0hJU0Y5UjVJbzlTNnhFUXpoSnRwWk9BYWZJUTQ1aUVWQ0dacjNNMm51enZfMXhVYVRkcHNrblAwWmFSdkh4NlFWb2dyeHd1NnBTMDlKNjlCOUJLMzhKV1EycTM3MVh2NC0zdQ?oc=5",
-     "date": "2026-12-31",
-     "score": 8.7,
-     "source": "Kotak Neo"
     }
    ],
-   "n_news": 10,
-   "n_moves": 3,
-   "rank": 6.95,
+   "n_news": 12,
+   "n_moves": 2,
+   "rank": 5.28,
    "link": "danh-muc.html?c=mep"
   },
   {
