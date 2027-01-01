@@ -1,6 +1,6 @@
 {
 "schema_version": 1,
-"updated": "2027-01-02T06:46+07:00",
+"updated": "2027-01-02T06:52+07:00",
 "window_days": 30,
 "topics": {
 "dat-dai": "Đất đai",
@@ -261,39 +261,6 @@
 },
 "home_rule": "Trang chủ: tối đa 1 tin/cụm văn bản và 1 tin/chủ đề con, 2 tin/chủ đề chính, điểm ≥ 40 (thiếu thì bù tới 5).",
 "sources": {
-"Google News: nghị định Luật Đất đai when:14d": 29,
-"Google News: bảng giá đất Hà Nội TP.HCM when:14d": 12,
-"Google News: thông tư Bộ Xây dựng mới when:14d": 11,
-"Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d": 8,
-"Google News: thời hạn sở hữu chung cư when:30d": 12,
-"Google News: Luật Kinh doanh bất động sản nghị định when:14d": 16,
-"Google News: nhà ở xã hội quy định chủ đầu tư when:14d": 3,
-"Google News: giấy phép xây dựng quy định mới when:14d": 10,
-"Google News: phòng cháy chữa cháy chung cư quy định when:14d": 12,
-"Google News: Luật Địa chất và Khoáng sản nghị định when:14d": 8,
-"Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d": 2,
-"Google News: mỏ đá mỏ đất san lấp cấp phép when:14d": 3,
-"Google News: thuế chuyển nhượng bất động sản dự thảo when:14d": 12,
-"Google News: dự thảo nghị định bất động sản lấy ý kiến when:14d": 8,
-"Google News: Masterise Homes when:30d": 0,
-"Google News: sáp nhập đổi tên tỉnh thành phố đơn vị hành chính when:30d": 4,
-"Google News: sắp xếp đơn vị hành chính cấp xã thành lập phường when:30d": 5,
-"Google News: đổi tên địa danh hành chính cập nhật giấy tờ địa chỉ when:30d": 4,
-"Google News: Luật Đầu tư theo phương thức đối tác công tư nghị định hướng dẫn when:30d": 10,
-"Google News: hợp đồng BT thanh toán bằng quỹ đất nghị định when:30d": 7,
-"Google News: nghị định PPP sửa đổi hợp đồng BOT BT when:30d": 0,
-"Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d": 2,
-"Google News: Luật Đầu tư công nghị định hướng dẫn when:30d": 12,
-"Google News: giải ngân vốn đầu tư công Thủ tướng công điện nghị định when:30d": 2,
-"Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d": 14,
-"Google News: lựa chọn nhà đầu tư PPP đấu thầu qua mạng when:30d": 3,
-"Google News: dự án PPP cao tốc đường sắt cơ chế chính sách mới when:30d": 1,
-"Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d": 13,
-"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d": 72,
-"Google News: site:moc.gov.vn when:30d": 21,
-"Google News: site:xaydung.gov.vn when:30d": 0,
-"Google News: site:cafeland.vn chính sách when:14d": 3,
-"Google News: site:baochinhphu.vn nhà ở OR đất đai when:14d": 0,
 "Chinhphu.vn – Chính sách mới": 9,
 "Báo Chính phủ – Chính sách mới": 3,
 "VnExpress – Pháp luật": 1,
@@ -302,8 +269,41 @@
 "Chinhphu.vn – Đầu tư & kinh doanh (lọc BT/PPP/ĐTC)": 0
 },
 "errors": [
+"Google News: nghị định Luật Đất đai when:14d: HTTPError",
+"Google News: bảng giá đất Hà Nội TP.HCM when:14d: HTTPError",
+"Google News: thông tư Bộ Xây dựng mới when:14d: HTTPError",
+"Google News: Luật Xây dựng 2025 nghị định hướng dẫn when:14d: HTTPError",
 "Google News: Luật Nhà ở chung cư nghị định when:14d: HTTPError",
-"Google News: thành lập thành phố trực thuộc trung ương nghị quyết Quốc hội when:30d: HTTPError"
+"Google News: thời hạn sở hữu chung cư when:30d: HTTPError",
+"Google News: Luật Kinh doanh bất động sản nghị định when:14d: HTTPError",
+"Google News: nhà ở xã hội quy định chủ đầu tư when:14d: HTTPError",
+"Google News: giấy phép xây dựng quy định mới when:14d: HTTPError",
+"Google News: phòng cháy chữa cháy chung cư quy định when:14d: HTTPError",
+"Google News: Luật Địa chất và Khoáng sản nghị định when:14d: HTTPError",
+"Google News: khai thác cát sỏi vật liệu xây dựng quy định when:14d: HTTPError",
+"Google News: mỏ đá mỏ đất san lấp cấp phép when:14d: HTTPError",
+"Google News: thuế chuyển nhượng bất động sản dự thảo when:14d: HTTPError",
+"Google News: dự thảo nghị định bất động sản lấy ý kiến when:14d: HTTPError",
+"Google News: Masterise Homes when:30d: HTTPError",
+"Google News: thành lập thành phố trực thuộc trung ương nghị quyết Quốc hội when:30d: HTTPError",
+"Google News: sáp nhập đổi tên tỉnh thành phố đơn vị hành chính when:30d: HTTPError",
+"Google News: sắp xếp đơn vị hành chính cấp xã thành lập phường when:30d: HTTPError",
+"Google News: đổi tên địa danh hành chính cập nhật giấy tờ địa chỉ when:30d: HTTPError",
+"Google News: Luật Đầu tư theo phương thức đối tác công tư nghị định hướng dẫn when:30d: HTTPError",
+"Google News: hợp đồng BT thanh toán bằng quỹ đất nghị định when:30d: HTTPError",
+"Google News: nghị định PPP sửa đổi hợp đồng BOT BT when:30d: HTTPError",
+"Google News: quyết toán thanh toán dự án BT vướng mắc cơ chế when:30d: HTTPError",
+"Google News: Luật Đầu tư công nghị định hướng dẫn when:30d: HTTPError",
+"Google News: giải ngân vốn đầu tư công Thủ tướng công điện nghị định when:30d: HTTPError",
+"Google News: Luật Đấu thầu nghị định lựa chọn nhà thầu when:30d: HTTPError",
+"Google News: lựa chọn nhà đầu tư PPP đấu thầu qua mạng when:30d: HTTPError",
+"Google News: dự án PPP cao tốc đường sắt cơ chế chính sách mới when:30d: HTTPError",
+"Google News: site:chinhphu.vn bất động sản OR đất đai OR xây dựng when:14d: HTTPError",
+"Google News: site:thuvienphapluat.vn đất đai OR nhà ở OR xây dựng when:14d: HTTPError",
+"Google News: site:moc.gov.vn when:30d: HTTPError",
+"Google News: site:xaydung.gov.vn when:30d: HTTPError",
+"Google News: site:cafeland.vn chính sách when:14d: HTTPError",
+"Google News: site:baochinhphu.vn nhà ở OR đất đai when:14d: HTTPError"
 ],
 "count": 400,
 "items": [
@@ -350,13 +350,7 @@
 "theme": "dia-gioi:17",
 "cluster": "theme:dia-gioi:17",
 "cluster_label": "Sáp nhập, sắp xếp & đổi tên đơn vị hành chính",
-"impact": "cập nhật tên tỉnh/xã sau sáp nhập – đổi tên trong địa chỉ các bên, địa điểm dự án, hồ sơ pháp lý; ghi tên cũ (nay là …) khi cần đối chiếu giấy tờ cũ.",
-"also": [
-{
-"source": "Tin tức 24h",
-"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ004MmNJS1BoazZGU2NNN0RzLWlXOERfc2p6aU9vOE93Rmh3elJCZE5pRTZwMkpFUXpSY3hFZC1qcUZwa09Eb1BOdGo2Q044NnVUQmpWUVhuX1h1TG1LOUNHYVZESkpiZll2bGN1RUhsRms0TGhSREh2U2swRnE5WURtUWY5bmVnMnNpbmUtRnBRMllaOXE5S1BrTEF0eVJfdzFEM3djaDNaRTB0aDhrS1RFelJSTmpHYmlZaU1DOG9kU0pKY0dyX0hUTlVvRUtF?oc=5"
-}
-]
+"impact": "cập nhật tên tỉnh/xã sau sáp nhập – đổi tên trong địa chỉ các bên, địa điểm dự án, hồ sơ pháp lý; ghi tên cũ (nay là …) khi cần đối chiếu giấy tờ cũ."
 },
 {
 "id": "424bcd8fd5ad",
@@ -376,10 +370,10 @@
 "dyn": 19,
 "rec": 20
 },
-"impact": "cập nhật tên tỉnh/xã sau sáp nhập – đổi tên trong địa chỉ các bên, địa điểm dự án, hồ sơ pháp lý; ghi tên cũ (nay là …) khi cần đối chiếu giấy tờ cũ.",
 "theme": "dia-gioi:17",
 "cluster": "theme:dia-gioi:17",
-"cluster_label": "Sáp nhập, sắp xếp & đổi tên đơn vị hành chính"
+"cluster_label": "Sáp nhập, sắp xếp & đổi tên đơn vị hành chính",
+"impact": "cập nhật tên tỉnh/xã sau sáp nhập – đổi tên trong địa chỉ các bên, địa điểm dự án, hồ sơ pháp lý; ghi tên cũ (nay là …) khi cần đối chiếu giấy tờ cũ."
 },
 {
 "id": "f98dcc934794",
@@ -583,13 +577,7 @@
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại",
-"also": [
-{
-"source": "dangcongsan.vn",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORDF5SG9Hd1RCbThiTFZ6clNxWVg1WjV2bVBVOFlFbm9SSGY2QjBKWWE1aExOOTVjMV9CMldQSlR6Rk9mMUpQallpeXItU3V3N3dwQUo5M25vWGhYRXJ2bkZUVmx1MnhCZjJEZUNURGRuaEFrc2ppOW5CZ0RiMTYtZWZJNVZtZ29ZWFhXVXpiVm5mbk9nRExzdEZlZnFka1UwQ3pRYlVtd1B2WFhla2REaTBnejVMZjhROHBDMGxEWVlSNm4yV2k5dEdNdEpqNUljQm9r?oc=5"
-}
-]
+"cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
 "id": "d026a2ebc857",
@@ -682,17 +670,7 @@
 },
 "theme": "pccc:7",
 "cluster": "theme:pccc:7",
-"cluster_label": "Phòng cháy chữa cháy",
-"also": [
-{
-"source": "Pháp Luật Plus",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalZjbXA5d25fUzZfWHRNdGF3NDRsaDBuaC10T09PWE0tOFJpMm50RWpGd2J1M1l6VzBDNE0wZTJMOXI4YW5QUm1RWVdZbWxfUXlhSmZDQU52RnVYMDh5Qk83Qmt2d2tmbXQ2UFN6RWpXUGI0WWt3Rld5UXlJVFpKSkJLWHZuZVFjeUZwRGZ1V25pZklVdlZBcGpyMC1pZ1NHemRUcElIY21XcVZPRTg4a19aSVFoVXVWRmdF?oc=5"
-},
-{
-"source": "Vietnam.vn",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGh1RW1kblhJTnVfWllOa25WdGxwZWlQSGpadTVGMlRwdXJ5Njl3UGVzbUJhTVRpZDZ3Skwtb1Y0VHJ4RDN0aVYtS0NES3dRNU4zd0ZISFY0RTJXZFFIcVFVVzU2S3FMWG9EdkhRVnVyU2F6VGo1NUNJUzFWbjNpRjM4MC1wNm5ieDJrUnFqblVadm53Z2lRMmUyaC1QOG0xc2ZlaVNHNDRFcnpRS0EycW0yNDJKRDVZMWVUeg?oc=5"
-}
-]
+"cluster_label": "Phòng cháy chữa cháy"
 },
 {
 "id": "5e927188e6d1",
@@ -782,13 +760,7 @@
 },
 "theme": "dat-dai:3",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "xaydungchinhsach.chinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmJqeGtNbnNfZjVSMjl1WGFmQWtKRkc2OG5HUkRsOUtMdGMwTTNJLXR6Mmx6ZWZnbU9xNEwxckRtNFY5U29rdTVyUm1SRUNCWkViXzBCRms1eGVlbGJ1VUlKcVdVMVpHZ3VJMGtUaWF4RHUtVmRISFh4ZkN1UEpEbHJxM2Y3RnBseGg4WU9IclpfbGwzeGdjWTRXUFpkRHRtM21uWHV1aWZWS1p0VGZqaEVzalZOM1ZXeEpfQi15NnlzeG9qTXc?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "e0c4374d94b2",
@@ -1180,13 +1152,7 @@
 "cluster": "theme:ppp:19",
 "cluster_label": "Đầu tư công, giải ngân & quyết toán",
 "impact": "kiểm tra nguồn vốn đầu tư công, kế hoạch vốn, điều kiện tạm ứng – thanh toán – quyết toán khi soạn điều khoản thanh toán và hồ sơ dự thầu.",
-"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
-"also": [
-{
-"source": "LuatVietnam",
-"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzlEbUFGakZPd25idUZSWjYtRXg1cUNrQXVRbVhNcFprVVFDMkMwUXJ0RERRME42YnhBOVR6Uk5YUWZNVXczVDVZRUVaaUhRLTF2Y29RMWhUVUxyVU9BZWV5cFQ4MlVsN1YtU0V4UTM2NFFmNkItMldILVJFeG9wUi1hY29DanZNMWZLWWpfS0xPb1M0MnYzN0p1WlRqQUVCNmQyQ2xMd3dvT1g3Yy14R01wSlIybG00bXZlbDVnTQ?oc=5"
-}
-]
+"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
 "id": "4dc93aa9e8d7",
@@ -1298,13 +1264,7 @@
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại",
-"also": [
-{
-"source": "Báo Sài Gòn Đầu Tư Tài Chính",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN2FwclpfTHVCX0tNWjNPVUhuaGxsWTM3UVlOWW1OdlBzZVJkZ3dDUWpWRm9PbHNtak0zLTZDNHdPMEsxSC1qdVdHbmlOSFpVdjFoSFJJdFV5cy1SMVJFbF9GVkVDRHBzVUJ1djNOaTNLbXRNVEdhbHR0YjA5SkZENDMzNmoybDlnQ0F0djl5NW54cE1YQURMTXJDQkhnYlF4bFVaTQ?oc=5"
-}
-]
+"cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
 "id": "4523b11eacb4",
@@ -1442,17 +1402,7 @@
 },
 "theme": "kd-bds:5",
 "cluster": "law:luat-kinh-doanh-bds",
-"cluster_label": "Luật Kinh doanh BĐS",
-"also": [
-{
-"source": "dangcongsan.vn",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFlXRldTYk9iR3U5akFQWGVSUnRmLUxZSk1BaDAzU0VlMUI2c3pFZ3Q5Z09uazFiZ01QMFVqVU5GV0hIT2RNem0yV1QtcFhPcE1GOTY1WDhuc202VnlyOWdmSVc4dkNxX29nVUZqcDV2TEhIOHRGTzF2YnlET0NLTG1wcHZYRzRBcWMyX25Gcnh4OUpjc29vdTBwRy1LeWNqbElrNEN1VUxqRVBWbjFhQmNXWElORUx0?oc=5"
-},
-{
-"source": "baochinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeml6elU2d012elBOYVItOFU3Yk9OQlpUYVJEZW54Y0hCcFlieFZxLVpSOXZQOElkQzlLVkxZb0d5MFJkRHktMFl1OEtZQTVubHY0bmN0dHBBbTVuMXlKTzlPLTh0Wk1ZZndTempBa0t5VWdmamdLOXloMUdtaFNYODJMZW55ekZOMzhtTjZTUUxhaThBVzFsa2FB?oc=5"
-}
-]
+"cluster_label": "Luật Kinh doanh BĐS"
 },
 {
 "id": "c57f0d3eeb39",
@@ -1477,12 +1427,8 @@
 "cluster_label": "Quyền sử dụng đất & giao đất",
 "also": [
 {
-"source": "Tạp chí Người xây dựng",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmMwMG5fM1paTUw3WXA0YjRzTm9tdEpuUTdSQU40NHpueUNTZ055UGpHSzNzZ1dOc1d3cDlPdm95RVlteGJKM1lkVVJhWFlFSDczakdDazNpVHVpcUcyakI5bVlxRnF6Y0hDX2JSVVBJR1I4cjFIeEZiVVNqRnM2Z0lGRk5ycWpOWkNqVlBOZDRraGt6Q01SNUwwaE9lT3pNcFZIdnBMOA?oc=5"
-},
-{
-"source": "xaydungchinhsach.chinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObEZLVzVQZ3lneTNvMUMyeGRFTzFUcEhEdFk2S3ZRZHpMbm1CSFB5a2VxdU5LZFduTFJLVEFvczUxZlUzMFBoMG5hZC1aSWppRmJoNm9leHhBUmlPSzhwcjRnZjdIYXFQNThFenIwTDlpQ2lqcDlmbzdTcWQybzROcGZjN1A1OF9ieFR6RlBzWDZpZmotMnU5R2ExS0x6dlduUFJZRHdZbUdSMUpfM1hjcm56QVpiWXAtMDhpZW41NTY5OUYzaGtDOGw3b1d5SExMWU0xbUZzOG9BRnZKZTJNMEsyandxRG1JWGR5cmtB?oc=5"
+"source": "Chinhphu.vn – Chính sách mới",
+"url": "https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-cap-so-do-giay-chung-nhan-quyen-su-dung-dat-quyen-so-huu-tai-san-gan-lien-voi-dat-119261222120117007.htm"
 }
 ]
 },
@@ -1688,13 +1634,7 @@
 "cluster": "theme:ppp:19",
 "cluster_label": "Đầu tư công, giải ngân & quyết toán",
 "impact": "kiểm tra nguồn vốn đầu tư công, kế hoạch vốn, điều kiện tạm ứng – thanh toán – quyết toán khi soạn điều khoản thanh toán và hồ sơ dự thầu.",
-"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
-"also": [
-{
-"source": "LuatVietnam",
-"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWN5TzV6R0R2eFVMNTJJRVBsS1hJZlcyVUN1aDZWcENTWk1SeHQyMHBDaXB5NWpmWXpTZThlUC02S0E1cVBUSU1PR1kzUHljYnZNRE84bjBXWGpwa0ZwMkdaNGxwMzlmZ216VjlxSDFqRzZCWVU5dXRxeUZuSVhHSnVZRUFTdUJOSjlEcXBZdzNqU2dzQzBmMFRWb0wwZ1doa3A3cmVnSE1VOTZ4eDAwTDNhVjBRcmZoWkdSVThn?oc=5"
-}
-]
+"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
 "id": "26cd7d457419",
@@ -1785,13 +1725,7 @@
 },
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcU0wRjljMjd2c2dsblA5UHcwbW9fTUVLazF0ek4xTjNwWmUyOEczOTVwajJDQV9DSnZxYUZFTjVpWFMwQUZwNHFmakZIbU84WWxWNjVWUTZSTlZObFNIcHVCYnZlbDBDVThfcXFzZXZjWWFmbFIwNncycFV3Z19nNVpvMGNVbm1rTkFaLXJFMnBGYlZqcUlmeHhjWXFTTzJhdU1tbmZSUEVRVDE3ZnFJeHBWRS1RZWdiVHNtcTRwQk81WDc3VVhNaVJSSmdELURXLThJNk9n?oc=5"
-}
-]
+"cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
 "id": "e5404df68b2c",
@@ -1814,13 +1748,7 @@
 },
 "theme": "xay-dung:8",
 "cluster": "doc:th-ng-t-41-2026-tt-bxd",
-"cluster_label": "Thông tư 41/2026/TT-BXD",
-"also": [
-{
-"source": "Cổng thông tin điện tử Bộ Xây dựng",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Fem9pTXdrUVZ5QnNoNHh4eEpnZ0hNVktITHU3QjFuVTg2ZnpkWlQ3UUgzZUJQT1BTbXMwQVZRcmpaZERCbnA4aTR3SElDX0hNWk1FR0dNbGdWZWVxclRCTnlXRmk?oc=5"
-}
-]
+"cluster_label": "Thông tư 41/2026/TT-BXD"
 },
 {
 "id": "057e1d0c34b3",
@@ -1932,13 +1860,7 @@
 "cluster": "theme:ppp:20",
 "cluster_label": "Đấu thầu & lựa chọn nhà thầu/nhà đầu tư",
 "impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
-"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
-"also": [
-{
-"source": "baochinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXJqcnlJTm9rOGNyTmVyWlU2NXplSmdZbDJMLTdIY2pycVM4YV9lV05QVXhmVnc2VmFNNXRkaTRsMmxyUmJFY2N6bVdjT3hOMzgxQWxvUUdDMHljM245ZDBaQzBxN2RMSjUxQzZ4UjlBTnUyYzExYXlscGI0U1VxMElRS0NmNjNoeGpMb0xqSHBSbTNsc3NkQWVPUDM2bWRQX0E?oc=5"
-}
-]
+"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
 "id": "dc4404d0ee98",
@@ -2247,13 +2169,7 @@
 },
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeEstSDluSnlKZ3JLTnE0ejNtN3RXRjZQUkV4YzJzR2M3TldUelMyV21QRHRyeUkxQkU4TDRyU2lTRFU3U2Jpel9QMnBvWENZQzloc2pPX1c5c3U2SjBQd0cycE5zcWxPdUVjZEZuaFhldXpWTm9pcDc5MlVaSEs5ampCaU5mSjl4LW5Hc0l6eWdHMmVHb21JRDhKRndWRGlvR0FNaXduZUpzMkViUHdYSU1JWTRDMkVNUkhUVEl1SnY5aGlDUFQyQ203REFHanNmREx6dElJWVBKQUhWWklSZmxwZk1JLWN3eERfb2ZHdnBibmlTZEM0?oc=5"
-}
-]
+"cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
 "id": "ab81945fb400",
@@ -2342,13 +2258,7 @@
 },
 "theme": "kd-bds:2",
 "cluster": "theme:kd-bds:2",
-"cluster_label": "Giá đất & tiền sử dụng đất · Kinh doanh BĐS",
-"also": [
-{
-"source": "CafeF",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUC04cmtVb2o0OGh5dEdndDF3Q3FGSzdDWXMzNTFoeDJqYjFIN1pEZEJrWnE1Q1hLNmp5VklEc1ZHMjhPRnRUVTFHY0FRMjUzNDBjaU10M3BCbzU3dTNEUktWQ3dIRVpNV2JHLVRIUl9jOFFNeHZjaUtnLTRvZ3VLa0lDYTdFcF9CeUFFTWdWdk9xekRJbEtBeHZwSVlHdkxt?oc=5"
-}
-]
+"cluster_label": "Giá đất & tiền sử dụng đất · Kinh doanh BĐS"
 },
 {
 "id": "8189a1500189",
@@ -2462,12 +2372,6 @@
 "dyn": 21,
 "rec": 20
 },
-"also": [
-{
-"source": "Laodong.vn",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUkVxWndHZ25FOGlYMWNhbGUtejdBbVhKQ1dGOVJhaDRrSnh1ZGtvOW9ydnA1R1lJX1NBUExtOExpTDl0eU1ja1lGMFFSYXZGNjVVMDJBZ0VpYW9WQklqZTloRVB4c05DSDEyX0Rfc1RldHY2Z3l2MWw4cnZYT2F1ODNMZmRsWklGVERBc0lOZVh4a3p6Y0RjdnBxNGRjN1pQ?oc=5"
-}
-],
 "theme": "kd-bds:None",
 "cluster": "topic:kd-bds",
 "cluster_label": "Kinh doanh BĐS"
@@ -2492,13 +2396,7 @@
 },
 "theme": "kd-bds:5",
 "cluster": "law:luat-kinh-doanh-bds",
-"cluster_label": "Luật Kinh doanh BĐS",
-"also": [
-{
-"source": "Tạp chí Tài chính Doanh nghiệp",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VYX1RDWkhLRjlZUHV0VHVjejNEVWE5WC0tU2Z3dGlCVmltcTdzRlBqQ0ZLa05mQkhPaUpJU3djT0xZbTFHa3JGUHQ0OG9DM3pIbTNZSzhDbDBYTTdhQTQ3c1UzZU1RSTVST3JOSTU1cUlOTTdhOGFra1I3dmxqWmNjRWV5WUYtd3ZTUHo5QjQ4X0JqOWdrTUJHMENWNVJfc19EVmFHQ19YWV83aDU5VWRSSFlOQQ?oc=5"
-}
-]
+"cluster_label": "Luật Kinh doanh BĐS"
 },
 {
 "id": "6d2a52bb4f1d",
@@ -2520,25 +2418,7 @@
 },
 "theme": "dat-dai:2",
 "cluster": "theme:dat-dai:2",
-"cluster_label": "Giá đất & tiền sử dụng đất",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPejZ0a2llU0lSSU5WYThobnV4d2hmUXpnUE9sQlRLYm1kZGNzUWduM3c5REdHNUN1Q1VVMVIzaFM2NVdmWHlPSm5GVmt1WmNOUFpVMVlEdF9yUnliZEpoVVhxR1U2ZkJmNTV1dTUyaDZiN051T09qTW9TOFdhUDVUY3RUODRNZEZGdHVZc0J5ZDEwQnF0MHJCeEt2MlJvMmcyY2duZlFoMnNNSUZMOHVkZlg1aVVMeUN3TDBqcWJnTEFfT213R3gxak8xUllZNUtjeVN4MHdhejJzbG1kVHNmaGZR?oc=5"
-},
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZVpKd21SOWxxMkNVOXZ4WnY4Xzk3MVUwbWJNMWc5VVVPNzduM0drSXZGekZZcThiUVNuZndmbHdhQjRRZWhaSS1keGtqREJnM3hLdFM5SzdWN2J6M2tfMUpZd2huaS13aGRNRHNYQ1FWZHJmaWE4NnpIWWxFNkZWYnNGZjBuZW4yR2pTb25DYlY3SkxqSHRheFVkZGpRclNVOEdwOUNYLVpaQTE5NUdsNmpNOGxXUU9tQTlLcGZ3MkdxSEk1SXd4NVQzdXlRNmdvQTZlOHktcnNuRjRoU196dHZB?oc=5"
-},
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXhsWWEtVXI3VE9PRWdHZERHSzNwblowUVZ5SU40TzdnS0V4V3c1NzJUY1R4bkF0OS1GXzVJT0N2Z21DcVNwMmdzQkt1ZDNLTURCZVJkTk9GeEt6YVEtOV9xN0R5ZHNQeFZxVjZKUU1fT0RkNGhvYjN5dy1rY2FRd1RuamUyZ2dnYnpMdDMzNHZITnA4SHVpdXRYOUZvdkhwSkxMSEZLZm91MUszYkVPZVc1eWNZaEx3b2w4cW4yNEhfUkQ0cmpzazNGMlJMNV8zR09YR3FWblFkcEg5a1N3dw?oc=5"
-},
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTHdIcmJ3b080VzlKNTBNWnZuaHRoYWlkNU1PaXkyNkExZXE3Vl94dndlRDFDYWVibHVPb0pBVmU1MmEtSV8wMnh3alA4eVNSZEsyMGpDb0J2U3JDZkN5cXBuS0xLQXg3UHRBeHZ1YXZROEp1SUV6UlJzdC1yOGFqM0hLUDJMTUlWNTI4MkxFZ3Z4c1l3ZDNXbEp3RWQzcG1FRlg3bnFrVE9zRHdwZTI1SldsRFZPWUVUS2lPWFBhVTNPeE95VWtld3M2ME9LWDFJcXNobHlZVjBHRllRR0tWclRn?oc=5"
-}
-]
+"cluster_label": "Giá đất & tiền sử dụng đất"
 },
 {
 "id": "973ba81584ff",
@@ -2650,13 +2530,7 @@
 },
 "theme": "thue:9",
 "cluster": "law:luat-thue",
-"cluster_label": "Luật Thuế",
-"also": [
-{
-"source": "xaydungchinhsach.chinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxONFo5akh4bGQ1V2NlSmEzTW9sQm9WZEpLVTlJT3E4Sy1pOF9oNW1YQW13MmNEWHkwczZvR21ycFJINkpaOHVTYm11UnBHbnFpQVBpYUE1d1AtQ25IdkMySS1OdmJ4V25yT3lyZFJyN0w1dTNyTlJlcVltQXlTUmpjZHU1UUxVUUFMc0RwNTA5cWsydWNtWTNlRzlPTGtBVFNSNGhkS1pOMWptTF8wcEFfMWVQVXJNX1dIVk9wXzM5NWNoYThETUlmbjJEanh6X3pfVGdGZ1A0MXE2VXJCMlFaTE11Qmx3UWNfOGxCN0pUUEtlMHluVkp1ek8xYjhwTGhXSHJ5UnFZQlhLN1hWeEpSM005akhJSmU4UHd6X0p0RGRreUNWeEVZdHdwY3lGMFZRUnJ1ZDVlMXlveFVyNU92RENB?oc=5"
-}
-]
+"cluster_label": "Luật Thuế"
 },
 {
 "id": "f4170150475d",
@@ -2820,12 +2694,8 @@
 "impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
 "also": [
 {
-"source": "LuatVietnam",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlNtNWpMWE9NT0U5UHZLMi1PNExCQl82cGtoS0RkdkNlN2k0bVlpeXlsM1JVR0pDQzBqQjFNN1VrY0Rud210bmxWZHdIWXg4QnVySVVDZFQ5MFlYZHV3WDdaTVBnSmVzblBvTFZmUDk1M3lieDNOMWtRWUQtOW9IU2o4THM3MkJaYWJZbWEyclNHczNyTnFZNWtKOGJHTXZ0bm4xY0xR?oc=5"
-},
-{
-"source": "xaydungchinhsach.chinhphu.vn",
-"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZFNIZTAwVFZVaUJlQnZ4Z2N6czZMSlh0OGhPYzNrdVp6S1J4V01Ha3VLT0lCbmJTdktvMTNuNHNlYWlzeWh1SUVHNk1qU2k4Rmo5TUIzNmN2MUhXSlNDaEdES0ZSNXhFS0dRbU1rWnpGUFFjbjg5OHpYSU5aVTlTUTFqUHhoOVRNUmdSTnhzSTBVa0ZCU3I4dHo4cnVBQQ?oc=5"
+"source": "Chinhphu.vn – Chính sách mới",
+"url": "https://xaydungchinhsach.chinhphu.vn/toan-van-luat-dat-dai-so-47-2026-qh16-119261221150316149.htm"
 }
 ]
 },
@@ -2959,12 +2829,6 @@
 "dyn": 20,
 "rec": 20
 },
-"also": [
-{
-"source": "Năng lượng sạch Việt Nam",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOREp1ckFOOU02RTZzd0RUUnZjdHdnU0doN2laSTJweFFoZTFEUFEtREwxb2VOWENzVUZKdnlLbi0xNjlCeWZOZE1aQTVfV3NSRmpWeEpzaEotMkJ4d1M2a0ZkbUVwMzkwYWFsV3ptWC1Gd2V3SlF0eGlhQTZCaktvNUU5VEh4UXRRZDd4dGphQmNzcFByWURQV3YzeFNIX0JzRWk4UDJ5U3g5WEFaS2VIZmhVSEtQYXc?oc=5"
-}
-],
 "theme": "nha-o:None",
 "cluster": "law:luat-nha-o",
 "cluster_label": "Luật Nhà ở"
@@ -3033,17 +2897,7 @@
 },
 "theme": "dat-dai:None",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWnZhb2cxdGJQTkhHMVdXbklrRzF0NHYxckhnZDlWSG1PSGk5bi00MHJwR3dvazIyeGpuZW5CbVgtdWNubHE1NUdSZEpHTDNPcmQwNndMWTNEekFseVg0bDlqcW1mX0dOdXczdklGU3FXbTdCZ3htdHEwRk1xT2FkeXNmZXJsdFpJVHV6Ym9zREp3OGhubTJlYlNXTEFyWmpjdHNXbEIzSGZpQl9LYWFMc3c3RFBrejJ1bmx5eV9GSENFdjNMZy1JaGk0azZKalQ2WDVUekNMOEtNNXZfX2hB?oc=5"
-},
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcTlWSE9MbnFkQ2RqMXZRZlVNTnF5WHEtbWR6OV9URzVSWFFQakphUVVjOHJYMGlUcFdpRnVOUkc5UmswSVlmT1c1UklXYy1peWFTQkdtcG9TNXF5eVZ6MC1FYW56WkZPVmJkQUtTc29iLVFZVzVGTGhjZUFLWFd6VlJZZmlaR3NPWGhnblZSdklRbTNlc1JkWk1uQzVOTHNmTUhTQy16N2NLTzhZSUFpUllsaTNpMHBsWDVkT3NXTnYwc3otM2t4a3NuV01XS0VTX2w0dUkwUmVYOG5CNGFEb2EtNWgwc3hRTENHNGZDbzhvN2dPQ2hzRA?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "6cff414286c3",
@@ -3965,13 +3819,7 @@
 },
 "theme": "xay-dung:None",
 "cluster": "doc:th-ng-t-98-2026-tt-bxd",
-"cluster_label": "Thông tư 98/2026/TT-BXD",
-"also": [
-{
-"source": "Cổng thông tin điện tử Bộ Xây dựng",
-"url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZGRQNTdjaE5DSVhNSGJJVnVPdEJ1QjFQMnU2Qzh2UUJabGxiN1FDSHJTeC1ycDZ1RGpuTGNlX3ZOWndKZXRVeFg4TVJuQm1EaW0xQlRoX2NxazI5UXMtcGJRa3JlRXl5UnAzaEE4Y3FrdG9faGQtVm4xeW9VWTRGQXZWdDN1ZHVVQ2xRcm5RQ1ZXeVVmZnBhaE1qcW5aOGtEaW8zVXo2R0ZkRkIwcUJDTFJ6eHgwNzAzMDFSemJSakQwWFJsam5wbTU3NkhDcVQzN09sejlRekpkalFSN1ltMVRxc2FrUVRXbEF5R3E2REx4ZnpoNUZBR05uODNTN05vc3JzMm5JeWNoQS1RU0Z2VWtnNVhyTEcybG1BM2FFRVg1YjZKdFE?oc=5"
-}
-]
+"cluster_label": "Thông tư 98/2026/TT-BXD"
 },
 {
 "id": "91ebbf2611d6",
@@ -4126,13 +3974,7 @@
 },
 "theme": "xay-dung:8",
 "cluster": "theme:xay-dung:8",
-"cluster_label": "Khoáng sản & VLXD (cát, đá, đất) · Xây dựng",
-"also": [
-{
-"source": "Báo Xây dựng",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ08wZjhyUTl6c1lZV0tFbldiaGMtTktadjBUc3A5anIzOW9fZFIyS1JkMVBnM0xkSFdfZ3ZBVkZvSjVyd2RUWkpyd1JhWTl5N1JGVzVZcUIwZWFUcXJEbGI4aGFRblhhSUJkR0NKSnFsQ1VpWTZjMkdnUC04blJWb193bk5qdHJhWmlCVmd0WEhwdkRwU3htTVpEaEJ3N3g2blFhb1NmbU1yRVd0bGh4dA?oc=5"
-}
-]
+"cluster_label": "Khoáng sản & VLXD (cát, đá, đất) · Xây dựng"
 },
 {
 "id": "2e087f4b0673",
@@ -4220,13 +4062,7 @@
 },
 "theme": "dat-dai:2",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWklDdURWcHdwNDFrV3Y2c3p5RkNnUUNWdGVHTjJscGlCXy1iR2JRWEVBWlR6M2psbmRlOV96bTJScjRSVHNkUHZrNjd1ckJUZDZzeVZBVFl1QmNzVkdLV0Rja1pIOUlCR1lKU2dtVmNRZ0piN0hrUlFvVWN6X0lWWkFKYW9IdkM1eXF1MXZkeHEyZkdINnR2MXloSTIyS3ZHeWlObUFXRU1sV3NOZWR1bEZ4OURFQkQ5MDM2U0g1RUtSR01FNmc?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "8a92790db1c2",
@@ -4721,11 +4557,11 @@
 "dyn": 8,
 "rec": 3
 },
-"impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
-"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu",
 "theme": "ppp:20",
 "cluster": "theme:ppp:20",
-"cluster_label": "Đấu thầu & lựa chọn nhà thầu/nhà đầu tư"
+"cluster_label": "Đấu thầu & lựa chọn nhà thầu/nhà đầu tư",
+"impact": "cập nhật căn cứ pháp lý, hình thức/quy trình lựa chọn nhà thầu – nhà đầu tư và điều khoản chuyển tiếp trong hồ sơ dự thầu, hợp đồng.",
+"impact_label": "Ảnh hưởng đến soạn hợp đồng/đấu thầu"
 },
 {
 "id": "a4b6604ed418",
@@ -4835,13 +4671,7 @@
 },
 "theme": "xay-dung:None",
 "cluster": "doc:th-ng-t-92-2026-tt-bxd",
-"cluster_label": "Thông tư 92/2026/TT-BXD",
-"also": [
-{
-"source": "Cổng thông tin điện tử Bộ Xây dựng",
-"url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORVkxMnhBdUhfaUxDd1dCdEVIMDdLZ19ieE4wU0pyZy1oQXU0dTVKS2tfS040ckt1c2MyT3REWmg2azRZc1N0NTB3aWZHd2dDU3dKc010U2V5NmhmbnNqVkU5RmZPVDdfZWU3NnNEa1RtVU1NSHhMdm9qT2M2cTdoQW5yc19SUkVZdklWbmZycGhodXB1aThyZ2czNm9vWW8ybmFBeHhHS2U4UmJzSURrNExCUElEZDFiMVJWOHZlYmNrZW9xOURSNEhtNlNRd3EtN2NhMmdTZUVZTm9QeVpLeHVlcUtKeFZjeWV5N09QQTF4VUFvTFVDM2xoT2VmQ2Q5ZG1YM3NSWXFUMm9H?oc=5"
-}
-]
+"cluster_label": "Thông tư 92/2026/TT-BXD"
 },
 {
 "id": "33da1db9a7f1",
@@ -4952,13 +4782,7 @@
 },
 "theme": "kd-bds:5",
 "cluster": "law:luat-kinh-doanh-bds",
-"cluster_label": "Luật Kinh doanh BĐS",
-"also": [
-{
-"source": "Cổng Thông tin điện tử Chính phủ",
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UTFFrQldBUXAwdk9SSDNHSldBQ3p5a25CdHd0NGtwaHcwRk5qbGpUbkpSR1B2Q2VlYmNFWDBtUDlkXzEzOXM5eEg0VDB4c092R0NQOW5XZzFMbThNdWlhbWxLRURZR3ZyZHNKd1Y2TFZIVkdiU3c?oc=5"
-}
-]
+"cluster_label": "Luật Kinh doanh BĐS"
 },
 {
 "id": "4492c5309104",
@@ -5245,13 +5069,7 @@
 },
 "theme": "kd-bds:None",
 "cluster": "topic:kd-bds",
-"cluster_label": "Kinh doanh BĐS",
-"also": [
-{
-"source": "Vietstock",
-"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbGlveXhCMlJkWWRkZW1yZlJyeGw0MkhINXRkNHpzMjl6YXViSDBnV1VqMVR1SFhEeWxWVzNFV2RqSlNKUEpIVmlYaFMwSkhWZmN0RkxicENPUV9SN19QeWstdGFoXzhmWDUxbzdpM3dQSFg0aXZ4Tm1LMUtCZG5TLVU5TWc2d19ISm4tMXI0SVhhbFAybWljcmY2TDJ0dzU2SWlodQ?oc=5"
-}
-]
+"cluster_label": "Kinh doanh BĐS"
 },
 {
 "id": "4b51f73569fe",
@@ -5361,13 +5179,7 @@
 },
 "theme": "xay-dung:None",
 "cluster": "doc:th-ng-t-91-2026-tt-bxd",
-"cluster_label": "Thông tư 91/2026/TT-BXD",
-"also": [
-{
-"source": "Báo Xây dựng",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWF9jZTdSeGtSRmRsQkpWMkxETnhEQ0sxYzlKaktVTHhfNV92WGExS3EwZXUzUFJMUDRQdVpOVlQ5R3ZnZ21feWgxV3BxZm1aS2hldEJLd2s2dUJzLWZiSUFfbVFGdVBfODhwVGVPV3lLcElFZWhmQzVXRjR1c3g2a29XV0xFcDBDenVCM2dMZ05KSjBtdmZ4a3Z0NnVOUU5FTlRpNEFFUGpGLTlxdWRLY2cyN2llQQ?oc=5"
-}
-]
+"cluster_label": "Thông tư 91/2026/TT-BXD"
 },
 {
 "id": "5fc32a17590b",
@@ -6916,13 +6728,7 @@
 },
 "theme": "nha-o:4",
 "cluster": "law:luat-nha-o",
-"cluster_label": "Luật Nhà ở",
-"also": [
-{
-"source": "Báo Dân Việt",
-"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYmlvR2RaQnZ4N25KcGlWZDRCZl9EUURlRzBIYzJ2TEVXQ1RKLTBwcWdjam5PRkdEUFV1dzQ4alhfM0NjYzZDY2lOSG5fbzRyanhIUlk0VXdmRWViQjhvM0NpSUd6OGxqaUdXVEdyRFdMSHkxdkJVR2pWc3p2dm0waGtnQm1tTVA1clZnS2VUZi1MdDQ3X3FWRkxmTW13SmczbHc?oc=5"
-}
-]
+"cluster_label": "Luật Nhà ở"
 },
 {
 "id": "328bbc2185c5",
@@ -7232,13 +7038,7 @@
 },
 "theme": "xay-dung:6",
 "cluster": "theme:xay-dung:6",
-"cluster_label": "Cấp phép & thẩm định xây dựng",
-"also": [
-{
-"source": "Báo Đà Nẵng",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdXM3RUduTjltNzZuN0NCNzY0dWxUNHJrN0pZNjlYcklpVTVhX3NQa2VZNmNTR2xsSy1wUHdmcjZzNzJiOHl3eDhJSGtlQzZzeUFMaWJVMmdnUGNsM2NRdnVTaFJLWDBnZS10X00zWHloZjU5c1ZhU21ZLXZxWDFtSjNPdzRRNWRQXzBfaGllRUR3Vm9YOWN3OTF3TUdkV0M4MVE5V045RWQ?oc=5"
-}
-]
+"cluster_label": "Cấp phép & thẩm định xây dựng"
 },
 {
 "id": "d40f14134103",
@@ -7307,28 +7107,6 @@
 "cluster_label": "Quyền sử dụng đất & giao đất"
 },
 {
-"id": "e99480b2996a",
-"title": "Hướng dẫn bảo vệ quyền lợi khi mua đất chưa có sổ đỏ bị thu hồi, bồi thường 0 đồng",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEpSMEUwOFhDVzFPYmJ0ZDdFVkJhZlE3S2dEV0FrLWdGbUs3S3RWSVlzT2hPaUJQclE2RnVia1ZncG91VUV3OHJtWS1JZldzWTN1Y29hMEJGdzlBVFgwNnZjZlJRQVhPbVVDWlJlRzJsTVN0bGR0ZWlwanBhRFZ4eE1FalowNDJaOGtpeWdwYktsdVYwX3h4Y0hVVnozTmlaNnBhUkhoQW9WQWplQU93bTFDZ01EOHRacFFPZ3VMSVZ6UzQ?oc=5",
-"source": "Laodong.vn",
-"summary": "",
-"topics": [
-"dat-dai"
-],
-"published": "2026-12-20T12:49+07:00",
-"found": "2026-12-20T14:56+07:00",
-"score": 28,
-"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
-"parts": {
-"rel": 16,
-"dyn": 0,
-"rec": 12
-},
-"theme": "dat-dai:3",
-"cluster": "theme:dat-dai:3",
-"cluster_label": "Quyền sử dụng đất & giao đất"
-},
-{
 "id": "07216e1dfbce",
 "title": "Thông tư 89/2026/TT-BXD quy chuẩn kỹ thuật vật liệu xây dựng",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGJHYjVfMU5qVV9YX1dBSHRJMUFldVlTU1loR2lTMEd4MjhZZkhETFEtWWh1OElJTG5udGtQd2NsNUtQZEsxQXZIRDUwU2ttY2ZtZGdPckRGUV9fQTFhNk96RUt2Ny1nNGk0cTlSODc4YVkwcTZ5eW9WenJSUUdwTmJ3ajNrNnFVeGFabjdVVzB1MVdha2ZiQkdrb05GejRKQU1pWU12ZGNjbEpzb3hN?oc=5",
@@ -7371,17 +7149,7 @@
 },
 "theme": "dat-dai:None",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "Tạp chí Người xây dựng",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV0xwUWpDSWd0OWlzTzZiNWRhRHdyT2F4bWJCNGdENnZvQ1ZFTE1MRjV4QkcwQThlR2FobEhwUWV4ZTQzbmNyZzB1S2lKanIzVEw5c2taSFdhRjV2X3VRVFRwdl9UT21KRXE4a0RlbmZsVng1TzNESzRYZUpJSm15c2J5VXB3ZXhoYzJjWW1qc3IyWk9oSUk2S3o2MUFXeEc1dEpyUXVIMTJBTk02WnRRVkI3bWw4UjFp?oc=5"
-},
-{
-"source": "batdongsan.baoxaydung.vn",
-"url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN0RjQ2ZMNk5sczFTMUVfazBQX0FDRHhZbXdVZEJITUFwbUdjd1ExWGZqckotZmRRYWt5aldHY0xiMWJlTWdNTnU5THBpUE9ha2NCcXhpbGxmLW9wZ3FpYk5VU1JLTjhvaGRWbGxyM3lWeUxHemFSeXpCQkxiYmdQeF9rcTNKay1CUVdkemxFVGgtM0VnUkdiUGlFNXljTkFQbGpiOF9Gc1owdTJvUWxsT3NZQzFxaFBPUFJVc2s3dE1KbUItWDhzalJVc0VQMVEwdmc?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "8a353df33789",
@@ -7470,13 +7238,7 @@
 },
 "theme": "dat-dai:None",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "LuatVietnam",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWEN3bXRZZ04yTXlocF92dnBXUzVpVUpyV24wclRjVllTWWZ1Vzc3QXAxSHlwVUJpdHlVeHBhUUQyb3U4c1dnUzVCUkxCVVFZQkM1YkVKanBqYVJnTmJzcG1KYTFZZjNuX2h0Vy1tWDNvRC13VHpxN0xFN1N6RkJuTzY3bGxmaGtDMDFHUWQtWVktUXlIV3ZuWHF2NzdyeDJRcGRN?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "f1a552eec50d",
@@ -7875,6 +7637,28 @@
 "cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
+"id": "e99480b2996a",
+"title": "Hướng dẫn bảo vệ quyền lợi khi mua đất chưa có sổ đỏ bị thu hồi, bồi thường 0 đồng",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEpSMEUwOFhDVzFPYmJ0ZDdFVkJhZlE3S2dEV0FrLWdGbUs3S3RWSVlzT2hPaUJQclE2RnVia1ZncG91VUV3OHJtWS1JZldzWTN1Y29hMEJGdzlBVFgwNnZjZlJRQVhPbVVDWlJlRzJsTVN0bGR0ZWlwanBhRFZ4eE1FalowNDJaOGtpeWdwYktsdVYwX3h4Y0hVVnozTmlaNnBhUkhoQW9WQWplQU93bTFDZ01EOHRacFFPZ3VMSVZ6UzQ?oc=5",
+"source": "Laodong.vn",
+"summary": "",
+"topics": [
+"dat-dai"
+],
+"published": "2026-12-20T12:49+07:00",
+"found": "2026-12-20T14:56+07:00",
+"score": 27,
+"why": "Quyền sử dụng đất / giao đất / cấp sổ – pháp lý dự án",
+"parts": {
+"rel": 16,
+"dyn": 0,
+"rec": 11
+},
+"theme": "dat-dai:3",
+"cluster": "theme:dat-dai:3",
+"cluster_label": "Quyền sử dụng đất & giao đất"
+},
+{
 "id": "dcb7a157f9fd",
 "title": "89/2025/TT-BXD - Thông tư số 89/2026/TT-BXD ngày 14/12/2026 của Bộ Xây dựng về Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu",
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWUxhRHNaSmcxVVNXaWpxVUdCTTZUdEh6OFdnb3hPXzVJWVNKWnBjZ0EyZnZMUzZPcE1kdjA5Qkk4OHlORW1ndE5LMFc5VFZGTllfQXgzSlplUFM5U0dyMWdCWHc?oc=5",
@@ -7894,13 +7678,7 @@
 },
 "theme": "xay-dung:None",
 "cluster": "doc:th-ng-t-89-2026-tt-bxd",
-"cluster_label": "Thông tư 89/2026/TT-BXD",
-"also": [
-{
-"source": "Cổng thông tin điện tử Bộ Xây dựng",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQSzBXVnMtOXJraE1pdkNHQzRERU4zaXZ3WVpKemM3b01NXy1feTJKdk5oWnRmX2R2eXZOOGUtN0N2aHJuLVdzMFZ6aVBzTHFkVmdPcGNzQml4ZmVSSHNURnZjTmhmUWR1c2pNMjExaU8?oc=5"
-}
-]
+"cluster_label": "Thông tư 89/2026/TT-BXD"
 },
 {
 "id": "7cdbcf463e6b",
@@ -8208,13 +7986,7 @@
 },
 "theme": "dat-dai:None",
 "cluster": "law:luat-dat-dai",
-"cluster_label": "Luật Đất đai",
-"also": [
-{
-"source": "Thư Viện Pháp Luật",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQlkzbGpfS3R0ZVRCU3VZRXBRaWN6VXJkMkNvTFQ4Vjk2cWM5VXdPb0dIWFVoa3NqUDhLT2J5MWo0NUN4Vl9xbFp1eDYzV3FwRFJxOFloX3hVQU5DOW1oaWRoSW9zeU9raGNGYlVqOUdXX0lDOUFMcjhIRkMza0lkRU04R2NNRkhJcWFRV194Mi1kUklJek44MXhNZHJaNFlPWXhJTXFEeHhYa2kxcFpBR2JwbUY0TmhXVkZ1SXpHS1kxRVNtVmFScHdQR0w4NXpVVFprTVRobmI0enNaWkc4VGdIX2ZFQ2ZMU2tDUXZjYlNDVHZ6eHdR?oc=5"
-}
-]
+"cluster_label": "Luật Đất đai"
 },
 {
 "id": "bf1e6b5f2031",
@@ -8545,13 +8317,7 @@
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại",
-"also": [
-{
-"source": "CafeF",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMldoRHpONlFuZTZia2RMZHhGUEI1OWpNYzZZRU9CV2NhSUhUUUNmYjFVUVlzNDJkZlVnN1JwRU5fR3ppSmxmd2xzUkFXYTFPRlE1NjYwS1hQV1otZVVEX2RGMVA1N3RUcFdSU1dQTDN1TWxwQnk5azNRYU1RT3Z0cjA1UjhJYzRZS1hzdVR1cDNrd2FGRVFoYkx1bldNT3RMNG1vLXJHUmFyVU9LMlNUa1VxTGt2NHBJd2h6NQ?oc=5"
-}
-]
+"cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
 "id": "c5ba18dcec36",
@@ -9018,13 +8784,7 @@
 },
 "theme": "nha-o:4",
 "cluster": "theme:nha-o:4",
-"cluster_label": "Chung cư & nhà ở thương mại",
-"also": [
-{
-"source": "Tạp chí Người xây dựng",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNk9mUzZ2NV9zbmpfWjRTcERKVExhbi1hX3ZGQnpIYnVZR3NPNVFRS3lrSWtOWWtUYjBuTFk3cnpxc25HWlBOVkk2Skc0N3JPTldXSzNJTFVMYUlQamxUM0hDQ1kxU0lNRmE0MGYxTXh1aVZCM1NYenlTRkpLdEotS0tJajdZNHA2MmNYWVRJdk4yX3ZHLS1vMUpsT3lIUEdtWlFr?oc=5"
-}
-]
+"cluster_label": "Chung cư & nhà ở thương mại"
 },
 {
 "id": "2ed09614ca4c",
